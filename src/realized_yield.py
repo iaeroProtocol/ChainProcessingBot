@@ -85,6 +85,16 @@ DIST_ABI = [
      "stateMutability":"view","type":"function"},
 ]
 
+# Staking V2 (xiAERO core) read-only ABI: totalSupply() already includes xiAERO held by aXiAERO.
+XIAERO_CORE_ABI = [
+    {"inputs":[],"name":"totalSupply","outputs":[{"internalType":"uint256","name":"","type":"uint256"}],
+     "stateMutability":"view","type":"function"},
+    {"inputs":[],"name":"stakingToken","outputs":[{"internalType":"address","name":"","type":"address"}],
+     "stateMutability":"view","type":"function"},
+    {"inputs":[],"name":"decimals","outputs":[{"internalType":"uint8","name":"","type":"uint8"}],
+     "stateMutability":"view","type":"function"},
+]
+
 
 def epoch_start(ts: int) -> int:
     return (int(ts) // WEEK) * WEEK
@@ -253,13 +263,14 @@ def kept_headline(prev_doc: dict, reason: str) -> Optional[dict]:
     return out
 
 
-def stake_payload(w3, distributor: str, epoch: int, price_fetcher, decimals_fn, aero: str = AERO_ADDRESS,
-                  iaero: Optional[str] = None, now_ts: Optional[int] = None) -> dict:
-    """compute_realized's stake / price / TVL fields for `epoch` (stake at its start), with no funding: the base the
-    measured headline (apply_measured) is laid on."""
+def stake_payload(w3, distributor: Optional[str], epoch: int, price_fetcher, decimals_fn, aero: str = AERO_ADDRESS,
+                  iaero: Optional[str] = None, now_ts: Optional[int] = None,
+                  staking_core: Optional[str] = None, block_identifier=None) -> dict:
+    """compute_realized's stake / price / TVL fields for `epoch` (or Staking V2 `staking_core` totalSupply when
+    configured), with no funding: the base the measured headline (apply_measured) is laid on."""
     now_ts = int(now_ts if now_ts is not None else time.time())
     return _price_and_compute(w3, distributor, {}, int(epoch), price_fetcher, decimals_fn, aero, iaero, now_ts,
-                              "measured", False, 7.0)
+                              "measured", False, 7.0, staking_core=staking_core, block_identifier=block_identifier)
 
 
 def funded_realized(payload: dict) -> dict:
@@ -405,22 +416,42 @@ def compute_realized(
     }
 
 
-def _price_and_compute(w3, distributor: str, funded_raw: Dict[str, int], epoch: int, price_fetcher,
+def _price_and_compute(w3, distributor: Optional[str], funded_raw: Dict[str, int], epoch: int, price_fetcher,
                        decimals_fn: Callable[[List[str]], Dict[str, int]], aero: str, iaero: Optional[str],
-                       now_ts: int, epoch_mode: str, stale: bool, span_days: float) -> dict:
-    """Price `funded_raw` {token: raw amount} and compute the payload against the stake at `epoch`'s start."""
+                       now_ts: int, epoch_mode: str, stale: bool, span_days: float,
+                       staking_core: Optional[str] = None, block_identifier=None) -> dict:
+    """Price `funded_raw` {token: raw amount} and compute the payload against the stake denominator (Staking V2
+    xiAERO core totalSupply when `staking_core` is set, else legacy EpochStakingDistributor at `epoch`'s start)."""
     cs = w3.to_checksum_address
-    dist = w3.eth.contract(cs(distributor), abi=DIST_ABI)
-    # same denominator the distributor pays out with (previewClaim)
-    staked_at_start = int(dist.functions.supplySnapshotAtEpochStart(epoch).call())
-    if staked_at_start == 0:
-        staked_at_start = int(dist.functions.totalSupplyAtEpochStart(epoch).call())
-    total_staked = int(dist.functions.totalStaked().call())
-    if not iaero:
-        try:
-            iaero = dist.functions.iAERO().call()
-        except Exception:
-            iaero = IAERO_ADDRESS
+    if staking_core:
+        core = w3.eth.contract(cs(staking_core), abi=XIAERO_CORE_ABI)
+        call_kw = {"block_identifier": block_identifier} if block_identifier is not None else {}
+        expected_iaero = (iaero or IAERO_ADDRESS).lower()
+        core_token = str(core.functions.stakingToken().call(**call_kw)).lower()
+        if core_token != expected_iaero:
+            raise ValueError(f"staking core stakingToken {core_token} does not match iAERO {expected_iaero}")
+        core_decimals = int(core.functions.decimals().call(**call_kw))
+        if core_decimals != 18:
+            raise ValueError(f"staking core decimals {core_decimals} != 18")
+        total_staked = int(core.functions.totalSupply().call(**call_kw))
+        staked_at_start = total_staked
+        iaero = expected_iaero
+        stake_contract = staking_core.lower()
+    else:
+        if not distributor:
+            raise ValueError("distributor or staking_core is required")
+        dist = w3.eth.contract(cs(distributor), abi=DIST_ABI)
+        # same denominator the distributor pays out with (previewClaim)
+        staked_at_start = int(dist.functions.supplySnapshotAtEpochStart(epoch).call())
+        if staked_at_start == 0:
+            staked_at_start = int(dist.functions.totalSupplyAtEpochStart(epoch).call())
+        total_staked = int(dist.functions.totalStaked().call())
+        if not iaero:
+            try:
+                iaero = dist.functions.iAERO().call()
+            except Exception:
+                iaero = IAERO_ADDRESS
+        stake_contract = distributor.lower()
     iaero, aero = iaero.lower(), aero.lower()
 
     # native ETH is funded as address(0): price it as WETH
@@ -442,7 +473,7 @@ def _price_and_compute(w3, distributor: str, funded_raw: Dict[str, int], epoch: 
         "dexDepthUsd": depth(price_addr[t]),
     } for t, amt in sorted(funded_raw.items())]
 
-    return compute_realized(
+    out = compute_realized(
         epoch=epoch,
         funded=funded,
         staked_at_start_raw=staked_at_start,
@@ -451,12 +482,16 @@ def _price_and_compute(w3, distributor: str, funded_raw: Dict[str, int], epoch: 
         aero_price=px(aero),
         iaero_price_source=src(iaero),
         iaero_price_route=(prices.get(iaero) or {}).get("route"),
-        distributor=distributor,
+        distributor=stake_contract,
         now_ts=now_ts,
         epoch_mode=epoch_mode,
         stale=stale,
         span_days=span_days,
     )
+    if staking_core:
+        out["stakingContract"] = staking_core.lower()
+        out["stakingBasis"] = "xiaero-total-supply"
+    return out
 
 
 def _log_payload(out: dict, label: str) -> None:

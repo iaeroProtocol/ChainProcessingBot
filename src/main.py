@@ -422,8 +422,9 @@ def _collect_realized_yield(repo, updater: GitHubUpdater, scanner: ChainScanner,
     updater.measurement_status = "starting"
     er_enabled = os.environ.get("ESTIMATED_REWARDS_ENABLED", "true").lower() == "true"
     yh_enabled = os.environ.get("YIELD_HISTORY_ENABLED", "true").lower() == "true"
-    distributor = os.environ.get("EPOCH_STAKING_DISTRIBUTOR")
-    if not (er_enabled or yh_enabled) or not distributor:
+    distributor = (os.environ.get("EPOCH_STAKING_DISTRIBUTOR") or "").strip() or None
+    staking_core = (os.environ.get("STAKING_CORE_ADDRESS") or os.environ.get("XIAERO_CORE_ADDRESS") or "").strip() or None
+    if not (er_enabled or yh_enabled) or not (distributor or staking_core):
         updater.measurement_status = "disabled"
         return False
 
@@ -452,9 +453,10 @@ def _collect_realized_yield(repo, updater: GitHubUpdater, scanner: ChainScanner,
     now = int(time.time())
     hist_epoch = last_completed_epoch(now)
 
-    # 1. stake and prices at the current epoch's start (the distributor's payout denominator)
+    # 1. stake and prices (Staking V2 xiAERO core when configured, else legacy distributor at epoch start)
     try:
-        base = stake_payload(scanner.w3, distributor, epoch_start(now), price_fetcher, decimals_fn, aero, iaero, now)
+        base = stake_payload(scanner.w3, distributor, epoch_start(now), price_fetcher, decimals_fn, aero, iaero, now,
+                             staking_core=staking_core)
     except Exception as e:
         base = None
         logger.exception(f"[realized_yield] stake / price read failed: {e}")
@@ -534,7 +536,7 @@ def _collect_realized_yield(repo, updater: GitHubUpdater, scanner: ChainScanner,
                     f"staked=${payload['stakedUSD_human']} window={payload['apyWindow']}")
 
     # 4. secondary: the distributor fundings booked to the last completed epoch
-    if payload is not None and er_enabled:
+    if payload is not None and er_enabled and distributor:
         try:
             epochs_doc = _load_json(repo, updater.branch, os.environ.get("EPOCHS_JSON_PATH", "data/epochs.json"))
             state = epochs_doc.get("state") or {}
@@ -575,7 +577,12 @@ def _collect_realized_yield(repo, updater: GitHubUpdater, scanner: ChainScanner,
                         f"(or something left out between them); no entry")
         else:
             try:
-                hb = stake_payload(scanner.w3, distributor, hist_epoch, price_fetcher, decimals_fn, aero, iaero, now)
+                hist_block = None
+                if staking_core:
+                    from position_earnings import ChainReader
+                    hist_block = ChainReader(scanner.w3, 8453).block_at(int(er["to"]))
+                hb = stake_payload(scanner.w3, distributor, hist_epoch, price_fetcher, decimals_fn, aero, iaero, now,
+                                   staking_core=staking_core, block_identifier=hist_block)
                 hp = apply_measured(hb, er["usdPerDay"], "measured-epoch",
                                     {"from": er["from"], "to": er["to"], "days": round(er["days"], 6)}, now_ts=now)
                 hist_problems = sanity_problems(hp)
