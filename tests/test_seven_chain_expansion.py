@@ -138,6 +138,11 @@ class SevenChainConfigAndRpcTest(unittest.TestCase):
             RuntimeError("-32602: eth_getLogs is limited to a 10,000 block range"),
             RuntimeError("-32005: query returned more than 10000 results"),
             RuntimeError("500 Server Error: Log response size exceeded"),
+            RuntimeError("500 Server Error: payload too large"),
+            RuntimeError("-32602: range limit is 500 blocks"),
+            RuntimeError("-32602: query exceeded max 500 blocks"),
+            RuntimeError("-32602: range 42910000..42920000 exceeds max"),
+            RuntimeError("400 Client Error: Bad Request for url: https://arb-mainnet.g.alchemy.com/v2/abc429xyz"),
             RuntimeError("413 Payload Too Large"),
         ]
         for err in range_cases:

@@ -24,6 +24,7 @@ trailing window ends at the closest COMPLETE history point in its age range, and
 both points cover the same chains in full and nothing is left out.
 """
 import math
+import re
 import time
 import logging
 from decimal import Decimal
@@ -164,6 +165,18 @@ AGG3_ABI = [{"name": "aggregate3", "type": "function", "stateMutability": "payab
                  {"name": "success", "type": "bool"}, {"name": "returnData", "type": "bytes"}]}]}]
 
 
+_LOG_RANGE_PHRASES = (
+    "block range", "max block", "range too", "too many results", "more than",
+    "response size", "payload too large", "query returned more", "log response size",
+    "exceeds max", "exceeded max", "block limit", "range limit", "results limit",
+)
+_HTTP_429_RE = re.compile(r"\b429\b")
+_HTTP_5XX_RE = re.compile(
+    r"(?:^|\bhttp[/\s]*|\bstatus[:\s]*)50[0234]\b"
+    r"|\b50[0234]\s+(?:server error|internal|bad gateway|service|gateway)\b"
+)
+
+
 def _is_transient_rpc_error(e: Exception) -> bool:
     """Transient HTTP / transport / rate-limit error (retry with backoff; never clamp log range cap)."""
     import requests
@@ -175,20 +188,22 @@ def _is_transient_rpc_error(e: Exception) -> bool:
         requests.exceptions.ChunkedEncodingError,
     )):
         return True
-    msg = str(e).lower()
-    if any(k in msg for k in (
-        "429", "too many requests", "rate limit", "compute units", "capacity",
+    status_code = getattr(getattr(e, "response", None), "status_code", None)
+    if status_code in (400, 413, 422):
+        return False
+    msg = redact(e).lower()
+    if status_code in (429, 502, 503, 504):
+        return True
+    if status_code == 500:
+        return not any(r in msg for r in _LOG_RANGE_PHRASES)
+    if _HTTP_429_RE.search(msg) or _HTTP_5XX_RE.search(msg) or any(k in msg for k in (
+        "too many requests", "rate limit", "compute units", "capacity",
         "max retries exceeded", "deadline exceeded",
-        "500 ", "502 ", "503 ", "504 ",
         "bad gateway", "service unavailable", "gateway time", "internal server error",
         "timeout", "timed out", "connection", "remotedisconnected", "chunkedencoding",
         "temporarily unavailable", "reset by peer",
     )):
-        # A 500 JSON-RPC wrapper whose body explicitly rejects the log block range/result size is a range error, not transient.
-        if any(r in msg for r in (
-            "block range", "max block", "range too", "too many results", "more than",
-            "response size", "query returned more", "log response size",
-        )):
+        if any(r in msg for r in _LOG_RANGE_PHRASES):
             return False
         return True
     return False
@@ -198,13 +213,12 @@ def _is_log_range_error(e: Exception) -> bool:
     """Deterministic RPC block-range / payload-size refusal (should lower adaptive cap, not retry)."""
     if _is_transient_rpc_error(e):
         return False
-    msg = str(e).lower()
-    return any(k in msg for k in (
-        "block range", "max block", "range too", "too many results", "more than",
-        "response size", "payload too large", "query returned more", "log response size",
-        "exceeds max", "exceeded max", "block limit", "range limit", "results limit",
-        "413 ", "400 client error", "422 client error",
-        "-32602",
+    status_code = getattr(getattr(e, "response", None), "status_code", None)
+    if status_code in (400, 413, 422):
+        return True
+    msg = redact(e).lower()
+    return any(k in msg for k in _LOG_RANGE_PHRASES) or any(k in msg for k in (
+        "413 ", "400 client error", "422 client error", "-32602",
     )) or ("-32005" in msg and "rate" not in msg and "capacity" not in msg and "compute" not in msg)
 
 
