@@ -164,31 +164,48 @@ AGG3_ABI = [{"name": "aggregate3", "type": "function", "stateMutability": "payab
                  {"name": "success", "type": "bool"}, {"name": "returnData", "type": "bytes"}]}]}]
 
 
-def _is_log_range_error(e: Exception) -> bool:
-    """Deterministic RPC block-range / payload-size refusal (should lower adaptive cap, not retry)."""
-    msg = str(e).lower()
-    if any(k in msg for k in (
-        "block range", "max block", "range too", "too many results", "more than",
-        "exceed", "response size", "payload too large", "query returned more",
-        "log response size", "413 ", "400 client error", "422 client error",
-        "-32005", "-32602",
-    )):
-        return True
-    return "limit" in msg and "rate limit" not in msg and "429" not in msg
-
-
 def _is_transient_rpc_error(e: Exception) -> bool:
     """Transient HTTP / transport / rate-limit error (retry with backoff; never clamp log range cap)."""
-    if _is_log_range_error(e):
-        return False
+    import requests
+    if isinstance(e, (
+        TimeoutError,
+        ConnectionError,
+        requests.exceptions.Timeout,
+        requests.exceptions.ConnectionError,
+        requests.exceptions.ChunkedEncodingError,
+    )):
+        return True
     msg = str(e).lower()
-    return any(k in msg for k in (
-        "429", "too many", "rate limit",
+    if any(k in msg for k in (
+        "429", "too many requests", "rate limit", "compute units", "capacity",
+        "max retries exceeded", "deadline exceeded",
         "500 ", "502 ", "503 ", "504 ",
         "bad gateway", "service unavailable", "gateway time", "internal server error",
         "timeout", "timed out", "connection", "remotedisconnected", "chunkedencoding",
         "temporarily unavailable", "reset by peer",
-    ))
+    )):
+        # A 500 JSON-RPC wrapper whose body explicitly rejects the log block range/result size is a range error, not transient.
+        if any(r in msg for r in (
+            "block range", "max block", "range too", "too many results", "more than",
+            "response size", "query returned more", "log response size",
+        )):
+            return False
+        return True
+    return False
+
+
+def _is_log_range_error(e: Exception) -> bool:
+    """Deterministic RPC block-range / payload-size refusal (should lower adaptive cap, not retry)."""
+    if _is_transient_rpc_error(e):
+        return False
+    msg = str(e).lower()
+    return any(k in msg for k in (
+        "block range", "max block", "range too", "too many results", "more than",
+        "response size", "payload too large", "query returned more", "log response size",
+        "exceeds max", "exceeded max", "block limit", "range limit", "results limit",
+        "413 ", "400 client error", "422 client error",
+        "-32602",
+    )) or ("-32005" in msg and "rate" not in msg and "capacity" not in msg and "compute" not in msg)
 
 
 class ChainReader:
@@ -1113,22 +1130,27 @@ EPOCH_POINT_TOLERANCE = 6 * 3600        # a history point this close to an epoch
 def epoch_rate(history: List[dict], start: int, end: int, price: Callable[[int, str], float],
                tolerance: int = EPOCH_POINT_TOLERANCE) -> Optional[dict]:
     """Measured earnings between the epoch boundaries `start` and `end`: the complete history points closest to each
-    (within `tolerance`), their per-gauge cumulative delta valued at `price`. None unless both exist and nothing is
-    left out between them ({"usdPerDay", "from", "to", "days"} otherwise)."""
-    def near(ts, prefer_chains=None):
-        c = [h for h in history or [] if isinstance(h, dict) and h.get("schemaVersion") == HISTORY_VERSION
-             and h.get("complete") and not h.get("unread")
-             and abs(int(h.get("asOf", 0)) - int(ts)) <= tolerance]
-        if prefer_chains:
-            want = set(prefer_chains)
-            same = [h for h in c if set(h.get("chains") or []) == want]
-            if same:
-                c = same
-        return min(c, key=lambda h: abs(int(h["asOf"]) - int(ts))) if c else None
-    b = near(end)
-    a = near(start, prefer_chains=(b.get("chains") if b else None))
-    if not a or not b or int(b["asOf"]) <= int(a["asOf"]):
+    (within `tolerance`) with matching chain coverage, their per-gauge cumulative delta valued at `price`. None unless
+    both exist and nothing is left out between them ({"usdPerDay", "from", "to", "days"} otherwise)."""
+    def candidates(ts):
+        return [h for h in history or [] if isinstance(h, dict) and h.get("schemaVersion") == HISTORY_VERSION
+                and h.get("complete") and not h.get("unread")
+                and abs(int(h.get("asOf", 0)) - int(ts)) <= tolerance]
+    ca, cb = candidates(start), candidates(end)
+    pairs = [
+        (a, b) for a in ca for b in cb
+        if int(b["asOf"]) > int(a["asOf"])
+        and set(a.get("chains") or []) == set(b.get("chains") or [])
+    ]
+    if not pairs:
         return None
+    a, b = min(
+        pairs,
+        key=lambda p: (
+            -len(set(p[1].get("chains") or [])),
+            abs(int(p[0]["asOf"]) - int(start)) + abs(int(p[1]["asOf"]) - int(end)),
+        ),
+    )
     d = window_delta(b, a, price, {int(k): int(v) for k, v in (b.get("lastAllocated") or {}).items()})
     if not d or d["partial"] or d["negative"]:
         return None

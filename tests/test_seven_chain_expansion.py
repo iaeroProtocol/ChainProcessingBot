@@ -62,6 +62,9 @@ class SevenChainConfigAndRpcTest(unittest.TestCase):
             # EVM addresses in normal logs are never scrubbed by env-secret extraction
             addr = "0x248888d396a546a69a188f3deb476964e581e9d0"
             self.assertIn(addr, jr.redact(f"token {addr} ok"))
+        # Audit R2: malformed RPC URL in env must never crash RedactingFormatter / redact()
+        with mock.patch.dict(os.environ, {"BAD_RPC_URL": "https://[bad"}):
+            self.assertEqual(jr.redact("still logs ok"), "still logs ok")
 
     def test_mapped_price_fetcher_matches_defillama_keys_case_insensitively(self):
         import price_fetcher as pf_mod
@@ -113,6 +116,33 @@ class SevenChainConfigAndRpcTest(unittest.TestCase):
         self.assertEqual(res, [])
         # After transient 503 halved 10k -> 5k, subsequent successes must grow past 10k (cap NOT clamped to 5k!)
         self.assertGreater(max(seen_spans), 10_000)
+
+    def test_transient_vs_log_range_classification_handles_max_retry_alchemy_429_and_deadline_exceeded(self):
+        import requests
+        transient_cases = [
+            requests.exceptions.ConnectionError(
+                "HTTPSConnectionPool(host='ink-mainnet.g.alchemy.com', port=443): "
+                "Max retries exceeded with url: /v2/key (Caused by NewConnectionError)"
+            ),
+            RuntimeError("429 Client Error: Too Many Requests: Your app has exceeded its compute units per second capacity"),
+            RuntimeError("-32005: Rate limit exceeded"),
+            RuntimeError("504 Gateway Timeout: context deadline exceeded"),
+            TimeoutError("timed out"),
+        ]
+        for err in transient_cases:
+            self.assertTrue(pe._is_transient_rpc_error(err), f"expected transient: {err}")
+            self.assertFalse(pe._is_log_range_error(err), f"must not be log range error: {err}")
+
+        range_cases = [
+            RuntimeError("400 Client Error: Bad Request"),
+            RuntimeError("-32602: eth_getLogs is limited to a 10,000 block range"),
+            RuntimeError("-32005: query returned more than 10000 results"),
+            RuntimeError("500 Server Error: Log response size exceeded"),
+            RuntimeError("413 Payload Too Large"),
+        ]
+        for err in range_cases:
+            self.assertFalse(pe._is_transient_rpc_error(err), f"must not be transient: {err}")
+            self.assertTrue(pe._is_log_range_error(err), f"expected log range error: {err}")
 
     def test_logs_learns_non_429_block_range_ceiling_once(self):
         """Ink caps eth_getLogs at 10,000 blocks (HTTP 400 at 20,000); ChainReader must not oscillate back into 400s."""
@@ -250,6 +280,19 @@ class ChainExpansionWarmupTest(unittest.TestCase):
         self.assertIsNotNone(rate)
         self.assertEqual(rate["from"], start + 3600)
         self.assertEqual(rate["to"], end)
+
+        # Audit R2: completed 3-chain epoch must NOT be dropped if 7-chain expansion lands 30m after `end`
+        # while a 3-chain snapshot exists 1h before `end`.
+        h_3ch_end = {"schemaVersion": 2, "complete": True, "unread": [], "asOf": end - 3600,
+                     "chains": [8453, 1, 4663], "units": {f"8453:{USDC}": 6},
+                     "gauges": {g: {"rawFees": {USDC: "8000000"}, "rawIncentives": {}}}}
+        h_7ch_after = {"schemaVersion": 2, "complete": True, "unread": [], "asOf": end + 1800,
+                       "chains": list(pe.DEFAULT_REQUIRED_CHAINS), "units": {f"8453:{USDC}": 6},
+                       "gauges": {g: {"rawFees": {USDC: "9000000"}, "rawIncentives": {}}}}
+        rate_pre = pe.epoch_rate([h_3ch, h_3ch_end, h_7ch_after], start, end, lambda cid, t: 1.0)
+        self.assertIsNotNone(rate_pre)
+        self.assertEqual(rate_pre["from"], start)
+        self.assertEqual(rate_pre["to"], end - 3600)
 
     def test_dropping_a_chain_never_counts_as_chain_expansion(self):
         cur = {

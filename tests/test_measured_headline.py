@@ -303,7 +303,7 @@ class World:
              mock.patch.object(price_fetcher, "llama_prices",
                                side_effect=lambda keys, **k: {x: self.llama[x] for x in keys if x in self.llama}), \
              live_patch:
-            for k in ("ETH_RPC_URL", "ROBINHOOD_RPC_URL", "PROTOCOL_AERO_STAKE_SINCE", "PROTOCOL_AERO_STAKE_ID",
+            for k in ("BASE_RPC_URL", "ETH_RPC_URL", "ROBINHOOD_RPC_URL", "PROTOCOL_AERO_STAKE_SINCE", "PROTOCOL_AERO_STAKE_ID",
                       "TRUSTED_DEX_TOKENS", "DEX_TRUSTED_DEPTH_USD", "ESTIMATED_REWARDS_ENABLED", "YIELD_HISTORY_ENABLED"):
                 if k not in (env or {}):
                     os.environ.pop(k, None)

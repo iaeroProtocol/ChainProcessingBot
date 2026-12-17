@@ -40,7 +40,10 @@ def _env_secret_tokens():
         if not val:
             continue
         if val.startswith(("http://", "https://")):
-            parsed = urlsplit(val)
+            try:
+                parsed = urlsplit(val)
+            except ValueError:
+                continue
             if parsed.password and len(parsed.password) >= 8:
                 tokens.add(parsed.password)
             for seg in parsed.path.split("/"):
