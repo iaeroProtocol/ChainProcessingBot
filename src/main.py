@@ -18,7 +18,7 @@ from github import Github, Auth
 from chain_scanner import ChainScanner
 from github_updater import GitHubUpdater
 from price_fetcher import PriceFetcher
-from job_runtime import JobDeadlineExceeded, RedactingFormatter, job_deadline, redact_value
+from job_runtime import JobDeadlineExceeded, RedactingFormatter, job_deadline, redact, redact_value
 
 from eth_utils import keccak
 TRANSFER_TOPIC = keccak(text="Transfer(address,address,uint256)").hex()
@@ -603,11 +603,10 @@ def _collect_realized_yield(repo, updater: GitHubUpdater, scanner: ChainScanner,
             payload["measurementGeneration"] = claims_state["generation"]
         changed = _push_if_changed(repo, updater, path, payload) or changed
     fresh = payload is not None and not payload.get("stale", True)
-    t7 = (live.get("trailing") or {}).get("7d") if isinstance(live, dict) else None
-    warming = bool(live and live.get("readComplete") and stale_reason and (
+    warming = bool(live and not live.get("stale") and live.get("readComplete") and stale_reason and (
                    "no 7-day window" in stale_reason
                    or "under 1 day" in stale_reason
-                   or (isinstance(t7, dict) and t7.get("chainExpansion"))))
+                   or "chain set expanded" in stale_reason))
     updater.measurement_status = "fresh" if fresh else "warming_up" if warming else "degraded"
     _log_status({"event": "measurement_result", "status": updater.measurement_status})
     return changed
@@ -618,14 +617,14 @@ def _derive_alchemy_url(base_rpc_url, slug: str):
     import re
     if not isinstance(base_rpc_url, str):
         return None
-    m = re.match(r"^https://base-mainnet\.g\.alchemy\.com/v2/([^/?#]+)$", base_rpc_url.strip())
+    m = re.match(r"^https://base-mainnet\.g\.alchemy\.com/v2/([^/?#]+)/?$", base_rpc_url.strip())
     return f"https://{slug}.g.alchemy.com/v2/{m.group(1)}" if m else None
 
 
 def _leaf_rpc_candidates(env_vars, alchemy_slug: str, fallback_url: str, base_rpc_url) -> list:
     """Explicit env var wins; otherwise try Alchemy derived from BASE_RPC_URL first, then the public fallback."""
     for var in env_vars:
-        val = os.environ.get(var)
+        val = (os.environ.get(var) or "").strip()
         if val:
             return [val]
     out = []
@@ -653,8 +652,8 @@ def _build_live_block(scanner: ChainScanner, price_fetcher: PriceFetcher, payloa
     from price_fetcher import MappedPriceFetcher
     token_id = int(os.environ.get("PROTOCOL_AERO_STAKE_ID") or DEFAULT_STAKE_ID)
     default_req = ",".join(str(c) for c in DEFAULT_REQUIRED_CHAINS)
-    required = [int(c.strip()) for c in os.environ.get("REQUIRED_EARNINGS_CHAIN_IDS", default_req).split(",")
-                if c.strip()]
+    req_raw = (os.environ.get("REQUIRED_EARNINGS_CHAIN_IDS") or "").strip() or default_req
+    required = [int(c.strip()) for c in req_raw.split(",") if c.strip()]
     required_set = set(required)
     base_rpc_url = os.environ.get("BASE_RPC_URL") or getattr(getattr(scanner.w3, "provider", None), "endpoint_uri", None)
 
@@ -696,7 +695,7 @@ def _build_live_block(scanner: ChainScanner, price_fetcher: PriceFetcher, payloa
             except Exception as e:
                 last_err = e
         if not connected:
-            logger.warning(f"[position] chain {cid} RPC unavailable ({str(last_err)[:120]}); unmeasured this run")
+            logger.warning(f"[position] chain {cid} RPC unavailable ({redact(last_err)[:120]}); unmeasured this run")
             unreachable.append(cid)
 
     return build_live(

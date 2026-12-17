@@ -638,8 +638,10 @@ class MappedPriceFetcher:
         missing = {a.lower(): self.mapping[a.lower()] for a in addrs
                    if float((out.get(a.lower()) or {}).get("priceUsd", 0.0) or 0.0) <= 0 and a.lower() in self.mapping}
         got = llama_prices(list(missing.values())) if missing else {}
+        got_lc = {k.lower(): v for k, v in got.items()}
         for a, key in missing.items():
-            if key in got:
-                out[a] = {"priceUsd": got[key], "updatedAt": _now(), "source": f"mapped:{key}"}
+            px = got_lc.get(key.lower())
+            if px is not None:
+                out[a] = {"priceUsd": px, "updatedAt": _now(), "source": f"mapped:{key}"}
         return out
 

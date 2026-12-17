@@ -30,6 +30,7 @@ from decimal import Decimal
 from typing import Callable, Dict, List, Optional
 
 from eth_utils import keccak
+from job_runtime import redact
 
 logger = logging.getLogger(__name__)
 
@@ -47,7 +48,7 @@ ARBITRUM_RPC = "https://arb1.arbitrum.io/rpc"                      # env ARB_RPC
 OPTIMISM_CHAIN_ID = 10
 OPTIMISM_RPC = "https://mainnet.optimism.io"                       # env OP_RPC_URL / OPTIMISM_RPC_URL
 INK_CHAIN_ID = 57073
-INK_RPC = "https://rpc-gel.inkonchain.com"                         # env INK_RPC_URL
+INK_RPC = "https://rpc-qnd.inkonchain.com"                         # env INK_RPC_URL
 ELYSIUM_CHAIN_ID = 99901
 ELYSIUM_RPC = "https://rpc.elysium.kinetiq.xyz"                    # env ELYSIUM_RPC_URL
 DEFAULT_REQUIRED_CHAINS = (8453, 1, ROBINHOOD_CHAIN_ID, ARBITRUM_CHAIN_ID, OPTIMISM_CHAIN_ID, INK_CHAIN_ID, ELYSIUM_CHAIN_ID)
@@ -101,15 +102,21 @@ CHAIN_PRICE_MAPS = {
         "0xb47c4c8f73f009cc0c0d3f92b388d13e293f0b65": "coingecko:usd-coin",
         "0xba876237b0f021a6c6d852d6c26e107997cc5e81": "coingecko:hyperliquid",
         "0xe45a355d9e9cad2ad85f2d03e3ee3102a036acf0": "coingecko:kinetiq",
-        "0x248888d396a546a69a188f3deb476964e581e9d0": "hyperliquid:0xfD739d4e423301CE9385c1fb8850539D657C296D",
+        "0x248888d396a546a69a188f3deb476964e581e9d0": "hyperliquid:0xfd739d4e423301ce9385c1fb8850539d657c296d",
         "0xe9c29585eae4b9a55b02a9605aea892b40d972e8": "coingecko:unit-bitcoin",
         "0x0000000000000000000000000000000000000000": "coingecko:hyperliquid",
     },
 }
-# Verified initial LeafVoter / first-allocation block floors so cold scans skip millions of empty pre-launch blocks.
+# Verified chain-wide LeafVoter deploy block floors so cold scans skip empty pre-launch blocks without misclamping
+# arbitrary stakes on chains with earlier allocations.
 CHAIN_START_BLOCK = {
-    INK_CHAIN_ID: 61_312_772,      # #1584 first GaugesAllocated on Ink (16 Nov 2026)
     ELYSIUM_CHAIN_ID: 1_944_917,   # LeafVoter deploy on Elysium (7 Nov 2026)
+}
+# Verified stake-specific first-allocation block floors (applied only in read_chain_position for that token_id).
+STAKE_START_BLOCK = {
+    1584: {
+        INK_CHAIN_ID: 61_312_772,  # #1584 first GaugesAllocated on Ink (16 Nov 2026)
+    },
 }
 # Verified historical leaf gauges on chains onboarded after the initial 3-chain launch (kept separate from
 # FIRST_ALLOCATION_GAUGES so earlier 3-chain assertions stay intact).
@@ -157,6 +164,33 @@ AGG3_ABI = [{"name": "aggregate3", "type": "function", "stateMutability": "payab
                  {"name": "success", "type": "bool"}, {"name": "returnData", "type": "bytes"}]}]}]
 
 
+def _is_log_range_error(e: Exception) -> bool:
+    """Deterministic RPC block-range / payload-size refusal (should lower adaptive cap, not retry)."""
+    msg = str(e).lower()
+    if any(k in msg for k in (
+        "block range", "max block", "range too", "too many results", "more than",
+        "exceed", "response size", "payload too large", "query returned more",
+        "log response size", "413 ", "400 client error", "422 client error",
+        "-32005", "-32602",
+    )):
+        return True
+    return "limit" in msg and "rate limit" not in msg and "429" not in msg
+
+
+def _is_transient_rpc_error(e: Exception) -> bool:
+    """Transient HTTP / transport / rate-limit error (retry with backoff; never clamp log range cap)."""
+    if _is_log_range_error(e):
+        return False
+    msg = str(e).lower()
+    return any(k in msg for k in (
+        "429", "too many", "rate limit",
+        "500 ", "502 ", "503 ", "504 ",
+        "bad gateway", "service unavailable", "gateway time", "internal server error",
+        "timeout", "timed out", "connection", "remotedisconnected", "chunkedencoding",
+        "temporarily unavailable", "reset by peer",
+    ))
+
+
 class ChainReader:
     """Batched, block-pinned eth_calls through Multicall3 (allowFailure) plus chunked eth_getLogs."""
 
@@ -171,7 +205,7 @@ class ChainReader:
             try:
                 return fn()
             except Exception as e:
-                if i == tries - 1 or "429" not in str(e) and "Too Many" not in str(e):
+                if i == tries - 1 or not _is_transient_rpc_error(e):
                     raise
                 time.sleep(2 ** i)
 
@@ -220,12 +254,12 @@ class ChainReader:
             raise ValueError("Missing canonical block hash")
         return value
 
-    def block_at(self, ts: int) -> int:
+    def block_at(self, ts: int, min_block: int = 0) -> int:
         """The last block with timestamp <= ts (0 if none): a galloping search back from the pinned block, then a
         bisection, on block timestamps only (no block-time assumption: Robinhood/Elysium make 10 blocks a second)."""
         if int(ts) >= self.block_ts:
             return self.block
-        floor = CHAIN_START_BLOCK.get(self.chain_id, 0)
+        floor = max(CHAIN_START_BLOCK.get(self.chain_id, 0), int(min_block or 0))
         min_b = floor if floor <= self.block else 0
         hi, step = self.block, 1
         lo = max(min_b, hi - step)
@@ -247,7 +281,8 @@ class ChainReader:
         """All logs in [from_block, to_block (default: the pinned block)] from `addresses` (None: any contract), or
         None if the RPC refuses a range of min_step blocks (the caller then counts the claims as unknown). The range
         per call halves on errors (public/L2 RPCs cap it, e.g. 10k blocks on Ink) and doubles after successes up to
-        the learned non-429 ceiling so a fixed RPC range cap is hit at most once."""
+        the learned range-error ceiling so a fixed RPC range cap is hit at most once without transient 5xx/timeouts
+        permanently throttling the scan."""
         out, fb = [], int(from_block)
         tb_max = self.block if to_block is None else min(int(to_block), self.block)
         flt = {"topics": topics}
@@ -263,12 +298,12 @@ class ChainReader:
             except Exception as e:
                 if step > min_step:
                     step = max(min_step, step // 2)
-                    msg = str(e)
-                    if "429" not in msg and "Too Many" not in msg:
+                    if _is_log_range_error(e):
                         cap = min(cap, step)
                     continue
                 logger.warning(f"[position] chain {self.chain_id}: eth_getLogs refused "
-                               f"({'any address' if addresses is None else f'{len(addresses)} addresses'}): {str(e)[:120]}")
+                               f"({'any address' if addresses is None else f'{len(addresses)} addresses'}): "
+                               f"{redact(e)[:120]}")
                 return None
         return out
 
@@ -417,7 +452,11 @@ def read_chain_position(reader, token_id: int, leaf_voter: str = LEAF_VOTER, reg
 
     def since_block() -> int:
         if since_block_cache[0] is None:
-            since_block_cache[0] = int(reader.block_at(since))
+            stake_floor = STAKE_START_BLOCK.get(int(token_id), {}).get(reader.chain_id, 0)
+            if stake_floor and isinstance(ChainReader, type) and isinstance(reader, ChainReader):
+                since_block_cache[0] = int(reader.block_at(since, min_block=stake_floor))
+            else:
+                since_block_cache[0] = int(reader.block_at(since))
         return since_block_cache[0]
 
     any_from = prev.get("anyFrom") if prev and isinstance(prev.get("anyFrom"), int) else None
@@ -1036,7 +1075,7 @@ def build_live(chain_readers: List[tuple], token_id: int, price_fetchers: Dict[i
             pf = price_fetchers.get(reader.chain_id)
             got = pf.fetch_batch(sorted(toks)) if (pf and toks) else {}
         except Exception as e:
-            logger.warning(f"[position] chain {reader.chain_id} read failed ({str(e)[:160]}); reported as unmeasured")
+            logger.warning(f"[position] chain {reader.chain_id} read failed ({redact(e)[:160]}); reported as unmeasured")
             unmeasured.append(reader.chain_id)
             continue
         chains.append(ch)
@@ -1076,12 +1115,18 @@ def epoch_rate(history: List[dict], start: int, end: int, price: Callable[[int, 
     """Measured earnings between the epoch boundaries `start` and `end`: the complete history points closest to each
     (within `tolerance`), their per-gauge cumulative delta valued at `price`. None unless both exist and nothing is
     left out between them ({"usdPerDay", "from", "to", "days"} otherwise)."""
-    def near(ts):
+    def near(ts, prefer_chains=None):
         c = [h for h in history or [] if isinstance(h, dict) and h.get("schemaVersion") == HISTORY_VERSION
              and h.get("complete") and not h.get("unread")
              and abs(int(h.get("asOf", 0)) - int(ts)) <= tolerance]
+        if prefer_chains:
+            want = set(prefer_chains)
+            same = [h for h in c if set(h.get("chains") or []) == want]
+            if same:
+                c = same
         return min(c, key=lambda h: abs(int(h["asOf"]) - int(ts))) if c else None
-    a, b = near(start), near(end)
+    b = near(end)
+    a = near(start, prefer_chains=(b.get("chains") if b else None))
     if not a or not b or int(b["asOf"]) <= int(a["asOf"]):
         return None
     d = window_delta(b, a, price, {int(k): int(v) for k, v in (b.get("lastAllocated") or {}).items()})

@@ -32,10 +32,14 @@ class SevenChainConfigAndRpcTest(unittest.TestCase):
             main._derive_alchemy_url(base, "elysium-mainnet"),
             "https://elysium-mainnet.g.alchemy.com/v2/test-key-123",
         )
+        self.assertEqual(
+            main._derive_alchemy_url(base + "/", "ink-mainnet"),
+            "https://ink-mainnet.g.alchemy.com/v2/test-key-123",
+        )
         self.assertIsNone(main._derive_alchemy_url("https://mainnet.base.org", "opt-mainnet"))
         self.assertIsNone(main._derive_alchemy_url(None, "opt-mainnet"))
 
-        with mock.patch.dict(os.environ, {}, clear=True):
+        with mock.patch.dict(os.environ, {"OP_RPC_URL": "   "}, clear=True):
             self.assertEqual(
                 main._leaf_rpc_candidates(("OP_RPC_URL", "OPTIMISM_RPC_URL"), "opt-mainnet", pe.OPTIMISM_RPC, base),
                 ["https://opt-mainnet.g.alchemy.com/v2/test-key-123", pe.OPTIMISM_RPC],
@@ -45,6 +49,70 @@ class SevenChainConfigAndRpcTest(unittest.TestCase):
                 main._leaf_rpc_candidates(("OP_RPC_URL", "OPTIMISM_RPC_URL"), "opt-mainnet", pe.OPTIMISM_RPC, base),
                 ["https://custom.op.invalid"],
             )
+
+    def test_redact_scrubs_urllib3_schemeless_alchemy_paths_and_env_tokens(self):
+        import job_runtime as jr
+        secret = "AlchemySecretKey9876543210abcdef"
+        err = (f"HTTPSConnectionPool(host='ink-mainnet.g.alchemy.com', port=443): "
+               f"Max retries exceeded with url: /v2/{secret} (Caused by NewConnectionError)")
+        with mock.patch.dict(os.environ, {"BASE_RPC_URL": f"https://base-mainnet.g.alchemy.com/v2/{secret}"}):
+            cleaned = jr.redact(err)
+            self.assertNotIn(secret, cleaned)
+            self.assertIn("[path redacted]", cleaned)
+            # EVM addresses in normal logs are never scrubbed by env-secret extraction
+            addr = "0x248888d396a546a69a188f3deb476964e581e9d0"
+            self.assertIn(addr, jr.redact(f"token {addr} ok"))
+
+    def test_mapped_price_fetcher_matches_defillama_keys_case_insensitively(self):
+        import price_fetcher as pf_mod
+        base_pf = mock.Mock()
+        base_pf.fetch_batch.return_value = {}
+        khype = "0x248888d396a546a69a188f3deb476964e581e9d0"
+        mapped = pf_mod.MappedPriceFetcher(base_pf, pe.CHAIN_PRICE_MAPS[pe.ELYSIUM_CHAIN_ID])
+        # DefiLlama returns checksummed key even though CHAIN_PRICE_MAPS stores lowercase (or vice versa)
+        llama_key = "hyperliquid:0xfD739d4e423301CE9385c1fb8850539D657C296D"
+        with mock.patch.object(pf_mod, "llama_prices", return_value={llama_key: 42.5}):
+            got = mapped.fetch_batch([khype])
+        self.assertEqual(got[khype]["priceUsd"], 42.5)
+
+    def test_block_at_on_ink_is_unclamped_for_arbitrary_stakes_while_1584_uses_stake_floor(self):
+        w3 = mock.Mock()
+        w3.eth.block_number = 65_000_002
+        w3.eth.get_block.side_effect = lambda b: {"timestamp": 1_700_000_000 + int(b)}
+        w3.to_checksum_address.side_effect = lambda a: a
+        reader = pe.ChainReader(w3, pe.INK_CHAIN_ID, block=65_000_000)
+        # Arbitrary block_at(ts) before #1584's Ink allocation returns the exact pre-61M block, not 61_312_772
+        self.assertEqual(reader.block_at(1_700_000_000 + 59_500_000), 59_500_000)
+        # With stake floor passed explicitly (as read_chain_position does for #1584), clamps to 61_312_772
+        self.assertEqual(
+            reader.block_at(1_700_000_000 + 59_500_000, min_block=pe.STAKE_START_BLOCK[1584][pe.INK_CHAIN_ID]),
+            61_312_772,
+        )
+
+    def test_logs_transient_503_does_not_permanently_lower_range_cap(self):
+        seen_spans = []
+        calls = {"n": 0}
+
+        def fake_get_logs(flt):
+            calls["n"] += 1
+            span = flt["toBlock"] - flt["fromBlock"] + 1
+            seen_spans.append(span)
+            # Exhaust all 3 _retry attempts on chunk 1 with transient 503s so logs() halves once
+            if calls["n"] <= 3:
+                raise RuntimeError("503 Server Error: Service Unavailable")
+            return []
+
+        w3 = mock.Mock()
+        w3.eth.block_number = 100_002
+        w3.eth.get_block.return_value = {"timestamp": 1_800_000_000}
+        w3.eth.get_logs.side_effect = fake_get_logs
+        w3.to_checksum_address.side_effect = lambda a: a
+        reader = pe.ChainReader(w3, 99901, block=100_000)
+        with mock.patch("position_earnings.time.sleep"):
+            res = reader.logs(None, [], from_block=1, to_block=100_000, step=10_000, min_step=500, max_step=1_000_000)
+        self.assertEqual(res, [])
+        # After transient 503 halved 10k -> 5k, subsequent successes must grow past 10k (cap NOT clamped to 5k!)
+        self.assertGreater(max(seen_spans), 10_000)
 
     def test_logs_learns_non_429_block_range_ceiling_once(self):
         """Ink caps eth_getLogs at 10,000 blocks (HTTP 400 at 20,000); ChainReader must not oscillate back into 400s."""
@@ -149,6 +217,15 @@ class ChainExpansionWarmupTest(unittest.TestCase):
                 self.assertEqual(doc["apySource"], "kept")
                 self.assertAlmostEqual(doc["apyPct"], before["apyPct"], places=9)
 
+            # Day 14 crash simulations (M2-H2): _build_live_block fails OR stake_payload fails while prev_live/live has
+            # chainExpansion=True -> MUST report degraded, never warming_up!
+            with mock.patch.object(main, "_build_live_block", side_effect=RuntimeError("boom")):
+                run_seven(RUN0 + 14 * DAY + 3600)
+                self.assertEqual(w.updater.measurement_status, "degraded")
+            with mock.patch.object(ry, "stake_payload", side_effect=RuntimeError("stake boom")):
+                run_seven(RUN0 + 14 * DAY + 7200)
+                self.assertEqual(w.updater.measurement_status, "degraded")
+
             # Day 15 (6 days after expansion): 6-8d window picks day 9's complete 7-chain snapshot -> fresh!
             fresh_doc = run_seven(RUN0 + 15 * DAY)
             self.assertEqual(w.updater.measurement_status, "fresh")
@@ -156,6 +233,23 @@ class ChainExpansionWarmupTest(unittest.TestCase):
             self.assertFalse(fresh_doc["stale"])
             self.assertTrue(fresh_doc["live"]["trailing"]["7d"]["complete"])
             self.assertGreater(fresh_doc["apyPct"], before["apyPct"])
+
+    def test_epoch_rate_prefers_matching_chain_set_near_boundary(self):
+        start, end = RUN0 + 7 * DAY, RUN0 + 14 * DAY
+        g = f"8453:{'0x' + 'a1' * 20}"
+        h_3ch = {"schemaVersion": 2, "complete": True, "unread": [], "asOf": start,
+                 "chains": [8453, 1, 4663], "units": {f"8453:{USDC}": 6},
+                 "gauges": {g: {"rawFees": {USDC: "1000000"}, "rawIncentives": {}}}}
+        h_7ch_start = {"schemaVersion": 2, "complete": True, "unread": [], "asOf": start + 3600,
+                       "chains": list(pe.DEFAULT_REQUIRED_CHAINS), "units": {f"8453:{USDC}": 6},
+                       "gauges": {g: {"rawFees": {USDC: "1000000"}, "rawIncentives": {}}}}
+        h_7ch_end = {"schemaVersion": 2, "complete": True, "unread": [], "asOf": end,
+                     "chains": list(pe.DEFAULT_REQUIRED_CHAINS), "units": {f"8453:{USDC}": 6},
+                     "gauges": {g: {"rawFees": {USDC: "8000000"}, "rawIncentives": {}}}}
+        rate = pe.epoch_rate([h_3ch, h_7ch_start, h_7ch_end], start, end, lambda cid, t: 1.0)
+        self.assertIsNotNone(rate)
+        self.assertEqual(rate["from"], start + 3600)
+        self.assertEqual(rate["to"], end)
 
     def test_dropping_a_chain_never_counts_as_chain_expansion(self):
         cur = {
