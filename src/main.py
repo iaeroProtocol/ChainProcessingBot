@@ -603,39 +603,100 @@ def _collect_realized_yield(repo, updater: GitHubUpdater, scanner: ChainScanner,
             payload["measurementGeneration"] = claims_state["generation"]
         changed = _push_if_changed(repo, updater, path, payload) or changed
     fresh = payload is not None and not payload.get("stale", True)
-    warming = bool(live and live.get("readComplete") and stale_reason and
-                   ("no 7-day window" in stale_reason or "under 1 day" in stale_reason))
+    t7 = (live.get("trailing") or {}).get("7d") if isinstance(live, dict) else None
+    warming = bool(live and live.get("readComplete") and stale_reason and (
+                   "no 7-day window" in stale_reason
+                   or "under 1 day" in stale_reason
+                   or (isinstance(t7, dict) and t7.get("chainExpansion"))))
     updater.measurement_status = "fresh" if fresh else "warming_up" if warming else "degraded"
     _log_status({"event": "measurement_result", "status": updater.measurement_status})
     return changed
 
+
+def _derive_alchemy_url(base_rpc_url, slug: str):
+    """Derive a peer Alchemy network URL from an Alchemy Base RPC URL, or None if not Alchemy Base."""
+    import re
+    if not isinstance(base_rpc_url, str):
+        return None
+    m = re.match(r"^https://base-mainnet\.g\.alchemy\.com/v2/([^/?#]+)$", base_rpc_url.strip())
+    return f"https://{slug}.g.alchemy.com/v2/{m.group(1)}" if m else None
+
+
+def _leaf_rpc_candidates(env_vars, alchemy_slug: str, fallback_url: str, base_rpc_url) -> list:
+    """Explicit env var wins; otherwise try Alchemy derived from BASE_RPC_URL first, then the public fallback."""
+    for var in env_vars:
+        val = os.environ.get(var)
+        if val:
+            return [val]
+    out = []
+    derived = _derive_alchemy_url(base_rpc_url, alchemy_slug)
+    if derived:
+        out.append(derived)
+    out.append(fallback_url)
+    return out
+
+
 def _build_live_block(scanner: ChainScanner, price_fetcher: PriceFetcher, payload: dict, prev_live,
                       claims_state=None) -> dict:
-    """Real-time earnings of the protocol's Aero stake (Base, Ethereum, Robinhood) -> estimated_rewards_usd.json
+    """Real-time earnings of the protocol's Aero stake across all active Aero chains -> estimated_rewards_usd.json
     `live`, plus "_claimsState" and "_prices" for the caller. A chain whose RPC can't be reached is unmeasured."""
     from web3 import Web3
-    from position_earnings import (ChainReader, build_live, staked_aero, DEFAULT_STAKE_ID, FACTORY_REGISTRY_BASE,
-                                   VOTING_ESCROW, ROBINHOOD_CHAIN_ID, ROBINHOOD_RPC, ROBINHOOD_PRICE_MAP)
+    from position_earnings import (
+        ChainReader, build_live, staked_aero, DEFAULT_STAKE_ID, FACTORY_REGISTRY_BASE, VOTING_ESCROW,
+        DEFAULT_REQUIRED_CHAINS, CHAIN_PRICE_MAPS,
+        ROBINHOOD_CHAIN_ID, ROBINHOOD_RPC,
+        ARBITRUM_CHAIN_ID, ARBITRUM_RPC,
+        OPTIMISM_CHAIN_ID, OPTIMISM_RPC,
+        INK_CHAIN_ID, INK_RPC,
+        ELYSIUM_CHAIN_ID, ELYSIUM_RPC,
+    )
     from price_fetcher import MappedPriceFetcher
     token_id = int(os.environ.get("PROTOCOL_AERO_STAKE_ID") or DEFAULT_STAKE_ID)
+    default_req = ",".join(str(c) for c in DEFAULT_REQUIRED_CHAINS)
+    required = [int(c.strip()) for c in os.environ.get("REQUIRED_EARNINGS_CHAIN_IDS", default_req).split(",")
+                if c.strip()]
+    required_set = set(required)
+    base_rpc_url = os.environ.get("BASE_RPC_URL") or getattr(getattr(scanner.w3, "provider", None), "endpoint_uri", None)
 
     base = ChainReader(scanner.w3, 8453)
     readers = [(base, os.environ.get("AERO_FACTORY_REGISTRY") or FACTORY_REGISTRY_BASE)]
     price_fetchers = {8453: price_fetcher}
     unreachable = []
-    for cid, url, lag, pf in (
-        (1, os.environ.get("ETH_RPC_URL") or "https://ethereum-rpc.publicnode.com", 3,
+    leaf_specs = (
+        (1, ("ETH_RPC_URL",), "eth-mainnet", "https://ethereum-rpc.publicnode.com", 3,
          lambda: PriceFetcher(chain_slug="ethereum", cache_file="price_cache_ethereum.json", ttl_sec=300)),
-        (ROBINHOOD_CHAIN_ID, os.environ.get("ROBINHOOD_RPC_URL") or ROBINHOOD_RPC, 20,
+        (ROBINHOOD_CHAIN_ID, ("ROBINHOOD_RPC_URL",), "robinhood-mainnet", ROBINHOOD_RPC, 20,
          lambda: MappedPriceFetcher(PriceFetcher(chain_slug="robinhood", cache_file="price_cache_robinhood.json",
-                                                 ttl_sec=300), ROBINHOOD_PRICE_MAP)),
-    ):
-        try:
-            w3 = Web3(Web3.HTTPProvider(url, request_kwargs={"timeout": 20}))
-            readers.append((ChainReader(w3, cid, block=max(0, int(w3.eth.block_number) - lag)), None))
-            price_fetchers[cid] = pf()
-        except Exception as e:
-            logger.warning(f"[position] chain {cid} RPC unavailable ({str(e)[:120]}); unmeasured this run")
+                                                 ttl_sec=300), CHAIN_PRICE_MAPS[ROBINHOOD_CHAIN_ID])),
+        (ARBITRUM_CHAIN_ID, ("ARB_RPC_URL", "ARBITRUM_RPC_URL"), "arb-mainnet", ARBITRUM_RPC, 20,
+         lambda: MappedPriceFetcher(PriceFetcher(chain_slug="arbitrum", cache_file="price_cache_arbitrum.json",
+                                                 ttl_sec=300), CHAIN_PRICE_MAPS[ARBITRUM_CHAIN_ID])),
+        (OPTIMISM_CHAIN_ID, ("OP_RPC_URL", "OPTIMISM_RPC_URL"), "opt-mainnet", OPTIMISM_RPC, 5,
+         lambda: MappedPriceFetcher(PriceFetcher(chain_slug="optimism", cache_file="price_cache_optimism.json",
+                                                 ttl_sec=300), CHAIN_PRICE_MAPS[OPTIMISM_CHAIN_ID])),
+        (INK_CHAIN_ID, ("INK_RPC_URL",), "ink-mainnet", INK_RPC, 10,
+         lambda: MappedPriceFetcher(PriceFetcher(chain_slug="ink", cache_file="price_cache_ink.json",
+                                                 ttl_sec=300), CHAIN_PRICE_MAPS[INK_CHAIN_ID])),
+        (ELYSIUM_CHAIN_ID, ("ELYSIUM_RPC_URL",), "elysium-mainnet", ELYSIUM_RPC, 100,
+         lambda: MappedPriceFetcher(PriceFetcher(chain_slug="elysium", cache_file="price_cache_elysium.json",
+                                                 ttl_sec=300), CHAIN_PRICE_MAPS[ELYSIUM_CHAIN_ID])),
+    )
+    for cid, env_vars, alchemy_slug, fallback_url, lag, pf in leaf_specs:
+        if required_set and cid not in required_set:
+            continue
+        last_err = None
+        connected = False
+        for url in _leaf_rpc_candidates(env_vars, alchemy_slug, fallback_url, base_rpc_url):
+            try:
+                w3 = Web3(Web3.HTTPProvider(url, request_kwargs={"timeout": 20}))
+                readers.append((ChainReader(w3, cid, block=max(0, int(w3.eth.block_number) - lag)), None))
+                price_fetchers[cid] = pf()
+                connected = True
+                break
+            except Exception as e:
+                last_err = e
+        if not connected:
+            logger.warning(f"[position] chain {cid} RPC unavailable ({str(last_err)[:120]}); unmeasured this run")
             unreachable.append(cid)
 
     return build_live(
@@ -648,8 +709,7 @@ def _build_live_block(scanner: ChainScanner, price_fetcher: PriceFetcher, payloa
         first_allocation=_stake_accrual_start(),
         claims_state=claims_state,
         unreachable=unreachable,
-        required_chains=[int(c.strip()) for c in os.environ.get("REQUIRED_EARNINGS_CHAIN_IDS", "8453,1,4663").split(",")
-                         if c.strip()],
+        required_chains=required,
     )
 
 def _update_yield_history(repo, updater: GitHubUpdater, payload: dict) -> bool:

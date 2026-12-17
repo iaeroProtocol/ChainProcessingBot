@@ -42,12 +42,90 @@ FIRST_ALLOCATION = {1584: 1792635063}                              # #1584 first
 UNMEASURED_CHAINS: List[int] = []                                  # every chain #1584 votes on has an RPC
 ROBINHOOD_CHAIN_ID = 4663
 ROBINHOOD_RPC = "https://rpc.mainnet.chain.robinhood.com"          # env ROBINHOOD_RPC_URL
+ARBITRUM_CHAIN_ID = 42161
+ARBITRUM_RPC = "https://arb1.arbitrum.io/rpc"                      # env ARB_RPC_URL / ARBITRUM_RPC_URL
+OPTIMISM_CHAIN_ID = 10
+OPTIMISM_RPC = "https://mainnet.optimism.io"                       # env OP_RPC_URL / OPTIMISM_RPC_URL
+INK_CHAIN_ID = 57073
+INK_RPC = "https://rpc-gel.inkonchain.com"                         # env INK_RPC_URL
+ELYSIUM_CHAIN_ID = 99901
+ELYSIUM_RPC = "https://rpc.elysium.kinetiq.xyz"                    # env ELYSIUM_RPC_URL
+DEFAULT_REQUIRED_CHAINS = (8453, 1, ROBINHOOD_CHAIN_ID, ARBITRUM_CHAIN_ID, OPTIMISM_CHAIN_ID, INK_CHAIN_ID, ELYSIUM_CHAIN_ID)
 # Robinhood tokens DefiLlama may not price under robinhood:<address>: the DefiLlama key priced instead. Never guessed:
 # a token neither priced nor mapped stays unpriced and the read is incomplete.
 ROBINHOOD_PRICE_MAP = {
     "0x0bd7d308f8e1639fab988df18a8011f41eacad73": "ethereum:0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",  # WETH
     "0x5fc5360d0400a0fd4f2af552add042d716f1d168": "coingecko:global-dollar",                              # USDG
 }
+# Verified DefiLlama fallback keys for leaf chains (used only when <chain>:<address> is unpriced; never guessed).
+CHAIN_PRICE_MAPS = {
+    ROBINHOOD_CHAIN_ID: {
+        **ROBINHOOD_PRICE_MAP,
+        "0x0000000000000000000000000000000000000000": "coingecko:ethereum",
+    },
+    ARBITRUM_CHAIN_ID: {
+        "0xaf88d065e77c8cc2239327c5edb3a432268e5831": "coingecko:usd-coin",
+        "0x004b506865409877c9fa29bfb1eba929984b9bbc": "coingecko:global-dollar",
+        "0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f": "ethereum:0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+        "0x912ce59144191c1204e64559fe8253a0e49e6548": "coingecko:arbitrum",
+        "0x82af49447d8a07e3bd95bd0d56f35241523fbab1": "ethereum:0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+        "0x0000000000000000000000000000000000000000": "coingecko:ethereum",
+    },
+    OPTIMISM_CHAIN_ID: {
+        "0x0b2c639c533813f4aa9d7837caf62653d097ff85": "coingecko:usd-coin",
+        "0x94b008aa00579c1307b0ef2c499ad98a8ce58e58": "coingecko:tether",
+        "0x4200000000000000000000000000000000000042": "coingecko:optimism",
+        "0x4200000000000000000000000000000000000006": "ethereum:0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+        "0x3e29d3a9316dab217754d13b28646b76607c5f04": "coingecko:alchemix-eth",
+        "0x68f180fcce6836688e9084f035309e29bf0a2095": "ethereum:0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+        "0x01bff41798a0bcf287b996046ca68b395dbc1071": "coingecko:usdt0",
+        "0xdc6ff44d5d932cbd77b52e5612ba0529dc6226f1": "coingecko:worldcoin-wld",
+        "0x1f32b1c2345538c0c6f582fcb022739c4a194ebb": "ethereum:0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+        "0xdcb612005417dc906ff72c87df732e5a90d49e11": "coingecko:euro-coin",
+        "0xcb8fa9a76b8e203d8c3797bf438d8fb81ea3326a": "coingecko:alchemix-usd",
+        "0x6c84a8f1c29108f47a79964b5fe888d4f4d0de40": "coingecko:tbtc",
+        "0x03569cc076654f82679c4ba2124d64774781b01d": "coingecko:liquity-bold-2",
+        "0x5a7facb970d094b6c7ff1df0ea68d99e6e73cbff": "ethereum:0xcd5fe23c85820f7b72d0926fc9b05b43e359b7ee",
+        "0x0000000000000000000000000000000000000000": "coingecko:ethereum",
+    },
+    INK_CHAIN_ID: {
+        "0x2d270e6886d130d724215a266106e6832161eaed": "coingecko:usd-coin",
+        "0x0200c29006150606b650577bbe7b6248f58470c1": "coingecko:usdt0",
+        "0x73e0c0d45e048d25fc26fa3159b0aa04bfa4db98": "coingecko:kraken-wrapped-btc",
+        "0x4200000000000000000000000000000000000006": "ethereum:0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+        "0xe343167631d89b6ffc58b88d6b7fb0228795491d": "coingecko:global-dollar",
+        "0xa3d68b74bf0528fdd07263c60d6488749044914b": "ethereum:0xcd5fe23c85820f7b72d0926fc9b05b43e359b7ee",
+        "0x0000000000000000000000000000000000000000": "coingecko:ethereum",
+    },
+    ELYSIUM_CHAIN_ID: {
+        "0xb47c4c8f73f009cc0c0d3f92b388d13e293f0b65": "coingecko:usd-coin",
+        "0xba876237b0f021a6c6d852d6c26e107997cc5e81": "coingecko:hyperliquid",
+        "0xe45a355d9e9cad2ad85f2d03e3ee3102a036acf0": "coingecko:kinetiq",
+        "0x248888d396a546a69a188f3deb476964e581e9d0": "hyperliquid:0xfD739d4e423301CE9385c1fb8850539D657C296D",
+        "0xe9c29585eae4b9a55b02a9605aea892b40d972e8": "coingecko:unit-bitcoin",
+        "0x0000000000000000000000000000000000000000": "coingecko:hyperliquid",
+    },
+}
+# Verified initial LeafVoter / first-allocation block floors so cold scans skip millions of empty pre-launch blocks.
+CHAIN_START_BLOCK = {
+    INK_CHAIN_ID: 61_312_772,      # #1584 first GaugesAllocated on Ink (16 Nov 2026)
+    ELYSIUM_CHAIN_ID: 1_944_917,   # LeafVoter deploy on Elysium (7 Nov 2026)
+}
+# Verified historical leaf gauges on chains onboarded after the initial 3-chain launch (kept separate from
+# FIRST_ALLOCATION_GAUGES so earlier 3-chain assertions stay intact).
+LEAF_SEED_GAUGES = {1584: {
+    ARBITRUM_CHAIN_ID: [
+        "0x2D4EFFa04473CF9B2d94B874565576516f5B0b85", "0x2E956A98e993D8814f9088862be36cC8fC9E86Bc",
+        "0x45d150CdAC47EdeE7E4b7Aebd5113CDEE71bF75d", "0xB78E6CfC4c09304a21886701f32067E1630c30f0",
+        "0xFC2799094fF8D06793CE9c5De474DC0B0DbeE6c3",
+    ],
+    OPTIMISM_CHAIN_ID: [
+        "0x12e5947836a84125e4869cbb462d1b9a4627d249", "0x9be126ecbf42abd2444c3bfbad1ac6ed78b37c05",
+    ],
+    INK_CHAIN_ID: [
+        "0x32132364cf59419fb50683d58B3A0d8456A0BB58", "0xB26b4c3d774294770c7A5D137bc27f72a95b5DE6",
+    ],
+}}
 # #1584's gauges at its first allocation (22 Oct 2026; allocatedGauges(1584) checked on chain on all three chains, on
 # Base also at the allocation block): measured even after a re-vote that happened before the bot first ran
 FIRST_ALLOCATION_GAUGES = {1584: {
@@ -144,16 +222,18 @@ class ChainReader:
 
     def block_at(self, ts: int) -> int:
         """The last block with timestamp <= ts (0 if none): a galloping search back from the pinned block, then a
-        bisection, on block timestamps only (no block-time assumption: Robinhood makes 10 blocks a second)."""
+        bisection, on block timestamps only (no block-time assumption: Robinhood/Elysium make 10 blocks a second)."""
         if int(ts) >= self.block_ts:
             return self.block
+        floor = CHAIN_START_BLOCK.get(self.chain_id, 0)
+        min_b = floor if floor <= self.block else 0
         hi, step = self.block, 1
-        lo = max(0, hi - step)
-        while lo > 0 and self._ts(lo) > int(ts):
+        lo = max(min_b, hi - step)
+        while lo > min_b and self._ts(lo) > int(ts):
             hi, step = lo, step * 2
-            lo = max(0, hi - step)
-        if lo == 0 and self._ts(0) > int(ts):
-            return 0
+            lo = max(min_b, hi - step)
+        if lo == min_b and self._ts(min_b) > int(ts):
+            return min_b
         while hi - lo > 1:
             mid = (lo + hi) // 2
             if self._ts(mid) <= int(ts):
@@ -166,21 +246,26 @@ class ChainReader:
              step: int = 10_000, min_step: int = 500, max_step: int = 1_000_000) -> Optional[list]:
         """All logs in [from_block, to_block (default: the pinned block)] from `addresses` (None: any contract), or
         None if the RPC refuses a range of min_step blocks (the caller then counts the claims as unknown). The range
-        per call halves on errors (public RPCs cap it, e.g. 1000 blocks) and doubles after successes."""
+        per call halves on errors (public/L2 RPCs cap it, e.g. 10k blocks on Ink) and doubles after successes up to
+        the learned non-429 ceiling so a fixed RPC range cap is hit at most once."""
         out, fb = [], int(from_block)
         tb_max = self.block if to_block is None else min(int(to_block), self.block)
         flt = {"topics": topics}
         if addresses is not None:
             flt["address"] = [self.w3.to_checksum_address(a) for a in addresses]
+        cap = max_step
         while fb <= tb_max:
             tb = min(tb_max, fb + step - 1)
             try:
                 out.extend(self._retry(lambda: self.w3.eth.get_logs(dict(flt, fromBlock=fb, toBlock=tb)), tries=3))
                 fb = tb + 1
-                step = min(max_step, step * 2)
+                step = min(cap, step * 2)
             except Exception as e:
                 if step > min_step:
                     step = max(min_step, step // 2)
+                    msg = str(e)
+                    if "429" not in msg and "Too Many" not in msg:
+                        cap = min(cap, step)
                     continue
                 logger.warning(f"[position] chain {self.chain_id}: eth_getLogs refused "
                                f"({'any address' if addresses is None else f'{len(addresses)} addresses'}): {str(e)[:120]}")
@@ -292,7 +377,8 @@ def read_chain_position(reader, token_id: int, leaf_voter: str = LEAF_VOTER, reg
         if on_invalidation:
             on_invalidation(reader.chain_id)
         cs_in = {}
-        extra_gauges = tuple(FIRST_ALLOCATION_GAUGES.get(int(token_id), {}).get(reader.chain_id, []))
+        extra_gauges = (tuple(FIRST_ALLOCATION_GAUGES.get(int(token_id), {}).get(reader.chain_id, []))
+                        + tuple(LEAF_SEED_GAUGES.get(int(token_id), {}).get(reader.chain_id, [])))
     gauges, state = reader.many([
         (leaf_voter, "allocatedGauges(uint256)", [token_id], ["address[]"]),
         (leaf_voter, "tokenStates(uint256)", [token_id], ["address", "uint48", "bool", "uint128"]),
@@ -306,7 +392,8 @@ def read_chain_position(reader, token_id: int, leaf_voter: str = LEAF_VOTER, reg
         if on_invalidation:
             on_invalidation(reader.chain_id)
         cs_in = {}
-        extra_gauges = tuple(FIRST_ALLOCATION_GAUGES.get(int(token_id), {}).get(reader.chain_id, []))
+        extra_gauges = (tuple(FIRST_ALLOCATION_GAUGES.get(int(token_id), {}).get(reader.chain_id, []))
+                        + tuple(LEAF_SEED_GAUGES.get(int(token_id), {}).get(reader.chain_id, [])))
     allocated = [g.lower() for g in (gauges or [])]
     remembered = cs_in.get("gauges") or {}
     if isinstance(remembered, list):                    # 6aefe5c's list form: first-seen unknown
@@ -548,12 +635,18 @@ def _sig(x: float) -> float:
     return float(f"{x:.8g}")
 
 
-def pick_snapshot(history: List[dict], now_ts: int, window: str) -> Optional[dict]:
+def pick_snapshot(history: List[dict], now_ts: int, window: str, cur_chains: Optional[set] = None) -> Optional[dict]:
     """The point closest to the window's target age among those [min, max] old that were read in full (complete, no
-    unread gauge): an incomplete point never ends a window while a complete one is in range (review 8 M-1)."""
+    unread gauge): an incomplete point never ends a window while a complete one is in range (review 8 M-1).
+    When `cur_chains` is given and complete points matching that chain set exist in range, prefer them over older
+    points from before a chain-set expansion."""
     lo, hi, target = WINDOWS[window]
     cands = [h for h in history or [] if lo <= now_ts - int(h.get("asOf", 0)) <= hi
              and h.get("schemaVersion") == HISTORY_VERSION and h.get("complete") and not h.get("unread")]
+    if cur_chains:
+        matching = [h for h in cands if set(h.get("chains") or []) == cur_chains]
+        if matching:
+            cands = matching
     return min(cands, key=lambda h: abs(now_ts - int(h["asOf"]) - target)) if cands else None
 
 
@@ -569,11 +662,12 @@ def window_delta(cur: dict, snap: dict, price: Callable[[int, str], float],
     common = snap_chains & cur_chains
     if not common:
         return None
-    partial = snap_chains != cur_chains          # a chain measured in only one of the two points is left out
+    chain_diff = snap_chains != cur_chains       # a chain measured in only one of the two points is left out
+    other_partial = False
     snap_unread = set(snap.get("unread") or [])
     for key in snap_g:                           # in the older point but not read now: its earnings are missing
         if int(key.split(":")[0]) in common and key not in cur["gauges"]:
-            partial = True
+            other_partial = True
     for key, g in cur["gauges"].items():
         cid = int(key.split(":")[0])
         if cid not in common:
@@ -589,7 +683,7 @@ def window_delta(cur: dict, snap: dict, price: Callable[[int, str], float],
                 fresh = int((last_allocated or {}).get(cid, 0)) > int(snap["asOf"])
             if key in snap_unread or not fresh:
                 # read failed then, or it may hold earnings from before: its whole cumulative would count as earned
-                partial = True
+                other_partial = True
                 continue
         old = snap_g.get(key) or {}
         g_usd = g_fee = 0.0
@@ -603,7 +697,7 @@ def window_delta(cur: dict, snap: dict, price: Callable[[int, str], float],
                 dec = (cur.get("units") or {}).get(unit_key)
                 old_dec = (snap.get("units") or {}).get(unit_key)
                 if not isinstance(dec, int) or (old_amt and old_dec != dec):
-                    partial = True
+                    other_partial = True
                     moved_unpriced = moved_unpriced or amt != old_amt
                     continue
                 d = Decimal(amt - old_amt) / (Decimal(10) ** dec)
@@ -621,8 +715,11 @@ def window_delta(cur: dict, snap: dict, price: Callable[[int, str], float],
         per_gauge[key] = {"usdPerDay": rate, "earned": rate >= ZERO_ALERT_USD_PER_DAY or moved_unpriced}
         total += g_usd
         fees += g_fee
+    partial = chain_diff or other_partial
+    chain_expansion = bool(snap_chains < cur_chains and not other_partial and not negative)
     return {"days": days, "usdPerDay": total / days if days > 0 else 0.0, "feesUsdPerDay": fees / days if days > 0 else 0.0,
-            "gauges": per_gauge, "negative": sorted(set(negative)), "partial": partial}
+            "gauges": per_gauge, "negative": sorted(set(negative)), "partial": partial,
+            "chainExpansion": chain_expansion}
 
 
 def _rates(usd_per_day: float, stake_usd: float, staked_iaero_usd: float, stakers_bps: int, label: str) -> dict:
@@ -798,8 +895,9 @@ def value_live(chains: List[dict], meta: Dict[int, Dict[str, dict]], prices: Dic
     trailing, fees_trailing, deltas, alerts = {}, {}, {}, []
     claims_ok = all(c["claimsScanned"] for c in chains)
     last_allocated = {c["chainId"]: int(c.get("lastAllocated") or 0) for c in chains}
+    cur_chains = set(point["chains"])
     for w in WINDOWS:
-        snap = pick_snapshot(history, now_ts, w)
+        snap = pick_snapshot(history, now_ts, w, cur_chains=cur_chains)
         d = window_delta(point, snap, price, last_allocated) if snap else None
         if not d:
             trailing[w] = fees_trailing[w] = None
@@ -807,6 +905,7 @@ def value_live(chains: List[dict], meta: Dict[int, Dict[str, dict]], prices: Dic
         deltas[w] = d
         meta_w = {"snapshotAsOf": int(snap["asOf"]), "snapshotAgeHours": round((now_ts - int(snap["asOf"])) / 3600.0, 2),
                   "claimsComplete": claims_ok, "partial": d["partial"],
+                  **({"chainExpansion": True} if d.get("chainExpansion") else {}),
                   # both ends in full: this read complete, the snapshot too, nothing left out between them, and no
                   # cumulative amount that fell (a claim not seen)
                   "complete": bool(read_complete and snap.get("complete") and not snap.get("unread")
@@ -912,7 +1011,8 @@ def build_live(chain_readers: List[tuple], token_id: int, price_fetchers: Dict[i
         logger.warning("[position] chain %s: claims invalidated; canonical replay required", cid)
     for reader, registry in chain_readers:
         try:
-            seed = FIRST_ALLOCATION_GAUGES.get(int(token_id), {}).get(reader.chain_id, [])
+            seed = (list(FIRST_ALLOCATION_GAUGES.get(int(token_id), {}).get(reader.chain_id, []))
+                    + list(LEAF_SEED_GAUGES.get(int(token_id), {}).get(reader.chain_id, [])))
             ch = read_chain_position(reader, token_id, registry=registry, first_allocation=first_allocation,
                                      extra_gauges=tuple(prev_g.get(reader.chain_id, [])) + tuple(seed),
                                      claims_state=cs_chains.get(str(reader.chain_id)), on_invalidation=invalidate)

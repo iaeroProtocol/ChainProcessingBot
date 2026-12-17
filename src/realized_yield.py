@@ -228,6 +228,8 @@ def measured_unavailable_reason(live: Optional[dict]) -> str:
     t7 = (live.get("trailing") or {}).get("7d")
     if not isinstance(t7, dict):
         why.append("no 7-day window (no complete history point 6-8 days old)")
+    elif t7.get("chainExpansion"):
+        why.append("7-day window incomplete (partial: chain set expanded)")
     else:
         why.append("7-day window incomplete" + (" (partial)" if t7.get("partial") else ""))
     days = live.get("elapsedDays")

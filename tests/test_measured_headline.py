@@ -288,7 +288,8 @@ class World:
                 self.eth = mock.Mock(block_number=10 ** 9)
 
         slug = {"ethereum": 1, "robinhood": 4663}
-        e = {"EPOCH_STAKING_DISTRIBUTOR": DIST}
+        e = {"EPOCH_STAKING_DISTRIBUTOR": DIST,
+             "REQUIRED_EARNINGS_CHAIN_IDS": ",".join(str(c) for c in self.sims)}
         e.update(env or {})
         live_patch = (mock.patch.object(main, "_build_live_block", side_effect=live_error) if live_error
                       else mock.patch.object(main, "_stake_accrual_start", wraps=main._stake_accrual_start))
