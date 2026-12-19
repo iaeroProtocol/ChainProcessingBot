@@ -4,9 +4,9 @@
   "chains": {
     "8453": {
       "since": 1792635063,
-      "block": 71854086,
-      "blockHash": "0xd62cdced0bdda91ee170aa36d4b392692c9dba12851d4baa10805dad191994a2",
-      "blockTimestamp": 1797561192,
+      "block": 72285186,
+      "blockHash": "0xb60fd16074003ce944a68ef5895869df3d737cb2616c08f6d9446011d549a731",
+      "blockTimestamp": 1797647412,
       "sinceBlock": 52922858,
       "anyFrom": 52922858,
       "gauges": {
@@ -371,8 +371,8 @@
         },
         "0x716f912dc08b800db659da250e5c67c50376a99c": {
           "fees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 839436615,
-            "0xed664536023d8e4b1640c394777d34abaff1df8f": 2687658292140533762955
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 845739599,
+            "0xed664536023d8e4b1640c394777d34abaff1df8f": 2718058284770491676748
           },
           "incentives": {}
         },
@@ -634,15 +634,15 @@
         },
         "0x03083fe7831aec75839b28932b065bbd74dce6f6": {
           "fees": {
-            "0x2ae3f1ec7f1f5012cfeab0185bfc7aa3cf0dec22": 214015811213857899,
-            "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": 788639
+            "0x2ae3f1ec7f1f5012cfeab0185bfc7aa3cf0dec22": 232373022010417943,
+            "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": 873267
           },
           "incentives": {}
         },
         "0x7731193d889d0a731d3f289f79bf764faf0038af": {
           "fees": {
-            "0x4200000000000000000000000000000000000006": 882037254879925075,
-            "0xcb585250f852c6c6bf90434ab21a00f02833a4af": 1672845096
+            "0x4200000000000000000000000000000000000006": 886434069449812351,
+            "0xcb585250f852c6c6bf90434ab21a00f02833a4af": 1682351323
           },
           "incentives": {}
         },
@@ -655,8 +655,8 @@
         },
         "0x2de071c888167e369511554ff8fcf260584bf2c5": {
           "fees": {
-            "0x4200000000000000000000000000000000000006": 119041327439283458,
-            "0xb2000000000000000000002d0ba3164cc74f58b7": 66848102
+            "0x4200000000000000000000000000000000000006": 146199857832636218,
+            "0xb2000000000000000000002d0ba3164cc74f58b7": 83610005
           },
           "incentives": {}
         },
@@ -697,8 +697,8 @@
         },
         "0xf35a9b45e4e9cf25324798e256172db92aea3666": {
           "fees": {
-            "0x526728dbc96689597f85ae4cd716d4f7fccbae9d": 816785167256913870780,
-            "0x7ba6f01772924a82d9626c126347a28299e98c98": 574337775542296949
+            "0x526728dbc96689597f85ae4cd716d4f7fccbae9d": 841093841140310455473,
+            "0x7ba6f01772924a82d9626c126347a28299e98c98": 585583606007775921
           },
           "incentives": {}
         },
@@ -803,8 +803,8 @@
         },
         "0xb629a10bb3ca31596b9a6ebabd4f3a755868530b": {
           "fees": {
-            "0xcb585250f852c6c6bf90434ab21a00f02833a4af": 500531548,
-            "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": 790209
+            "0xcb585250f852c6c6bf90434ab21a00f02833a4af": 551477128,
+            "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": 875609
           },
           "incentives": {}
         },
@@ -889,8 +889,8 @@
         },
         "0x3f0d81773baf395ea1d56e0488206cad80bb1e17": {
           "fees": {
-            "0x4200000000000000000000000000000000000006": 552711959910589941,
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 765440591
+            "0x4200000000000000000000000000000000000006": 604031386886634730,
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 872793678
           },
           "incentives": {}
         },
@@ -945,20 +945,20 @@
         },
         "0x94cfec11ce207b98939098d469b7d4f49069dced": {
           "fees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 130640154,
-            "0xdcdd3a0425770fea7f4d90fd8810e08fde6b2ca9": 4647160566448375093748
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 217568550,
+            "0xdcdd3a0425770fea7f4d90fd8810e08fde6b2ca9": 8000003484118240941434
           },
           "incentives": {
-            "0xdcdd3a0425770fea7f4d90fd8810e08fde6b2ca9": 58071369635908995225090
+            "0xdcdd3a0425770fea7f4d90fd8810e08fde6b2ca9": 85513125721825004578364
           }
         }
       }
     },
     "1": {
       "since": 1792635063,
-      "block": 26654268,
-      "blockHash": "0x7a8d11fa57eac89f9f2fb59e26f1391aebc6828aef5f8ce8c52ba98329cbb6e7",
-      "blockTimestamp": 1797561143,
+      "block": 26661426,
+      "blockHash": "0xb70bddef30c9e60281062613eadff7360e31fc01d070e8c9d1e9fe78a33ee1c6",
+      "blockTimestamp": 1797647363,
       "sinceBlock": 26245079,
       "anyFrom": 26245079,
       "gauges": {
@@ -1089,8 +1089,8 @@
         },
         "0xcb24157f035b7a0d16674eef1d8e52145401bc32": {
           "fees": {
-            "0x40d16fc0246ad3160ccc09b8d0d3a2cd28ae6c2f": 516623416992187215,
-            "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48": 654158
+            "0x40d16fc0246ad3160ccc09b8d0d3a2cd28ae6c2f": 642975090531638723,
+            "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48": 734087
           },
           "incentives": {}
         },
@@ -1112,9 +1112,9 @@
     },
     "4663": {
       "since": 1792635063,
-      "block": 140795590,
-      "blockHash": "0x1a30587eeb77127935d20afeb01962b48b87c8573a723ca6fa4957b48d813be3",
-      "blockTimestamp": 1797561190,
+      "block": 141602204,
+      "blockHash": "0x11fcde0245cdef1fbe1c3e41c2bb77ac6e7f8d66f97e267c1d09cc5f3d2d8da8",
+      "blockTimestamp": 1797647410,
       "sinceBlock": 94757491,
       "anyFrom": 124713837,
       "gauges": {
@@ -1249,8 +1249,8 @@
         },
         "0x796205227536a64793a4f22d172bbad617e1d0cc": {
           "fees": {
-            "0x05a3d1cd21d0c88145e82600e62e7e496e0f222b": 13508194588568649009,
-            "0x5fc5360d0400a0fd4f2af552add042d716f1d168": 49891114
+            "0x05a3d1cd21d0c88145e82600e62e7e496e0f222b": 15385920247392544138,
+            "0x5fc5360d0400a0fd4f2af552add042d716f1d168": 57020500
           },
           "incentives": {}
         },
@@ -1263,8 +1263,8 @@
         },
         "0x0e7758a649bae0efb474cae1c18a69fdc2aef309": {
           "fees": {
-            "0x5e81213613b6b86eab4c6c50d718d34359459786": 115607167933945828,
-            "0x5fc5360d0400a0fd4f2af552add042d716f1d168": 18021428
+            "0x5e81213613b6b86eab4c6c50d718d34359459786": 125018132577676102,
+            "0x5fc5360d0400a0fd4f2af552add042d716f1d168": 20344044
           },
           "incentives": {}
         }
@@ -1272,9 +1272,9 @@
     },
     "42161": {
       "since": 1792635063,
-      "block": 534338901,
-      "blockHash": "0x3b7eae1162dfad516067c101144fbacb0053ebee37f4e0fc163709c634587443",
-      "blockTimestamp": 1797561187,
+      "block": 534647805,
+      "blockHash": "0x4ac3bbcf67405549f29eb117cbf3bc0e837d0f51cf6631a514f404b932c8a3d5",
+      "blockTimestamp": 1797647407,
       "sinceBlock": 517092449,
       "anyFrom": 517092449,
       "gauges": {
@@ -1363,9 +1363,9 @@
     },
     "10": {
       "since": 1792635063,
-      "block": 160981203,
-      "blockHash": "0x343b18ffcd343219f35cfc3d74d75b817cb8d0785c54d54003efa5678bb3293b",
-      "blockTimestamp": 1797561183,
+      "block": 161024313,
+      "blockHash": "0x7c770f707ebd8cf78cb0a17c0666561e8511bc5782ebde53b97260aceeaf1c7e",
+      "blockTimestamp": 1797647403,
       "sinceBlock": 158518143,
       "anyFrom": 158518143,
       "gauges": {
@@ -1465,8 +1465,8 @@
         },
         "0x3774ec8a4dcd1852261f4c29b0306fe02cc0b72e": {
           "fees": {
-            "0x0b2c639c533813f4aa9d7837caf62653d097ff85": 60723603,
-            "0x68f180fcce6836688e9084f035309e29bf0a2095": 138327
+            "0x0b2c639c533813f4aa9d7837caf62653d097ff85": 67158196,
+            "0x68f180fcce6836688e9084f035309e29bf0a2095": 151269
           },
           "incentives": {}
         },
@@ -1481,9 +1481,9 @@
     },
     "57073": {
       "since": 1792635063,
-      "block": 64062772,
-      "blockHash": "0x2faba5c38524c18912153b74c9c7ec7743fcdd76550f4c48bf2756d4a8cef5c5",
-      "blockTimestamp": 1797561183,
+      "block": 64148992,
+      "blockHash": "0x9f394c0b2b12d88fbef6d7b4df0f3d2032ca494ef9ec6eb8358b2d2164d0d178",
+      "blockTimestamp": 1797647403,
       "sinceBlock": 61312772,
       "anyFrom": 61312772,
       "gauges": {
@@ -1516,9 +1516,9 @@
     },
     "99901": {
       "since": 1792635063,
-      "block": 26920796,
-      "blockHash": "0x42de77c130349469668c7c01850292e87c734c4074fac6950f3e6639723acd23",
-      "blockTimestamp": 1797561179,
+      "block": 27530531,
+      "blockHash": "0x9de7687e8aaca34228258757f8630b996ebe28a4055bbecb9a7039b8f4a2e49f",
+      "blockTimestamp": 1797647400,
       "sinceBlock": 1944917,
       "anyFrom": 1944917,
       "gauges": {
@@ -1540,1767 +1540,6 @@
     }
   },
   "history": [
-    {
-      "schemaVersion": 2,
-      "asOf": 1796697271,
-      "chains": [
-        1,
-        4663,
-        8453
-      ],
-      "units": {
-        "8453:0x0b3e328455c4059eeb9e3f84b5543f74e24e7e1b": 18,
-        "8453:0x0c1c1c109fe34733fca54b82d7b46b75cfb71f6e": 18,
-        "8453:0x15d0e0c55a3e7ee67152ad7e89acf164253ff68d": 18,
-        "8453:0x182fa643e5f29d5eca75e7b9cf9336a3fe4620b2": 18,
-        "8453:0x22af33fe49fd1fa80c7149773dde5890d3c76f3b": 18,
-        "8453:0x2ae3f1ec7f1f5012cfeab0185bfc7aa3cf0dec22": 18,
-        "8453:0x311935cd80b76769bf2ecc9d8ab7635b2139cf82": 9,
-        "8453:0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 18,
-        "8453:0x4200000000000000000000000000000000000006": 18,
-        "8453:0x44b63af715d5ef02cc3646a6ce96875e11d69e85": 18,
-        "8453:0x526728dbc96689597f85ae4cd716d4f7fccbae9d": 18,
-        "8453:0x5b2193fdc451c1f847be09ca9d13a4bf60f8c86b": 18,
-        "8453:0x60a3e35cc302bfa44cb288bc5a4f316fdb1adb42": 6,
-        "8453:0x63706e401c06ac8513145b7687a14804d17f814b": 18,
-        "8453:0x696f9436b67233384889472cd7cd58a6fb5df4f1": 18,
-        "8453:0x6985884c4392d348587b19cb9eaaf157f13271cd": 18,
-        "8453:0x767a739d1a152639e9ea1d8c1bd55fdc5b217d7f": 18,
-        "8453:0x7ba6f01772924a82d9626c126347a28299e98c98": 18,
-        "8453:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 6,
-        "8453:0x9d0e8f5b25384c7310cb8c6ae32c8fbeb645d083": 18,
-        "8453:0x9f4c76f421f47b3c234f841f477897f1d895177d": 18,
-        "8453:0xa88594d404727625a9437c3f886c7643872296ae": 18,
-        "8453:0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf": 18,
-        "8453:0xb095274743941e953c746f9c228da9c18bb6ec29": 18,
-        "8453:0xb2000000000000000000000d8ce462e99ee7a47b": 8,
-        "8453:0xb200000000000000000000187f7071d6e321a7d2": 8,
-        "8453:0xb2000000000000000000001e800a7f5189430cd0": 8,
-        "8453:0xb2000000000000000000002d0ba3164cc74f58b7": 8,
-        "8453:0xb200000000000000000000397293cb8cda9a10c5": 8,
-        "8453:0xb200000000000000000000451d033a5000cb479e": 18,
-        "8453:0xb2000000000000000000004884b426556b92883d": 8,
-        "8453:0xb2000000000000000000004c27f6523082f41d01": 18,
-        "8453:0xb20000000000000000000058b8c947e44011dfe6": 8,
-        "8453:0xb20000000000000000000078ee7ce2fe4908108c": 8,
-        "8453:0xb2000000000000000000007b9fcbd005511acbd5": 8,
-        "8453:0xb2000000000000000000007d16372840df4dabbe": 8,
-        "8453:0xb2000000000000000000008501b13360000cb2ec": 8,
-        "8453:0xb2000000000000000000008bc8786b856e61707c": 8,
-        "8453:0xb200000000000000000000ab99cfa739e253872b": 8,
-        "8453:0xb200000000000000000000c2e324d24d7eecd1fb": 8,
-        "8453:0xb200000000000000000000cfbdf64a8706a94a01": 18,
-        "8453:0xb200000000000000000000d9192b6b456483c2e8": 8,
-        "8453:0xb200000000000000000000fd2f87532b90095211": 8,
-        "8453:0xb3b32f9f8827d4634fe7d973fa1034ec9fddb3b3": 18,
-        "8453:0xb80194e3868511b8f43e1d5d6e255cd9e7c3e7dd": 18,
-        "8453:0xbaa5cc21fd487b8fcc2f632f3f4e8d37262a0842": 18,
-        "8453:0xc1cba3fcea344f92d9239c08c0568f6f2f0ee452": 18,
-        "8453:0xcb585250f852c6c6bf90434ab21a00f02833a4af": 6,
-        "8453:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": 8,
-        "8453:0xed664536023d8e4b1640c394777d34abaff1df8f": 18,
-        "8453:0xed6e000def95780fb89734c07ee2ce9f6dcaf110": 18,
-        "8453:0xeeee77bc7e82c0d4166d52f58239d4c5bf41eeee": 18,
-        "8453:0xf3df0a31ec5ea438150987805e841f960b9471b6": 18,
-        "8453:0xf4d97f2da56e8c3098f3a8d538db630a2606a024": 18,
-        "8453:0xfb31f85a8367210b2e4ed2360d2da9dc2d2ccc95": 18,
-        "8453:0xfde4c96c8593536e31f229ea8f37b2ada2699bb2": 6,
-        "1:0x4c9edd5852cd905f086c759e8383e09bff1e68b3": 18,
-        "1:0x6440f144b7e50d6a8439336510312d2f54beb01d": 18,
-        "1:0x6982508145454ce325ddbe47a25d4ec3d2311933": 18,
-        "1:0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48": 6,
-        "1:0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": 18,
-        "1:0xdac17f958d2ee523a2206206994597c13d831ec7": 6,
-        "1:0xe343167631d89b6ffc58b88d6b7fb0228795491d": 6,
-        "4663:0x020bfc650a365f8bb26819deaabf3e21291018b4": 18,
-        "4663:0x0bd7d308f8e1639fab988df18a8011f41eacad73": 18,
-        "4663:0x117cc2133c37b721f49de2a7a74833232b3b4c0c": 18,
-        "4663:0x2e8c31162b855a2ffa90f6f8634643ad6f111e18": 18,
-        "4663:0x39dbed3a2bd333467115de45665cc57f813c4571": 18,
-        "4663:0x4a0e65a3eccec6dbe60ae065f2e7bb85fae35eea": 18,
-        "4663:0x5fc5360d0400a0fd4f2af552add042d716f1d168": 6,
-        "4663:0xaa07a0e9209e16ac99708c3ec70159c6ef3128a3": 18,
-        "4663:0xd0601ce157db5bdc3162bbac2a2c8af5320d9eec": 18,
-        "4663:0xec262a75e413fafd0df80480274532c79d42da09": 18
-      },
-      "blocks": {
-        "8453": {
-          "number": 67534451,
-          "hash": "0x79ef62212258279573f5db96c4c38a44989e22e9b017d41478faa909c5fc9910"
-        },
-        "1": {
-          "number": 26582550,
-          "hash": "0x8c4573098adfb989767cfdfdeba01da3f9f679948cc6fd7c93a1b229a6ee5e30"
-        },
-        "4663": {
-          "number": 132738541,
-          "hash": "0xc8b06f2211b68b886a247a78618c402601399172699ed11f12c78f56fbae714f"
-        }
-      },
-      "accruedUSD": 58530.011,
-      "feesCumUSD": 55638.521,
-      "gauges": {
-        "8453:0xdef20c7f935b5baab283302eb248d023575c1862": {
-          "active": true,
-          "firstSeen": 1793649547,
-          "firstActive": false,
-          "usd": 3430.6388,
-          "rawFees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "1832413529",
-            "0xb200000000000000000000397293cb8cda9a10c5": "214962227"
-          },
-          "rawIncentives": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "80391519461665819522"
-          },
-          "fees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 1832.4135,
-            "0xb200000000000000000000397293cb8cda9a10c5": 2.1496223
-          },
-          "incentives": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 80.391519
-          }
-        },
-        "8453:0xf79bc641fa325ece8499d962b3c412295e711eec": {
-          "active": true,
-          "firstSeen": 1795141931,
-          "firstActive": true,
-          "usd": 384.12642,
-          "rawFees": {
-            "0x4200000000000000000000000000000000000006": "127575813025360058",
-            "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf": "8455452124145381001"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x4200000000000000000000000000000000000006": 0.12757581,
-            "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf": 8.4554521
-          },
-          "incentives": {}
-        },
-        "8453:0xe300153b7a51c02a47cb8b78c76f97e7bc5ddbe7": {
-          "active": true,
-          "firstSeen": 1793932435,
-          "firstActive": true,
-          "usd": 1836.6072,
-          "rawFees": {
-            "0x4200000000000000000000000000000000000006": "627331223155268757",
-            "0xcb585250f852c6c6bf90434ab21a00f02833a4af": "1184102549"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x4200000000000000000000000000000000000006": 0.62733122,
-            "0xcb585250f852c6c6bf90434ab21a00f02833a4af": 1184.1025
-          },
-          "incentives": {}
-        },
-        "8453:0xe028ab34c8c534f6efa073d9d470bf1bee0c74ab": {
-          "active": true,
-          "firstSeen": 1795314867,
-          "firstActive": true,
-          "usd": 802.8885,
-          "rawFees": {
-            "0x311935cd80b76769bf2ecc9d8ab7635b2139cf82": "6586314128",
-            "0x4200000000000000000000000000000000000006": "285913369441870475"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x311935cd80b76769bf2ecc9d8ab7635b2139cf82": 6.5863141,
-            "0x4200000000000000000000000000000000000006": 0.28591337
-          },
-          "incentives": {}
-        },
-        "8453:0xe7977774210874fc95e2975b799906cc3bbfa399": {
-          "active": true,
-          "firstSeen": 1793759683,
-          "firstActive": true,
-          "usd": 3694.4307,
-          "rawFees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "1851178104",
-            "0xb200000000000000000000c2e324d24d7eecd1fb": "528930219"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 1851.1781,
-            "0xb200000000000000000000c2e324d24d7eecd1fb": 5.2893022
-          },
-          "incentives": {}
-        },
-        "8453:0xd8c0e093327b5dfb3e654ec520ff2100c3c20f76": {
-          "active": true,
-          "firstSeen": 1793932435,
-          "firstActive": true,
-          "usd": 55.336899,
-          "rawFees": {
-            "0x4200000000000000000000000000000000000006": "16317994368085452",
-            "0xb2000000000000000000002d0ba3164cc74f58b7": "11052037"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x4200000000000000000000000000000000000006": 0.016317994,
-            "0xb2000000000000000000002d0ba3164cc74f58b7": 0.11052037
-          },
-          "incentives": {}
-        },
-        "8453:0xa1671ce478048118a515c59aacb625ca51e9e832": {
-          "active": true,
-          "firstSeen": 1795919711,
-          "firstActive": true,
-          "usd": 89.268571,
-          "rawFees": {
-            "0x696f9436b67233384889472cd7cd58a6fb5df4f1": "896508365302052588431",
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "44677007"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x696f9436b67233384889472cd7cd58a6fb5df4f1": 896.50837,
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 44.677007
-          },
-          "incentives": {}
-        },
-        "8453:0x1d12ef783d557393a2780cb39a9d288ade8c13b6": {
-          "active": true,
-          "firstSeen": 1795919711,
-          "firstActive": true,
-          "usd": 637.61786,
-          "rawFees": {
-            "0x4200000000000000000000000000000000000006": "220833381556765584",
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "319437310"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x4200000000000000000000000000000000000006": 0.22083338,
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 319.43731
-          },
-          "incentives": {}
-        },
-        "8453:0x93f12d770f03dd296ada46b590a129ce7816580b": {
-          "active": true,
-          "firstSeen": 1794191632,
-          "firstActive": true,
-          "usd": 211.77957,
-          "rawFees": {
-            "0x4200000000000000000000000000000000000006": "39469703124740135",
-            "0x767a739d1a152639e9ea1d8c1bd55fdc5b217d7f": "64253953043170952126339"
-          },
-          "rawIncentives": {
-            "0x767a739d1a152639e9ea1d8c1bd55fdc5b217d7f": "15116520229140239156936"
-          },
-          "fees": {
-            "0x4200000000000000000000000000000000000006": 0.039469703,
-            "0x767a739d1a152639e9ea1d8c1bd55fdc5b217d7f": 64253.953
-          },
-          "incentives": {
-            "0x767a739d1a152639e9ea1d8c1bd55fdc5b217d7f": 15116.52
-          }
-        },
-        "8453:0x81189366762ce456db7cf81181785bf22b5baec6": {
-          "active": true,
-          "firstSeen": 1793759683,
-          "firstActive": true,
-          "usd": 817.52341,
-          "rawFees": {
-            "0x311935cd80b76769bf2ecc9d8ab7635b2139cf82": "6882428026",
-            "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": "867333"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x311935cd80b76769bf2ecc9d8ab7635b2139cf82": 6.882428,
-            "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": 0.00867333
-          },
-          "incentives": {}
-        },
-        "8453:0x77bf070d246c5b2823c9c8059d0e26b88b614c91": {
-          "active": true,
-          "firstSeen": 1794537284,
-          "firstActive": true,
-          "usd": 321.21628,
-          "rawFees": {
-            "0xcb585250f852c6c6bf90434ab21a00f02833a4af": "215766041",
-            "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": "320746"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0xcb585250f852c6c6bf90434ab21a00f02833a4af": 215.76604,
-            "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": 0.00320746
-          },
-          "incentives": {}
-        },
-        "8453:0x4e054a8542d5b772ab1bda187f14208274c9867a": {
-          "active": true,
-          "firstSeen": 1796610722,
-          "firstActive": true,
-          "usd": 96.085155,
-          "rawFees": {
-            "0x4200000000000000000000000000000000000006": "32703270378051090",
-            "0xb20000000000000000000078ee7ce2fe4908108c": "37097532"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x4200000000000000000000000000000000000006": 0.03270327,
-            "0xb20000000000000000000078ee7ce2fe4908108c": 0.37097532
-          },
-          "incentives": {}
-        },
-        "8453:0x232d0c6acdfe5c8c834bb51b70d579bef2541a54": {
-          "active": true,
-          "firstSeen": 1796610722,
-          "firstActive": true,
-          "usd": 57.240494,
-          "rawFees": {
-            "0x182fa643e5f29d5eca75e7b9cf9336a3fe4620b2": "36046166717990691233",
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "26333041"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x182fa643e5f29d5eca75e7b9cf9336a3fe4620b2": 36.046167,
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 26.333041
-          },
-          "incentives": {}
-        },
-        "8453:0x230ec639ae09b4cdea38b5665910e3b10f1b8eb8": {
-          "active": true,
-          "firstSeen": 1793759683,
-          "firstActive": true,
-          "usd": 213.47588,
-          "rawFees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "118762685",
-            "0xb20000000000000000000078ee7ce2fe4908108c": "71763317"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 118.76269,
-            "0xb20000000000000000000078ee7ce2fe4908108c": 0.71763317
-          },
-          "incentives": {}
-        },
-        "8453:0x5c7974887d29ad70aef991dc4d5ed51a60d108a9": {
-          "active": true,
-          "firstSeen": 1793932435,
-          "firstActive": true,
-          "usd": 999.12733,
-          "rawFees": {
-            "0x526728dbc96689597f85ae4cd716d4f7fccbae9d": "630836931720282916178",
-            "0x7ba6f01772924a82d9626c126347a28299e98c98": "411741715848002819"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x526728dbc96689597f85ae4cd716d4f7fccbae9d": 630.83693,
-            "0x7ba6f01772924a82d9626c126347a28299e98c98": 0.41174172
-          },
-          "incentives": {}
-        },
-        "8453:0x1dd07350114baf9fa8d9caf91cd5a3480d34ec6f": {
-          "active": true,
-          "firstSeen": 1793649547,
-          "firstActive": false,
-          "usd": 1434.6678,
-          "rawFees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "757214161",
-            "0xed664536023d8e4b1640c394777d34abaff1df8f": "2341824590554030516688"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 757.21416,
-            "0xed664536023d8e4b1640c394777d34abaff1df8f": 2341.8246
-          },
-          "incentives": {}
-        },
-        "8453:0x694fdc6b6bfdf5186e04516f699d643dc4c5c9b4": {
-          "active": false,
-          "firstSeen": 1793649547,
-          "firstActive": true,
-          "usd": 970.82658,
-          "rawFees": {
-            "0x4200000000000000000000000000000000000006": "333891747202785206",
-            "0xbaa5cc21fd487b8fcc2f632f3f4e8d37262a0842": "376430320501209491314"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x4200000000000000000000000000000000000006": 0.33389175,
-            "0xbaa5cc21fd487b8fcc2f632f3f4e8d37262a0842": 376.43032
-          },
-          "incentives": {}
-        },
-        "8453:0xb3b8d636d59b71eab86cd36ab4c94c1c2dfbce70": {
-          "active": false,
-          "firstSeen": 1793649547,
-          "firstActive": true,
-          "usd": 59.43917,
-          "rawFees": {
-            "0x4200000000000000000000000000000000000006": "21880459841758972",
-            "0x6985884c4392d348587b19cb9eaaf157f13271cd": "33907121046503127496"
-          },
-          "rawIncentives": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "17274214881172324180",
-            "0x4200000000000000000000000000000000000006": "5068550068293"
-          },
-          "fees": {
-            "0x4200000000000000000000000000000000000006": 0.02188046,
-            "0x6985884c4392d348587b19cb9eaaf157f13271cd": 33.907121
-          },
-          "incentives": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 17.274215,
-            "0x4200000000000000000000000000000000000006": 5.0685501e-06
-          }
-        },
-        "8453:0x9f4594cc94c373141242fa2ca199c5f78e1662e5": {
-          "active": false,
-          "firstSeen": 1793759683,
-          "firstActive": true,
-          "usd": 1128.6722,
-          "rawFees": {
-            "0x311935cd80b76769bf2ecc9d8ab7635b2139cf82": "8022149107",
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "652553589"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x311935cd80b76769bf2ecc9d8ab7635b2139cf82": 8.0221491,
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 652.55359
-          },
-          "incentives": {}
-        },
-        "8453:0x58c012ec3dd4d44af2415a111efff69f879fe0f6": {
-          "active": false,
-          "firstSeen": 1794364459,
-          "firstActive": true,
-          "usd": 206.66358,
-          "rawFees": {
-            "0x526728dbc96689597f85ae4cd716d4f7fccbae9d": "35927774488547552753",
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "23811000"
-          },
-          "rawIncentives": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "154042714"
-          },
-          "fees": {
-            "0x526728dbc96689597f85ae4cd716d4f7fccbae9d": 35.927774,
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 23.811
-          },
-          "incentives": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 154.04271
-          }
-        },
-        "8453:0x4b04159458e5db5f5ff18fc05c9d16da583da2f5": {
-          "active": false,
-          "firstSeen": 1796351418,
-          "firstActive": true,
-          "usd": 42.942214,
-          "rawFees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "22899701",
-            "0xb20000000000000000000058b8c947e44011dfe6": "33942378"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 22.899701,
-            "0xb20000000000000000000058b8c947e44011dfe6": 0.33942378
-          },
-          "incentives": {}
-        },
-        "8453:0x2f68e89ad5176d1fca1b4cac7265536a539807e7": {
-          "active": false,
-          "firstSeen": 1793649547,
-          "firstActive": false,
-          "usd": 756.3566,
-          "rawFees": {
-            "0x4200000000000000000000000000000000000006": "218123721242172404",
-            "0xfde4c96c8593536e31f229ea8f37b2ada2699bb2": "442344940"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x4200000000000000000000000000000000000006": 0.21812372,
-            "0xfde4c96c8593536e31f229ea8f37b2ada2699bb2": 442.34494
-          },
-          "incentives": {}
-        },
-        "8453:0x25750d650f3ff6876ba80f9eae47618a3db95113": {
-          "active": false,
-          "firstSeen": 1794537284,
-          "firstActive": true,
-          "usd": 202.81796,
-          "rawFees": {
-            "0x4200000000000000000000000000000000000006": "55569057309122809",
-            "0x63706e401c06ac8513145b7687a14804d17f814b": "1429194010853783974"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x4200000000000000000000000000000000000006": 0.055569057,
-            "0x63706e401c06ac8513145b7687a14804d17f814b": 1.429194
-          },
-          "incentives": {}
-        },
-        "8453:0x165781eeaeff7658076f0b73a0c44a4d111b3534": {
-          "active": false,
-          "firstSeen": 1794364459,
-          "firstActive": true,
-          "usd": 314.08257,
-          "rawFees": {
-            "0x4200000000000000000000000000000000000006": "28529037280599379",
-            "0x7ba6f01772924a82d9626c126347a28299e98c98": "33658602755058996"
-          },
-          "rawIncentives": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "232672279"
-          },
-          "fees": {
-            "0x4200000000000000000000000000000000000006": 0.028529037,
-            "0x7ba6f01772924a82d9626c126347a28299e98c98": 0.033658603
-          },
-          "incentives": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 232.67228
-          }
-        },
-        "8453:0x4a870ac2a047909c1ab791f8d7176d33bc2d60eb": {
-          "active": false,
-          "firstSeen": 1793932435,
-          "firstActive": true,
-          "usd": 1188.0105,
-          "rawFees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "559019822",
-            "0xf4d97f2da56e8c3098f3a8d538db630a2606a024": "342387896511506981"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 559.01982,
-            "0xf4d97f2da56e8c3098f3a8d538db630a2606a024": 0.3423879
-          },
-          "incentives": {}
-        },
-        "8453:0x8b5670678192519c9847d235011c82a34aee495d": {
-          "active": false,
-          "firstSeen": 1793649547,
-          "firstActive": false,
-          "usd": 599.30982,
-          "rawFees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "290084411",
-            "0xb200000000000000000000fd2f87532b90095211": "40487420"
-          },
-          "rawIncentives": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "98345581254834711137"
-          },
-          "fees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 290.08441,
-            "0xb200000000000000000000fd2f87532b90095211": 0.4048742
-          },
-          "incentives": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 98.345581
-          }
-        },
-        "8453:0x89d6eef2f1403a4bc045dc9f994e30f518ecbfe4": {
-          "active": false,
-          "firstSeen": 1794710171,
-          "firstActive": true,
-          "usd": 259.33307,
-          "rawFees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "122535448",
-            "0xb2000000000000000000002d0ba3164cc74f58b7": "47508622"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 122.53545,
-            "0xb2000000000000000000002d0ba3164cc74f58b7": 0.47508622
-          },
-          "incentives": {}
-        },
-        "8453:0xa958059616fae8cc0778662b3f033afa582d7576": {
-          "active": false,
-          "firstSeen": 1793649547,
-          "firstActive": false,
-          "usd": 1589.9376,
-          "rawFees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "933952031",
-            "0xb2000000000000000000004884b426556b92883d": "1020869628"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 933.95203,
-            "0xb2000000000000000000004884b426556b92883d": 10.208696
-          },
-          "incentives": {}
-        },
-        "8453:0x0201fb8297b493c084d201721d816fd414bbfcfa": {
-          "active": false,
-          "firstSeen": 1795141931,
-          "firstActive": true,
-          "usd": 884.6518,
-          "rawFees": {
-            "0x4200000000000000000000000000000000000006": "274097424124342911",
-            "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf": "20672080191330999763"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x4200000000000000000000000000000000000006": 0.27409742,
-            "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf": 20.67208
-          },
-          "incentives": {}
-        },
-        "8453:0x74a30b3357121a822adb91a539f4b11b5fb7cb3f": {
-          "active": false,
-          "firstSeen": 1793649547,
-          "firstActive": false,
-          "usd": 2368.3752,
-          "rawFees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "1336475161",
-            "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": "2188247"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 1336.4752,
-            "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": 0.02188247
-          },
-          "incentives": {}
-        },
-        "8453:0x45eca41693d06c50784b9564457b7741f2914bd3": {
-          "active": false,
-          "firstSeen": 1794364459,
-          "firstActive": true,
-          "usd": 1243.2528,
-          "rawFees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "595300815",
-            "0xb2000000000000000000008bc8786b856e61707c": "99340242"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 595.30081,
-            "0xb2000000000000000000008bc8786b856e61707c": 0.99340242
-          },
-          "incentives": {}
-        },
-        "8453:0x81c1c1c657bebca536c4858661bb0a55de80d768": {
-          "active": false,
-          "firstSeen": 1794364459,
-          "firstActive": true,
-          "usd": 1101.2632,
-          "rawFees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "515425018",
-            "0xb2000000000000000000007d16372840df4dabbe": "329499439"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 515.42502,
-            "0xb2000000000000000000007d16372840df4dabbe": 3.2949944
-          },
-          "incentives": {}
-        },
-        "8453:0x512138372510fd89240fa78d3834f01614204b63": {
-          "active": false,
-          "firstSeen": 1794710171,
-          "firstActive": true,
-          "usd": 921.16427,
-          "rawFees": {
-            "0x4200000000000000000000000000000000000006": "312886014831188298",
-            "0x9d0e8f5b25384c7310cb8c6ae32c8fbeb645d083": "1434790130752632462235"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x4200000000000000000000000000000000000006": 0.31288601,
-            "0x9d0e8f5b25384c7310cb8c6ae32c8fbeb645d083": 1434.7901
-          },
-          "incentives": {}
-        },
-        "8453:0xf174d6de66b1b5d5343b95a46b206a043b131283": {
-          "active": false,
-          "firstSeen": 1794364459,
-          "firstActive": true,
-          "usd": 2204.5876,
-          "rawFees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "1132399363",
-            "0xb200000000000000000000ab99cfa739e253872b": "233724177"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 1132.3994,
-            "0xb200000000000000000000ab99cfa739e253872b": 2.3372418
-          },
-          "incentives": {}
-        },
-        "8453:0x79fc4cbd860e3528f092bd7d9261e0cd141a4803": {
-          "active": false,
-          "firstSeen": 1793932435,
-          "firstActive": true,
-          "usd": 285.56399,
-          "rawFees": {
-            "0xb2000000000000000000004884b426556b92883d": "204187197",
-            "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": "327299"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0xb2000000000000000000004884b426556b92883d": 2.041872,
-            "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": 0.00327299
-          },
-          "incentives": {}
-        },
-        "8453:0xfa66e7f39cd27f2c16ad25080e57e30ba2abf043": {
-          "active": false,
-          "firstSeen": 1793932435,
-          "firstActive": true,
-          "usd": 378.45308,
-          "rawFees": {
-            "0x2ae3f1ec7f1f5012cfeab0185bfc7aa3cf0dec22": "113271037237442491",
-            "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": "406987"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x2ae3f1ec7f1f5012cfeab0185bfc7aa3cf0dec22": 0.11327104,
-            "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": 0.00406987
-          },
-          "incentives": {}
-        },
-        "8453:0x2e82b394aaa198aef7f689c1b183c66b9a6dddb4": {
-          "active": false,
-          "firstSeen": 1796005972,
-          "firstActive": true,
-          "usd": 42.818398,
-          "rawFees": {
-            "0x15d0e0c55a3e7ee67152ad7e89acf164253ff68d": "352635001054859360",
-            "0x4200000000000000000000000000000000000006": "15463856990434854"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x15d0e0c55a3e7ee67152ad7e89acf164253ff68d": 0.352635,
-            "0x4200000000000000000000000000000000000006": 0.015463857
-          },
-          "incentives": {}
-        },
-        "8453:0x2e45bbaeebd8e00bbb838bc885e5332cd8829d4f": {
-          "active": false,
-          "firstSeen": 1793759683,
-          "firstActive": true,
-          "usd": 755.66506,
-          "rawFees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "416149375",
-            "0xb200000000000000000000d9192b6b456483c2e8": "133009024"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 416.14938,
-            "0xb200000000000000000000d9192b6b456483c2e8": 1.3300902
-          },
-          "incentives": {}
-        },
-        "8453:0xa06fd10bb776e511c46243c03baa3427f5bf656f": {
-          "active": false,
-          "firstSeen": 1793649547,
-          "firstActive": false,
-          "usd": 1041.8055,
-          "rawFees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "546581022",
-            "0xb200000000000000000000451d033a5000cb479e": "8450475322920149358"
-          },
-          "rawIncentives": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "7845971064391198217"
-          },
-          "fees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 546.58102,
-            "0xb200000000000000000000451d033a5000cb479e": 8.4504753
-          },
-          "incentives": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 7.8459711
-          }
-        },
-        "8453:0x0ccf7cb21169934f4686cb895518aa179bfcea53": {
-          "active": false,
-          "firstSeen": 1793759683,
-          "firstActive": true,
-          "usd": 326.55088,
-          "rawFees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "163311235",
-            "0xb2000000000000000000007b9fcbd005511acbd5": "125905498"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 163.31124,
-            "0xb2000000000000000000007b9fcbd005511acbd5": 1.259055
-          },
-          "incentives": {}
-        },
-        "8453:0x015000ecbbde71a684ce8b7454b44e8b478e5c5b": {
-          "active": false,
-          "firstSeen": 1795660556,
-          "firstActive": true,
-          "usd": 188.54256,
-          "rawFees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "2491295",
-            "0x9f4c76f421f47b3c234f841f477897f1d895177d": "47216980235680115335"
-          },
-          "rawIncentives": {
-            "0x9f4c76f421f47b3c234f841f477897f1d895177d": "5088317193673369998541",
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "124267"
-          },
-          "fees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 2.491295,
-            "0x9f4c76f421f47b3c234f841f477897f1d895177d": 47.21698
-          },
-          "incentives": {
-            "0x9f4c76f421f47b3c234f841f477897f1d895177d": 5088.3172,
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 0.124267
-          }
-        },
-        "8453:0x6dca50a328ac12bf9a475f81c9d351ccf77f61d2": {
-          "active": false,
-          "firstSeen": 1793932435,
-          "firstActive": true,
-          "usd": 487.24513,
-          "rawFees": {
-            "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf": "9581409925023988753",
-            "0xf4d97f2da56e8c3098f3a8d538db630a2606a024": "141669505889434100"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf": 9.5814099,
-            "0xf4d97f2da56e8c3098f3a8d538db630a2606a024": 0.14166951
-          },
-          "incentives": {}
-        },
-        "8453:0xe8a338f95acf0015a01c3b0fc484c6333477d956": {
-          "active": false,
-          "firstSeen": 1794710171,
-          "firstActive": true,
-          "usd": 320.11756,
-          "rawFees": {
-            "0x4200000000000000000000000000000000000006": "100874602344257579",
-            "0xb2000000000000000000004c27f6523082f41d01": "41357321679417261770693"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x4200000000000000000000000000000000000006": 0.1008746,
-            "0xb2000000000000000000004c27f6523082f41d01": 41357.322
-          },
-          "incentives": {}
-        },
-        "8453:0xfcb69fa140fb835169bc6c74ee9363f752edcb7a": {
-          "active": false,
-          "firstSeen": 1793649547,
-          "firstActive": false,
-          "usd": 55.848181,
-          "rawFees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "28146897",
-            "0xeeee77bc7e82c0d4166d52f58239d4c5bf41eeee": "17459405094523240712"
-          },
-          "rawIncentives": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "41319968006328472120"
-          },
-          "fees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 28.146897,
-            "0xeeee77bc7e82c0d4166d52f58239d4c5bf41eeee": 17.459405
-          },
-          "incentives": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 41.319968
-          }
-        },
-        "8453:0xc9fba11efd440c8e99b8cf9f24b99559e12bd178": {
-          "active": false,
-          "firstSeen": 1795487719,
-          "firstActive": true,
-          "usd": 59.033835,
-          "rawFees": {
-            "0x60a3e35cc302bfa44cb288bc5a4f316fdb1adb42": "28044093",
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "28581172"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x60a3e35cc302bfa44cb288bc5a4f316fdb1adb42": 28.044093,
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 28.581172
-          },
-          "incentives": {}
-        },
-        "8453:0xb16dfcc911ec996273bf8aea481ae0ac202fbdea": {
-          "active": false,
-          "firstSeen": 1795487719,
-          "firstActive": true,
-          "usd": 67.140074,
-          "rawFees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "34413211",
-            "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf": "1381550826144616296"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 34.413211,
-            "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf": 1.3815508
-          },
-          "incentives": {}
-        },
-        "8453:0xabb3fb6659e05847631896cb87a6d1b8bc0c6d8c": {
-          "active": false,
-          "firstSeen": 1793649547,
-          "firstActive": false,
-          "usd": 514.31086,
-          "rawFees": {
-            "0x4200000000000000000000000000000000000006": "183768663106372981",
-            "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": "528744"
-          },
-          "rawIncentives": {
-            "0x4200000000000000000000000000000000000006": "119993074871105"
-          },
-          "fees": {
-            "0x4200000000000000000000000000000000000006": 0.18376866,
-            "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": 0.00528744
-          },
-          "incentives": {
-            "0x4200000000000000000000000000000000000006": 0.00011999307
-          }
-        },
-        "8453:0x77e3e1b150d4509aade60b73c48f77cab00272b1": {
-          "active": false,
-          "firstSeen": 1794191632,
-          "firstActive": true,
-          "usd": 1346.6321,
-          "rawFees": {
-            "0x44b63af715d5ef02cc3646a6ce96875e11d69e85": "533105237769006742702299",
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "517513557"
-          },
-          "rawIncentives": {
-            "0x44b63af715d5ef02cc3646a6ce96875e11d69e85": "900811095810151724831760",
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "199602",
-            "0xa88594d404727625a9437c3f886c7643872296ae": "36345852181"
-          },
-          "fees": {
-            "0x44b63af715d5ef02cc3646a6ce96875e11d69e85": 533105.24,
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 517.51356
-          },
-          "incentives": {
-            "0x44b63af715d5ef02cc3646a6ce96875e11d69e85": 900811.1,
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 0.199602,
-            "0xa88594d404727625a9437c3f886c7643872296ae": 3.6345852e-08
-          }
-        },
-        "8453:0xaa3b00f22de3c2a4a2485a9bdcfe56c185b49b88": {
-          "active": false,
-          "firstSeen": 1793649547,
-          "firstActive": false,
-          "usd": 1582.723,
-          "rawFees": {
-            "0x0c1c1c109fe34733fca54b82d7b46b75cfb71f6e": "29266911439705295968081",
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "962282325"
-          },
-          "rawIncentives": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "20854169314380999365"
-          },
-          "fees": {
-            "0x0c1c1c109fe34733fca54b82d7b46b75cfb71f6e": 29266.911,
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 962.28233
-          },
-          "incentives": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 20.854169
-          }
-        },
-        "8453:0xc59db322a2d505d955935b4d83d94bac0a935a0f": {
-          "active": false,
-          "firstSeen": 1794537284,
-          "firstActive": true,
-          "usd": 235.19776,
-          "rawFees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "136441977",
-            "0xb200000000000000000000cfbdf64a8706a94a01": "73917269080605988139603"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 136.44198,
-            "0xb200000000000000000000cfbdf64a8706a94a01": 73917.269
-          },
-          "incentives": {}
-        },
-        "8453:0xc4b5393d65a94b35442512e6b94670267a59acc5": {
-          "active": false,
-          "firstSeen": 1794191632,
-          "firstActive": true,
-          "usd": 425.9325,
-          "rawFees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "223069129",
-            "0xb2000000000000000000000d8ce462e99ee7a47b": "46563132"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 223.06913,
-            "0xb2000000000000000000000d8ce462e99ee7a47b": 0.46563132
-          },
-          "incentives": {}
-        },
-        "8453:0x347f2eedd83dc6b14116f0260403d67a21f47c30": {
-          "active": false,
-          "firstSeen": 1793649547,
-          "firstActive": false,
-          "usd": 392.14696,
-          "rawFees": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "515097488306452766359",
-            "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": "317871"
-          },
-          "rawIncentives": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "242254878082637251812",
-            "0xb2000000000000000000007b9fcbd005511acbd5": "4763612"
-          },
-          "fees": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 515.09749,
-            "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": 0.00317871
-          },
-          "incentives": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 242.25488,
-            "0xb2000000000000000000007b9fcbd005511acbd5": 0.04763612
-          }
-        },
-        "8453:0x9376bbef9bcb2558c4d9fc2eadaa3cf7356a6941": {
-          "active": false,
-          "firstSeen": 1793649547,
-          "firstActive": false,
-          "usd": 358.35353,
-          "rawFees": {
-            "0x0b3e328455c4059eeb9e3f84b5543f74e24e7e1b": "441770053683665517029",
-            "0x4200000000000000000000000000000000000006": "118501657132168552"
-          },
-          "rawIncentives": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "194609672040172121047",
-            "0x4200000000000000000000000000000000000006": "6796831552583041"
-          },
-          "fees": {
-            "0x0b3e328455c4059eeb9e3f84b5543f74e24e7e1b": 441.77005,
-            "0x4200000000000000000000000000000000000006": 0.11850166
-          },
-          "incentives": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 194.60967,
-            "0x4200000000000000000000000000000000000006": 0.0067968316
-          }
-        },
-        "8453:0x9d32ce3252b817ba708e959562c1a43ffe70c893": {
-          "active": false,
-          "firstSeen": 1793759683,
-          "firstActive": true,
-          "usd": 197.74392,
-          "rawFees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "97303018",
-            "0xb2000000000000000000001e800a7f5189430cd0": "27212369"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 97.303018,
-            "0xb2000000000000000000001e800a7f5189430cd0": 0.27212369
-          },
-          "incentives": {}
-        },
-        "8453:0x7c9ed6df00a0732f62b9f388bb68ab5bfbcd7cd6": {
-          "active": false,
-          "firstSeen": 1794191632,
-          "firstActive": true,
-          "usd": 144.48392,
-          "rawFees": {
-            "0x4200000000000000000000000000000000000006": "50088027150234066",
-            "0xb3b32f9f8827d4634fe7d973fa1034ec9fddb3b3": "205632312814767922625815"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x4200000000000000000000000000000000000006": 0.050088027,
-            "0xb3b32f9f8827d4634fe7d973fa1034ec9fddb3b3": 205632.31
-          },
-          "incentives": {}
-        },
-        "8453:0x5aa337b53c6b866d255542f834ae80109ce292b4": {
-          "active": false,
-          "firstSeen": 1793932435,
-          "firstActive": true,
-          "usd": 334.21521,
-          "rawFees": {
-            "0x5b2193fdc451c1f847be09ca9d13a4bf60f8c86b": "4724223837913607514662",
-            "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": "347797"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x5b2193fdc451c1f847be09ca9d13a4bf60f8c86b": 4724.2238,
-            "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": 0.00347797
-          },
-          "incentives": {}
-        },
-        "8453:0x6a5aa92f7db7a7f010fe73a747d121db8498e857": {
-          "active": false,
-          "firstSeen": 1793649547,
-          "firstActive": false,
-          "usd": 608.47288,
-          "rawFees": {
-            "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": "573318",
-            "0xed6e000def95780fb89734c07ee2ce9f6dcaf110": "5188067653533549352327"
-          },
-          "rawIncentives": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "24732124230033070788"
-          },
-          "fees": {
-            "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": 0.00573318,
-            "0xed6e000def95780fb89734c07ee2ce9f6dcaf110": 5188.0677
-          },
-          "incentives": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 24.732124
-          }
-        },
-        "8453:0x2cd47ba367766a8a5ab641825fbf4a3a29e92ec9": {
-          "active": false,
-          "firstSeen": 1793932435,
-          "firstActive": true,
-          "usd": 398.58483,
-          "rawFees": {
-            "0x4200000000000000000000000000000000000006": "115002078710657306",
-            "0x60a3e35cc302bfa44cb288bc5a4f316fdb1adb42": "214453837"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x4200000000000000000000000000000000000006": 0.11500208,
-            "0x60a3e35cc302bfa44cb288bc5a4f316fdb1adb42": 214.45384
-          },
-          "incentives": {}
-        },
-        "8453:0x8971783f2b9ece611663b7e33e5b2ea96d73b9f3": {
-          "active": false,
-          "firstSeen": 1793649547,
-          "firstActive": true,
-          "usd": 66.832475,
-          "rawFees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "42906765",
-            "0xb095274743941e953c746f9c228da9c18bb6ec29": "1430701576267263748715"
-          },
-          "rawIncentives": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "13517739625488534040"
-          },
-          "fees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 42.906765,
-            "0xb095274743941e953c746f9c228da9c18bb6ec29": 1430.7016
-          },
-          "incentives": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 13.51774
-          }
-        },
-        "8453:0x1e417f2af612d2e9a951ede32ca4b05a287b50de": {
-          "active": false,
-          "firstSeen": 1793649547,
-          "firstActive": false,
-          "usd": 1553.7549,
-          "rawFees": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "1756575612932664744877",
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "1006272893"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 1756.5756,
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 1006.2729
-          },
-          "incentives": {}
-        },
-        "8453:0xcba7452690663d6789c0115fe889c9da85bf8c56": {
-          "active": false,
-          "firstSeen": 1793649547,
-          "firstActive": false,
-          "usd": 865.55528,
-          "rawFees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "502509329",
-            "0xb2000000000000000000008501b13360000cb2ec": "47556633"
-          },
-          "rawIncentives": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "6091993133807975371"
-          },
-          "fees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 502.50933,
-            "0xb2000000000000000000008501b13360000cb2ec": 0.47556633
-          },
-          "incentives": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 6.0919931
-          }
-        },
-        "8453:0xd882383f6b22294fcfb87ed3872d136b97c57a8f": {
-          "active": false,
-          "firstSeen": 1794191632,
-          "firstActive": true,
-          "usd": 212.09917,
-          "rawFees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "146053202",
-            "0xb80194e3868511b8f43e1d5d6e255cd9e7c3e7dd": "340527459210275511424"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 146.0532,
-            "0xb80194e3868511b8f43e1d5d6e255cd9e7c3e7dd": 340.52746
-          },
-          "incentives": {}
-        },
-        "8453:0x7d5d8e2c3072ea92a5e650db5f2454822b450a6f": {
-          "active": false,
-          "firstSeen": 1794191632,
-          "firstActive": true,
-          "usd": 66.181701,
-          "rawFees": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "110867962460965673236",
-            "0xc1cba3fcea344f92d9239c08c0568f6f2f0ee452": "17684041165614541"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 110.86796,
-            "0xc1cba3fcea344f92d9239c08c0568f6f2f0ee452": 0.017684041
-          },
-          "incentives": {}
-        },
-        "8453:0x25d0daf0efc41400e385b69cd5376c3dd609a5b8": {
-          "active": false,
-          "firstSeen": 1794191632,
-          "firstActive": true,
-          "usd": 29.873985,
-          "rawFees": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "52892864780783619331",
-            "0x4200000000000000000000000000000000000006": "9291107893228872"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 52.892865,
-            "0x4200000000000000000000000000000000000006": 0.0092911079
-          },
-          "incentives": {}
-        },
-        "8453:0xe0fa8cec2386ec254926dfacaf5d57481369ee8c": {
-          "active": false,
-          "firstSeen": 1793932435,
-          "firstActive": true,
-          "usd": 45.631232,
-          "rawFees": {
-            "0x22af33fe49fd1fa80c7149773dde5890d3c76f3b": "142246873077413548448499",
-            "0x4200000000000000000000000000000000000006": "13999704033191080"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x22af33fe49fd1fa80c7149773dde5890d3c76f3b": 142246.87,
-            "0x4200000000000000000000000000000000000006": 0.013999704
-          },
-          "incentives": {}
-        },
-        "8453:0x46a9dca72d78366571be583aa69c1dc16e6889fb": {
-          "active": false,
-          "firstSeen": 1793649547,
-          "firstActive": false,
-          "usd": 1187.269,
-          "rawFees": {
-            "0x4200000000000000000000000000000000000006": "309341430134797370",
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "661009303"
-          },
-          "rawIncentives": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "258237249897851747700",
-            "0xf3df0a31ec5ea438150987805e841f960b9471b6": "2954083111248994188",
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "44611"
-          },
-          "fees": {
-            "0x4200000000000000000000000000000000000006": 0.30934143,
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 661.0093
-          },
-          "incentives": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 258.23725,
-            "0xf3df0a31ec5ea438150987805e841f960b9471b6": 2.9540831,
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 0.044611
-          }
-        },
-        "8453:0x14018f5afaeca44bb49d5036267d836723b57c91": {
-          "active": false,
-          "firstSeen": 1793649547,
-          "firstActive": false,
-          "usd": 562.61087,
-          "rawFees": {
-            "0x4200000000000000000000000000000000000006": "132475268443210257",
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "296308747"
-          },
-          "rawIncentives": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "242008244718039008820"
-          },
-          "fees": {
-            "0x4200000000000000000000000000000000000006": 0.13247527,
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 296.30875
-          },
-          "incentives": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 242.00824
-          }
-        },
-        "8453:0x4262b2d1415345b98e656a56c2f12cdbb1118539": {
-          "active": false,
-          "firstSeen": 1793649547,
-          "firstActive": false,
-          "usd": 305.44251,
-          "rawFees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "118589413",
-            "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": "207519"
-          },
-          "rawIncentives": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "285513068558160390813"
-          },
-          "fees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 118.58941,
-            "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": 0.00207519
-          },
-          "incentives": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 285.51307
-          }
-        },
-        "8453:0x4a3b6a77b545584d870d4a6de446aac4610c60d5": {
-          "active": false,
-          "firstSeen": 1793649547,
-          "firstActive": false,
-          "usd": 284.02885,
-          "rawFees": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "458566745452843929449",
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "74232015"
-          },
-          "rawIncentives": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "214518095098273914362"
-          },
-          "fees": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 458.56675,
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 74.232015
-          },
-          "incentives": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 214.5181
-          }
-        },
-        "8453:0x5b14d6d194e49330647eb4717010ade1b1b3f8b5": {
-          "active": false,
-          "firstSeen": 1793649547,
-          "firstActive": false,
-          "usd": 269.94903,
-          "rawFees": {
-            "0x4200000000000000000000000000000000000006": "52952278647553853",
-            "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": "219137"
-          },
-          "rawIncentives": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "289730383342819258654",
-            "0xbaa5cc21fd487b8fcc2f632f3f4e8d37262a0842": "7680262959"
-          },
-          "fees": {
-            "0x4200000000000000000000000000000000000006": 0.052952279,
-            "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": 0.00219137
-          },
-          "incentives": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 289.73038,
-            "0xbaa5cc21fd487b8fcc2f632f3f4e8d37262a0842": 7.680263e-09
-          }
-        },
-        "8453:0xb1b27a2fa4e67a6d0ee1aa9de97c8b1ddf54fdd4": {
-          "active": false,
-          "firstSeen": 1793649547,
-          "firstActive": false,
-          "usd": 260.06016,
-          "rawFees": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "323886448852087524674",
-            "0x4200000000000000000000000000000000000006": "59022165026807126"
-          },
-          "rawIncentives": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "237605758176385702242"
-          },
-          "fees": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 323.88645,
-            "0x4200000000000000000000000000000000000006": 0.059022165
-          },
-          "incentives": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 237.60576
-          }
-        },
-        "8453:0xd424ba8ca9d4e278753de76651a0095451e65cd1": {
-          "active": false,
-          "firstSeen": 1793649547,
-          "firstActive": false,
-          "usd": 261.84788,
-          "rawFees": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "179390824503774054608",
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "98337084"
-          },
-          "rawIncentives": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "318395774909982388921",
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "8355560"
-          },
-          "fees": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 179.39082,
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 98.337084
-          },
-          "incentives": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 318.39577,
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 8.35556
-          }
-        },
-        "8453:0xfc8922e268cccbe8160e5c1ad546af9705cf0a61": {
-          "active": false,
-          "firstSeen": 1793649547,
-          "firstActive": false,
-          "usd": 175.57408,
-          "rawFees": {
-            "0x4200000000000000000000000000000000000006": "42382526273448582",
-            "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf": "3368871060899222005"
-          },
-          "rawIncentives": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "111322867062617853699"
-          },
-          "fees": {
-            "0x4200000000000000000000000000000000000006": 0.042382526,
-            "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf": 3.3688711
-          },
-          "incentives": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 111.32287
-          }
-        },
-        "8453:0x9ce9f01445d390c9d828a600a924f7860e2c80b2": {
-          "active": false,
-          "firstSeen": 1793649547,
-          "firstActive": false,
-          "usd": 21.560537,
-          "rawFees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "12890711",
-            "0xb2000000000000000000004c27f6523082f41d01": "1328970907571680782394"
-          },
-          "rawIncentives": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "9798941867225413304"
-          },
-          "fees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 12.890711,
-            "0xb2000000000000000000004c27f6523082f41d01": 1328.9709
-          },
-          "incentives": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 9.7989419
-          }
-        },
-        "8453:0x02256e78b5116f24fe16aeea83b827c1c79b5596": {
-          "active": false,
-          "firstSeen": 1793649547,
-          "firstActive": false,
-          "usd": 14.201661,
-          "rawFees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "6986207",
-            "0xb200000000000000000000187f7071d6e321a7d2": "4403356"
-          },
-          "rawIncentives": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "5579586619566624859"
-          },
-          "fees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 6.986207,
-            "0xb200000000000000000000187f7071d6e321a7d2": 0.04403356
-          },
-          "incentives": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 5.5795866
-          }
-        },
-        "8453:0xaa63309011db42ab09331f1c86298d6194c4e551": {
-          "active": false,
-          "firstSeen": 1793649547,
-          "firstActive": false,
-          "usd": 30.326512,
-          "rawFees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "22114946",
-            "0xfb31f85a8367210b2e4ed2360d2da9dc2d2ccc95": "783593834907645527725"
-          },
-          "rawIncentives": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "7978979032006138020"
-          },
-          "fees": {
-            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 22.114946,
-            "0xfb31f85a8367210b2e4ed2360d2da9dc2d2ccc95": 783.59383
-          },
-          "incentives": {
-            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 7.978979
-          }
-        },
-        "1:0x93f9cafd90e0ab1e74f3d8c4a47b058d5d793410": {
-          "active": true,
-          "firstSeen": 1795487675,
-          "firstActive": true,
-          "usd": 280.12416,
-          "rawFees": {
-            "0x6982508145454ce325ddbe47a25d4ec3d2311933": "39336204205355422561448572",
-            "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": "95553642957327431"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x6982508145454ce325ddbe47a25d4ec3d2311933": 39336204.0,
-            "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": 0.095553643
-          },
-          "incentives": {}
-        },
-        "1:0x839fffbc1935b6add150d08403970d240ed13a86": {
-          "active": false,
-          "firstSeen": 1795141883,
-          "firstActive": true,
-          "usd": 108.91847,
-          "rawFees": {
-            "0x6440f144b7e50d6a8439336510312d2f54beb01d": "34758704535688420279",
-            "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48": "73936742"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x6440f144b7e50d6a8439336510312d2f54beb01d": 34.758705,
-            "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48": 73.936742
-          },
-          "incentives": {}
-        },
-        "1:0xbc694fc46324791d75762e44d5d8cdcc00e2f053": {
-          "active": false,
-          "firstSeen": 1793649503,
-          "firstActive": true,
-          "usd": 503.46916,
-          "rawFees": {
-            "0x4c9edd5852cd905f086c759e8383e09bff1e68b3": "134046555891061289530",
-            "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48": "115640131"
-          },
-          "rawIncentives": {
-            "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": "103677556793099073",
-            "0xdac17f958d2ee523a2206206994597c13d831ec7": "104556852"
-          },
-          "fees": {
-            "0x4c9edd5852cd905f086c759e8383e09bff1e68b3": 134.04656,
-            "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48": 115.64013
-          },
-          "incentives": {
-            "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": 0.10367756,
-            "0xdac17f958d2ee523a2206206994597c13d831ec7": 104.55685
-          }
-        },
-        "1:0x9ce6331e5d7a42db5876a9e5b1205e07502fce06": {
-          "active": false,
-          "firstSeen": 1793649503,
-          "firstActive": true,
-          "usd": 332.02504,
-          "rawFees": {
-            "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48": "90393895",
-            "0xe343167631d89b6ffc58b88d6b7fb0228795491d": "86722120"
-          },
-          "rawIncentives": {
-            "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": "70167762122120388",
-            "0xdac17f958d2ee523a2206206994597c13d831ec7": "53858715"
-          },
-          "fees": {
-            "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48": 90.393895,
-            "0xe343167631d89b6ffc58b88d6b7fb0228795491d": 86.72212
-          },
-          "incentives": {
-            "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": 0.070167762,
-            "0xdac17f958d2ee523a2206206994597c13d831ec7": 53.858715
-          }
-        },
-        "1:0x3142ce317ea21b4e4121a8bbf04f51230da5c649": {
-          "active": false,
-          "firstSeen": 1793649503,
-          "firstActive": true,
-          "usd": 299.6108,
-          "rawFees": {
-            "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48": "52573052",
-            "0xdac17f958d2ee523a2206206994597c13d831ec7": "51434580"
-          },
-          "rawIncentives": {
-            "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": "88587810080694131",
-            "0xe343167631d89b6ffc58b88d6b7fb0228795491d": "84336",
-            "0xdac17f958d2ee523a2206206994597c13d831ec7": "67966482"
-          },
-          "fees": {
-            "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48": 52.573052,
-            "0xdac17f958d2ee523a2206206994597c13d831ec7": 51.43458
-          },
-          "incentives": {
-            "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": 0.08858781,
-            "0xe343167631d89b6ffc58b88d6b7fb0228795491d": 0.084336,
-            "0xdac17f958d2ee523a2206206994597c13d831ec7": 67.966482
-          }
-        },
-        "1:0x9de929252c9017fe8a4cd5986475a658ad87ce33": {
-          "active": false,
-          "firstSeen": 1793649503,
-          "firstActive": true,
-          "usd": 1235.6603,
-          "rawFees": {
-            "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48": "747032699",
-            "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": "339139442683917156"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48": 747.0327,
-            "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": 0.33913944
-          },
-          "incentives": {}
-        },
-        "1:0x430d74920f5bf2a6a2a27af16ab66dfe77bffa2a": {
-          "active": false,
-          "firstSeen": 1793649503,
-          "firstActive": true,
-          "usd": 3395.9538,
-          "rawFees": {
-            "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": "905029700554740564",
-            "0xdac17f958d2ee523a2206206994597c13d831ec7": "1891097055"
-          },
-          "rawIncentives": {
-            "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": "140358734165396917"
-          },
-          "fees": {
-            "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": 0.9050297,
-            "0xdac17f958d2ee523a2206206994597c13d831ec7": 1891.0971
-          },
-          "incentives": {
-            "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": 0.14035873
-          }
-        },
-        "4663:0xe033f4bd3d7ccf537a2f954ecdc8eb1218e3b7a6": {
-          "active": true,
-          "firstSeen": 1793649549,
-          "firstActive": false,
-          "usd": 2368.0026,
-          "rawFees": {
-            "0x0bd7d308f8e1639fab988df18a8011f41eacad73": "727238056965255079",
-            "0x5fc5360d0400a0fd4f2af552add042d716f1d168": "1239512403"
-          },
-          "rawIncentives": {
-            "0x0bd7d308f8e1639fab988df18a8011f41eacad73": "60840852022022643"
-          },
-          "fees": {
-            "0x0bd7d308f8e1639fab988df18a8011f41eacad73": 0.72723806,
-            "0x5fc5360d0400a0fd4f2af552add042d716f1d168": 1239.5124
-          },
-          "incentives": {
-            "0x0bd7d308f8e1639fab988df18a8011f41eacad73": 0.060840852
-          }
-        },
-        "4663:0x5874f5b8728776993de4c90c61473d76eeab90db": {
-          "active": false,
-          "firstSeen": 1793649549,
-          "firstActive": false,
-          "usd": 537.4409,
-          "rawFees": {
-            "0x5fc5360d0400a0fd4f2af552add042d716f1d168": "266713822",
-            "0xd0601ce157db5bdc3162bbac2a2c8af5320d9eec": "2042542339743890086"
-          },
-          "rawIncentives": {
-            "0x5fc5360d0400a0fd4f2af552add042d716f1d168": "1322125"
-          },
-          "fees": {
-            "0x5fc5360d0400a0fd4f2af552add042d716f1d168": 266.71382,
-            "0xd0601ce157db5bdc3162bbac2a2c8af5320d9eec": 2.0425423
-          },
-          "incentives": {
-            "0x5fc5360d0400a0fd4f2af552add042d716f1d168": 1.322125
-          }
-        },
-        "4663:0x750a4e760873c863daf22890b8db55f4c71f1114": {
-          "active": false,
-          "firstSeen": 1793649549,
-          "firstActive": false,
-          "usd": 973.04296,
-          "rawFees": {
-            "0x39dbed3a2bd333467115de45665cc57f813c4571": "3094180176553587861009",
-            "0x5fc5360d0400a0fd4f2af552add042d716f1d168": "628548575"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x39dbed3a2bd333467115de45665cc57f813c4571": 3094.1802,
-            "0x5fc5360d0400a0fd4f2af552add042d716f1d168": 628.54858
-          },
-          "incentives": {}
-        },
-        "4663:0x8f9c022a1e2ce1ab8ae0cbf69e95b2207e33632f": {
-          "active": false,
-          "firstSeen": 1794537282,
-          "firstActive": true,
-          "usd": 34.433442,
-          "rawFees": {
-            "0x4a0e65a3eccec6dbe60ae065f2e7bb85fae35eea": "118489260327895793",
-            "0x5fc5360d0400a0fd4f2af552add042d716f1d168": "19093954"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x4a0e65a3eccec6dbe60ae065f2e7bb85fae35eea": 0.11848926,
-            "0x5fc5360d0400a0fd4f2af552add042d716f1d168": 19.093954
-          },
-          "incentives": {}
-        },
-        "4663:0xe5b468c4e13b45ec10a1d22ace7e2c0fc0671da0": {
-          "active": false,
-          "firstSeen": 1794364456,
-          "firstActive": true,
-          "usd": 135.71923,
-          "rawFees": {
-            "0x0bd7d308f8e1639fab988df18a8011f41eacad73": "41485060758679229",
-            "0x117cc2133c37b721f49de2a7a74833232b3b4c0c": "105867368933485324"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x0bd7d308f8e1639fab988df18a8011f41eacad73": 0.041485061,
-            "0x117cc2133c37b721f49de2a7a74833232b3b4c0c": 0.10586737
-          },
-          "incentives": {}
-        },
-        "4663:0x77723be829731f95e5ec31304fad1a238c84b660": {
-          "active": false,
-          "firstSeen": 1794364456,
-          "firstActive": true,
-          "usd": 120.93361,
-          "rawFees": {
-            "0x117cc2133c37b721f49de2a7a74833232b3b4c0c": "81463716271439760",
-            "0x5fc5360d0400a0fd4f2af552add042d716f1d168": "62221599"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x117cc2133c37b721f49de2a7a74833232b3b4c0c": 0.081463716,
-            "0x5fc5360d0400a0fd4f2af552add042d716f1d168": 62.221599
-          },
-          "incentives": {}
-        },
-        "4663:0x045ccb9d8a98cb748b39253005be2d6d5b955c14": {
-          "active": false,
-          "firstSeen": 1793649549,
-          "firstActive": false,
-          "usd": 71.793291,
-          "rawFees": {
-            "0x020bfc650a365f8bb26819deaabf3e21291018b4": "764670301669022953416",
-            "0x0bd7d308f8e1639fab988df18a8011f41eacad73": "22905093279931881"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x020bfc650a365f8bb26819deaabf3e21291018b4": 764.6703,
-            "0x0bd7d308f8e1639fab988df18a8011f41eacad73": 0.022905093
-          },
-          "incentives": {}
-        },
-        "4663:0x35c1794e7b7e776f6e5db97d091e286a0ea25337": {
-          "active": false,
-          "firstSeen": 1794364456,
-          "firstActive": true,
-          "usd": 34.43801,
-          "rawFees": {
-            "0x5fc5360d0400a0fd4f2af552add042d716f1d168": "20878854",
-            "0xec262a75e413fafd0df80480274532c79d42da09": "211894430573038872"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x5fc5360d0400a0fd4f2af552add042d716f1d168": 20.878854,
-            "0xec262a75e413fafd0df80480274532c79d42da09": 0.21189443
-          },
-          "incentives": {}
-        },
-        "4663:0x220d17d3260f130a4f91a1ba2d21f8f75f624942": {
-          "active": false,
-          "firstSeen": 1793649549,
-          "firstActive": false,
-          "usd": 189.52458,
-          "rawFees": {
-            "0x2e8c31162b855a2ffa90f6f8634643ad6f111e18": "2301877134052096814170",
-            "0x5fc5360d0400a0fd4f2af552add042d716f1d168": "153160447"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x2e8c31162b855a2ffa90f6f8634643ad6f111e18": 2301.8771,
-            "0x5fc5360d0400a0fd4f2af552add042d716f1d168": 153.16045
-          },
-          "incentives": {}
-        },
-        "4663:0xd1900b7cdb51671dba4b8b0a876cde1fb2c6a97d": {
-          "active": false,
-          "firstSeen": 1793649549,
-          "firstActive": false,
-          "usd": 24.821404,
-          "rawFees": {
-            "0x5fc5360d0400a0fd4f2af552add042d716f1d168": "15644254",
-            "0xaa07a0e9209e16ac99708c3ec70159c6ef3128a3": "729425577232871278349"
-          },
-          "rawIncentives": {},
-          "fees": {
-            "0x5fc5360d0400a0fd4f2af552add042d716f1d168": 15.644254,
-            "0xaa07a0e9209e16ac99708c3ec70159c6ef3128a3": 729.42558
-          },
-          "incentives": {}
-        }
-      },
-      "unread": [],
-      "complete": true,
-      "lastAllocated": {
-        "8453": 1796580959,
-        "1": 1795835243,
-        "4663": 1796580534
-      }
-    },
     {
       "schemaVersion": 2,
       "asOf": 1796783433,
@@ -22378,6 +20617,2351 @@
         "57073": 1797049902,
         "99901": 1797389859
       }
+    },
+    {
+      "schemaVersion": 2,
+      "asOf": 1797647420,
+      "chains": [
+        1,
+        10,
+        4663,
+        8453,
+        42161,
+        57073,
+        99901
+      ],
+      "units": {
+        "8453:0x07b3d902783c3c12b077508c3b5c00113d1291d0": 18,
+        "8453:0x0b3e328455c4059eeb9e3f84b5543f74e24e7e1b": 18,
+        "8453:0x0c1c1c109fe34733fca54b82d7b46b75cfb71f6e": 18,
+        "8453:0x15d0e0c55a3e7ee67152ad7e89acf164253ff68d": 18,
+        "8453:0x182fa643e5f29d5eca75e7b9cf9336a3fe4620b2": 18,
+        "8453:0x22af33fe49fd1fa80c7149773dde5890d3c76f3b": 18,
+        "8453:0x2ae3f1ec7f1f5012cfeab0185bfc7aa3cf0dec22": 18,
+        "8453:0x311935cd80b76769bf2ecc9d8ab7635b2139cf82": 9,
+        "8453:0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 18,
+        "8453:0x4200000000000000000000000000000000000006": 18,
+        "8453:0x44b63af715d5ef02cc3646a6ce96875e11d69e85": 18,
+        "8453:0x526728dbc96689597f85ae4cd716d4f7fccbae9d": 18,
+        "8453:0x5b2193fdc451c1f847be09ca9d13a4bf60f8c86b": 18,
+        "8453:0x60a3e35cc302bfa44cb288bc5a4f316fdb1adb42": 6,
+        "8453:0x63706e401c06ac8513145b7687a14804d17f814b": 18,
+        "8453:0x696f9436b67233384889472cd7cd58a6fb5df4f1": 18,
+        "8453:0x6985884c4392d348587b19cb9eaaf157f13271cd": 18,
+        "8453:0x767a739d1a152639e9ea1d8c1bd55fdc5b217d7f": 18,
+        "8453:0x7ba6f01772924a82d9626c126347a28299e98c98": 18,
+        "8453:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 6,
+        "8453:0x9d0e8f5b25384c7310cb8c6ae32c8fbeb645d083": 18,
+        "8453:0x9f4c76f421f47b3c234f841f477897f1d895177d": 18,
+        "8453:0xa88594d404727625a9437c3f886c7643872296ae": 18,
+        "8453:0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf": 18,
+        "8453:0xb095274743941e953c746f9c228da9c18bb6ec29": 18,
+        "8453:0xb2000000000000000000000d8ce462e99ee7a47b": 8,
+        "8453:0xb20000000000000000000016e38fd364d271ba28": 8,
+        "8453:0xb200000000000000000000187f7071d6e321a7d2": 8,
+        "8453:0xb2000000000000000000001e800a7f5189430cd0": 8,
+        "8453:0xb2000000000000000000002d0ba3164cc74f58b7": 8,
+        "8453:0xb200000000000000000000397293cb8cda9a10c5": 8,
+        "8453:0xb200000000000000000000451d033a5000cb479e": 18,
+        "8453:0xb2000000000000000000004884b426556b92883d": 8,
+        "8453:0xb2000000000000000000004c27f6523082f41d01": 18,
+        "8453:0xb20000000000000000000058b8c947e44011dfe6": 8,
+        "8453:0xb20000000000000000000078ee7ce2fe4908108c": 8,
+        "8453:0xb2000000000000000000007b9fcbd005511acbd5": 8,
+        "8453:0xb2000000000000000000007d16372840df4dabbe": 8,
+        "8453:0xb2000000000000000000008501b13360000cb2ec": 8,
+        "8453:0xb2000000000000000000008bc8786b856e61707c": 8,
+        "8453:0xb200000000000000000000ab99cfa739e253872b": 8,
+        "8453:0xb200000000000000000000c2e324d24d7eecd1fb": 8,
+        "8453:0xb200000000000000000000cfbdf64a8706a94a01": 18,
+        "8453:0xb200000000000000000000d9192b6b456483c2e8": 8,
+        "8453:0xb200000000000000000000fd2f87532b90095211": 8,
+        "8453:0xb3b32f9f8827d4634fe7d973fa1034ec9fddb3b3": 18,
+        "8453:0xb80194e3868511b8f43e1d5d6e255cd9e7c3e7dd": 18,
+        "8453:0xbaa5cc21fd487b8fcc2f632f3f4e8d37262a0842": 18,
+        "8453:0xc1cba3fcea344f92d9239c08c0568f6f2f0ee452": 18,
+        "8453:0xcb585250f852c6c6bf90434ab21a00f02833a4af": 6,
+        "8453:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": 8,
+        "8453:0xdcdd3a0425770fea7f4d90fd8810e08fde6b2ca9": 18,
+        "8453:0xed664536023d8e4b1640c394777d34abaff1df8f": 18,
+        "8453:0xed6e000def95780fb89734c07ee2ce9f6dcaf110": 18,
+        "8453:0xeeee77bc7e82c0d4166d52f58239d4c5bf41eeee": 18,
+        "8453:0xf3df0a31ec5ea438150987805e841f960b9471b6": 18,
+        "8453:0xf43eb8de897fbc7f2502483b2bef7bb9ea179229": 18,
+        "8453:0xf4d97f2da56e8c3098f3a8d538db630a2606a024": 18,
+        "8453:0xfb31f85a8367210b2e4ed2360d2da9dc2d2ccc95": 18,
+        "8453:0xfde4c96c8593536e31f229ea8f37b2ada2699bb2": 6,
+        "1:0x2260fac5e5542a773aa44fbcfedf7c193bc2c599": 8,
+        "1:0x40d16fc0246ad3160ccc09b8d0d3a2cd28ae6c2f": 18,
+        "1:0x4c9edd5852cd905f086c759e8383e09bff1e68b3": 18,
+        "1:0x6440f144b7e50d6a8439336510312d2f54beb01d": 18,
+        "1:0x6982508145454ce325ddbe47a25d4ec3d2311933": 18,
+        "1:0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9": 18,
+        "1:0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48": 6,
+        "1:0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": 18,
+        "1:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": 8,
+        "1:0xdac17f958d2ee523a2206206994597c13d831ec7": 6,
+        "1:0xe343167631d89b6ffc58b88d6b7fb0228795491d": 6,
+        "4663:0x020bfc650a365f8bb26819deaabf3e21291018b4": 18,
+        "4663:0x05a3d1cd21d0c88145e82600e62e7e496e0f222b": 18,
+        "4663:0x0bd7d308f8e1639fab988df18a8011f41eacad73": 18,
+        "4663:0x117cc2133c37b721f49de2a7a74833232b3b4c0c": 18,
+        "4663:0x2e8c31162b855a2ffa90f6f8634643ad6f111e18": 18,
+        "4663:0x39dbed3a2bd333467115de45665cc57f813c4571": 18,
+        "4663:0x4a0e65a3eccec6dbe60ae065f2e7bb85fae35eea": 18,
+        "4663:0x5e81213613b6b86eab4c6c50d718d34359459786": 18,
+        "4663:0x5fc5360d0400a0fd4f2af552add042d716f1d168": 6,
+        "4663:0xaa07a0e9209e16ac99708c3ec70159c6ef3128a3": 18,
+        "4663:0xd0601ce157db5bdc3162bbac2a2c8af5320d9eec": 18,
+        "4663:0xec262a75e413fafd0df80480274532c79d42da09": 18,
+        "42161:0x004b506865409877c9fa29bfb1eba929984b9bbc": 6,
+        "42161:0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f": 8,
+        "42161:0x82af49447d8a07e3bd95bd0d56f35241523fbab1": 18,
+        "42161:0x912ce59144191c1204e64559fe8253a0e49e6548": 18,
+        "42161:0xaf88d065e77c8cc2239327c5edb3a432268e5831": 6,
+        "42161:0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9": 6,
+        "10:0x0b2c639c533813f4aa9d7837caf62653d097ff85": 6,
+        "10:0x1610e3c85dd44af31ed7f33a63642012dca0c5a5": 18,
+        "10:0x1f32b1c2345538c0c6f582fcb022739c4a194ebb": 18,
+        "10:0x3e29d3a9316dab217754d13b28646b76607c5f04": 18,
+        "10:0x4200000000000000000000000000000000000006": 18,
+        "10:0x4200000000000000000000000000000000000042": 18,
+        "10:0x68f180fcce6836688e9084f035309e29bf0a2095": 8,
+        "10:0x94b008aa00579c1307b0ef2c499ad98a8ce58e58": 6,
+        "10:0x9dabae7274d28a45f0b65bf8ed201a5731492ca0": 18,
+        "57073:0x0200c29006150606b650577bbe7b6248f58470c1": 6,
+        "57073:0x4200000000000000000000000000000000000006": 18,
+        "57073:0x73e0c0d45e048d25fc26fa3159b0aa04bfa4db98": 8,
+        "99901:0xba876237b0f021a6c6d852d6c26e107997cc5e81": 18,
+        "99901:0xe45a355d9e9cad2ad85f2d03e3ee3102a036acf0": 18
+      },
+      "blocks": {
+        "8453": {
+          "number": 72285186,
+          "hash": "0xb60fd16074003ce944a68ef5895869df3d737cb2616c08f6d9446011d549a731"
+        },
+        "1": {
+          "number": 26661426,
+          "hash": "0xb70bddef30c9e60281062613eadff7360e31fc01d070e8c9d1e9fe78a33ee1c6"
+        },
+        "4663": {
+          "number": 141602204,
+          "hash": "0x11fcde0245cdef1fbe1c3e41c2bb77ac6e7f8d66f97e267c1d09cc5f3d2d8da8"
+        },
+        "42161": {
+          "number": 534647805,
+          "hash": "0x4ac3bbcf67405549f29eb117cbf3bc0e837d0f51cf6631a514f404b932c8a3d5"
+        },
+        "10": {
+          "number": 161024313,
+          "hash": "0x7c770f707ebd8cf78cb0a17c0666561e8511bc5782ebde53b97260aceeaf1c7e"
+        },
+        "57073": {
+          "number": 64148992,
+          "hash": "0x9f394c0b2b12d88fbef6d7b4df0f3d2032ca494ef9ec6eb8358b2d2164d0d178"
+        },
+        "99901": {
+          "number": 27530531,
+          "hash": "0x9de7687e8aaca34228258757f8630b996ebe28a4055bbecb9a7039b8f4a2e49f"
+        }
+      },
+      "accruedUSD": 79829.71,
+      "feesCumUSD": 73530.693,
+      "gauges": {
+        "8453:0x946847dc5b431bd73b6ebb7f9f431349cadd82f6": {
+          "active": true,
+          "firstSeen": 1797474880,
+          "firstActive": true,
+          "usd": 2502.165,
+          "rawFees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "222290420",
+            "0xdcdd3a0425770fea7f4d90fd8810e08fde6b2ca9": "8200516938678422868245"
+          },
+          "rawIncentives": {
+            "0xdcdd3a0425770fea7f4d90fd8810e08fde6b2ca9": "87000509199951504973463",
+            "0x4200000000000000000000000000000000000006": "107447511529501",
+            "0x5b2193fdc451c1f847be09ca9d13a4bf60f8c86b": "367130711741026506",
+            "0xa88594d404727625a9437c3f886c7643872296ae": "9050903474942",
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "332703281383653"
+          },
+          "fees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 222.29042,
+            "0xdcdd3a0425770fea7f4d90fd8810e08fde6b2ca9": 8200.5169
+          },
+          "incentives": {
+            "0xdcdd3a0425770fea7f4d90fd8810e08fde6b2ca9": 87000.509,
+            "0x4200000000000000000000000000000000000006": 0.00010744751,
+            "0x5b2193fdc451c1f847be09ca9d13a4bf60f8c86b": 0.36713071,
+            "0xa88594d404727625a9437c3f886c7643872296ae": 9.0509035e-06,
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 0.00033270328
+          }
+        },
+        "8453:0xfa66e7f39cd27f2c16ad25080e57e30ba2abf043": {
+          "active": true,
+          "firstSeen": 1793932435,
+          "firstActive": true,
+          "usd": 833.56926,
+          "rawFees": {
+            "0x2ae3f1ec7f1f5012cfeab0185bfc7aa3cf0dec22": "234097345794964918",
+            "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": "883746"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x2ae3f1ec7f1f5012cfeab0185bfc7aa3cf0dec22": 0.23409735,
+            "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": 0.00883746
+          },
+          "incentives": {}
+        },
+        "8453:0xf79bc641fa325ece8499d962b3c412295e711eec": {
+          "active": true,
+          "firstSeen": 1795141931,
+          "firstActive": true,
+          "usd": 1335.9225,
+          "rawFees": {
+            "0x4200000000000000000000000000000000000006": "282387888060265623",
+            "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf": "31559839534500405397"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x4200000000000000000000000000000000000006": 0.28238789,
+            "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf": 31.55984
+          },
+          "incentives": {}
+        },
+        "8453:0xcba7452690663d6789c0115fe889c9da85bf8c56": {
+          "active": true,
+          "firstSeen": 1793649547,
+          "firstActive": false,
+          "usd": 836.92597,
+          "rawFees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "506162795",
+            "0xb2000000000000000000008501b13360000cb2ec": "48193352"
+          },
+          "rawIncentives": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "6091993133807975371"
+          },
+          "fees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 506.1628,
+            "0xb2000000000000000000008501b13360000cb2ec": 0.48193352
+          },
+          "incentives": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 6.0919931
+          }
+        },
+        "8453:0x6dca50a328ac12bf9a475f81c9d351ccf77f61d2": {
+          "active": true,
+          "firstSeen": 1793932435,
+          "firstActive": true,
+          "usd": 692.72682,
+          "rawFees": {
+            "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf": "11548514297849670685",
+            "0xf4d97f2da56e8c3098f3a8d538db630a2606a024": "167741427280065489"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf": 11.548514,
+            "0xf4d97f2da56e8c3098f3a8d538db630a2606a024": 0.16774143
+          },
+          "incentives": {}
+        },
+        "8453:0x694fdc6b6bfdf5186e04516f699d643dc4c5c9b4": {
+          "active": true,
+          "firstSeen": 1793649547,
+          "firstActive": true,
+          "usd": 1124.9141,
+          "rawFees": {
+            "0x4200000000000000000000000000000000000006": "337990583341430828",
+            "0xbaa5cc21fd487b8fcc2f632f3f4e8d37262a0842": "377482799780336146057"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x4200000000000000000000000000000000000006": 0.33799058,
+            "0xbaa5cc21fd487b8fcc2f632f3f4e8d37262a0842": 377.4828
+          },
+          "incentives": {}
+        },
+        "8453:0x5da48318c20e1fe4c0998ba138670f9b64e2f8b1": {
+          "active": true,
+          "firstSeen": 1797129300,
+          "firstActive": true,
+          "usd": 138.41958,
+          "rawFees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "62613401",
+            "0xb20000000000000000000016e38fd364d271ba28": "49092851"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 62.613401,
+            "0xb20000000000000000000016e38fd364d271ba28": 0.49092851
+          },
+          "incentives": {}
+        },
+        "8453:0x1d12ef783d557393a2780cb39a9d288ade8c13b6": {
+          "active": true,
+          "firstSeen": 1795919711,
+          "firstActive": true,
+          "usd": 1846.7136,
+          "rawFees": {
+            "0x4200000000000000000000000000000000000006": "607954453545649715",
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "894695690"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x4200000000000000000000000000000000000006": 0.60795445,
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 894.69569
+          },
+          "incentives": {}
+        },
+        "8453:0x4a870ac2a047909c1ab791f8d7176d33bc2d60eb": {
+          "active": true,
+          "firstSeen": 1793932435,
+          "firstActive": true,
+          "usd": 1305.8098,
+          "rawFees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "559171376",
+            "0xf4d97f2da56e8c3098f3a8d538db630a2606a024": "342501196521484467"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 559.17138,
+            "0xf4d97f2da56e8c3098f3a8d538db630a2606a024": 0.3425012
+          },
+          "incentives": {}
+        },
+        "8453:0xe300153b7a51c02a47cb8b78c76f97e7bc5ddbe7": {
+          "active": false,
+          "firstSeen": 1793932435,
+          "firstActive": true,
+          "usd": 2719.2904,
+          "rawFees": {
+            "0x4200000000000000000000000000000000000006": "886566566491191480",
+            "0xcb585250f852c6c6bf90434ab21a00f02833a4af": "1682783937"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x4200000000000000000000000000000000000006": 0.88656657,
+            "0xcb585250f852c6c6bf90434ab21a00f02833a4af": 1682.7839
+          },
+          "incentives": {}
+        },
+        "8453:0x1dd07350114baf9fa8d9caf91cd5a3480d34ec6f": {
+          "active": false,
+          "firstSeen": 1793649547,
+          "firstActive": false,
+          "usd": 1637.0265,
+          "rawFees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "845739599",
+            "0xed664536023d8e4b1640c394777d34abaff1df8f": "2718067741392007832263"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 845.7396,
+            "0xed664536023d8e4b1640c394777d34abaff1df8f": 2718.0677
+          },
+          "incentives": {}
+        },
+        "8453:0x77bf070d246c5b2823c9c8059d0e26b88b614c91": {
+          "active": false,
+          "firstSeen": 1794537284,
+          "firstActive": true,
+          "usd": 854.25899,
+          "rawFees": {
+            "0xcb585250f852c6c6bf90434ab21a00f02833a4af": "554683071",
+            "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": "884541"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0xcb585250f852c6c6bf90434ab21a00f02833a4af": 554.68307,
+            "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": 0.00884541
+          },
+          "incentives": {}
+        },
+        "8453:0xd8c0e093327b5dfb3e654ec520ff2100c3c20f76": {
+          "active": false,
+          "firstSeen": 1793932435,
+          "firstActive": true,
+          "usd": 471.15853,
+          "rawFees": {
+            "0x4200000000000000000000000000000000000006": "147085629357141366",
+            "0xb2000000000000000000002d0ba3164cc74f58b7": "84735482"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x4200000000000000000000000000000000000006": 0.14708563,
+            "0xb2000000000000000000002d0ba3164cc74f58b7": 0.84735482
+          },
+          "incentives": {}
+        },
+        "8453:0x5c7974887d29ad70aef991dc4d5ed51a60d108a9": {
+          "active": false,
+          "firstSeen": 1793932435,
+          "firstActive": true,
+          "usd": 1508.5696,
+          "rawFees": {
+            "0x526728dbc96689597f85ae4cd716d4f7fccbae9d": "843181466999584890719",
+            "0x7ba6f01772924a82d9626c126347a28299e98c98": "585657049973660623"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x526728dbc96689597f85ae4cd716d4f7fccbae9d": 843.18147,
+            "0x7ba6f01772924a82d9626c126347a28299e98c98": 0.58565705
+          },
+          "incentives": {}
+        },
+        "8453:0xfcb69fa140fb835169bc6c74ee9363f752edcb7a": {
+          "active": false,
+          "firstSeen": 1793649547,
+          "firstActive": false,
+          "usd": 82.514822,
+          "rawFees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "42392435",
+            "0xeeee77bc7e82c0d4166d52f58239d4c5bf41eeee": "40040882782299810680"
+          },
+          "rawIncentives": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "41319968006328472120"
+          },
+          "fees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 42.392435,
+            "0xeeee77bc7e82c0d4166d52f58239d4c5bf41eeee": 40.040883
+          },
+          "incentives": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 41.319968
+          }
+        },
+        "8453:0xe028ab34c8c534f6efa073d9d470bf1bee0c74ab": {
+          "active": false,
+          "firstSeen": 1795314867,
+          "firstActive": true,
+          "usd": 971.24983,
+          "rawFees": {
+            "0x311935cd80b76769bf2ecc9d8ab7635b2139cf82": "7648971663",
+            "0x4200000000000000000000000000000000000006": "328975620424607735"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x311935cd80b76769bf2ecc9d8ab7635b2139cf82": 7.6489717,
+            "0x4200000000000000000000000000000000000006": 0.32897562
+          },
+          "incentives": {}
+        },
+        "8453:0x93f12d770f03dd296ada46b590a129ce7816580b": {
+          "active": false,
+          "firstSeen": 1794191632,
+          "firstActive": true,
+          "usd": 218.09115,
+          "rawFees": {
+            "0x4200000000000000000000000000000000000006": "69946349523481379",
+            "0x767a739d1a152639e9ea1d8c1bd55fdc5b217d7f": "95550417098693737802689"
+          },
+          "rawIncentives": {
+            "0x767a739d1a152639e9ea1d8c1bd55fdc5b217d7f": "148051422779466218199084"
+          },
+          "fees": {
+            "0x4200000000000000000000000000000000000006": 0.06994635,
+            "0x767a739d1a152639e9ea1d8c1bd55fdc5b217d7f": 95550.417
+          },
+          "incentives": {
+            "0x767a739d1a152639e9ea1d8c1bd55fdc5b217d7f": 148051.42
+          }
+        },
+        "8453:0x81189366762ce456db7cf81181785bf22b5baec6": {
+          "active": false,
+          "firstSeen": 1793759683,
+          "firstActive": true,
+          "usd": 1031.6006,
+          "rawFees": {
+            "0x311935cd80b76769bf2ecc9d8ab7635b2139cf82": "8674017135",
+            "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": "1094960"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x311935cd80b76769bf2ecc9d8ab7635b2139cf82": 8.6740171,
+            "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": 0.0109496
+          },
+          "incentives": {}
+        },
+        "8453:0x2f68e89ad5176d1fca1b4cac7265536a539807e7": {
+          "active": false,
+          "firstSeen": 1793649547,
+          "firstActive": false,
+          "usd": 813.6831,
+          "rawFees": {
+            "0x4200000000000000000000000000000000000006": "228403995306732058",
+            "0xfde4c96c8593536e31f229ea8f37b2ada2699bb2": "456318314"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x4200000000000000000000000000000000000006": 0.228404,
+            "0xfde4c96c8593536e31f229ea8f37b2ada2699bb2": 456.31831
+          },
+          "incentives": {}
+        },
+        "8453:0x2cd47ba367766a8a5ab641825fbf4a3a29e92ec9": {
+          "active": false,
+          "firstSeen": 1793932435,
+          "firstActive": true,
+          "usd": 473.14106,
+          "rawFees": {
+            "0x4200000000000000000000000000000000000006": "137636912397359404",
+            "0x60a3e35cc302bfa44cb288bc5a4f316fdb1adb42": "241418378"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x4200000000000000000000000000000000000006": 0.13763691,
+            "0x60a3e35cc302bfa44cb288bc5a4f316fdb1adb42": 241.41838
+          },
+          "incentives": {}
+        },
+        "8453:0xfde616c287a8bb1e9fae41557ccf415affca4140": {
+          "active": false,
+          "firstSeen": 1797129300,
+          "firstActive": true,
+          "usd": 17.428239,
+          "rawFees": {
+            "0x4200000000000000000000000000000000000006": "5024008959265615",
+            "0xf43eb8de897fbc7f2502483b2bef7bb9ea179229": "2880849619914184518"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x4200000000000000000000000000000000000006": 0.005024009,
+            "0xf43eb8de897fbc7f2502483b2bef7bb9ea179229": 2.8808496
+          },
+          "incentives": {}
+        },
+        "8453:0x9f4594cc94c373141242fa2ca199c5f78e1662e5": {
+          "active": false,
+          "firstSeen": 1793759683,
+          "firstActive": true,
+          "usd": 1155.2185,
+          "rawFees": {
+            "0x311935cd80b76769bf2ecc9d8ab7635b2139cf82": "8232625486",
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "664546539"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x311935cd80b76769bf2ecc9d8ab7635b2139cf82": 8.2326255,
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 664.54654
+          },
+          "incentives": {}
+        },
+        "8453:0x82a22544534ad422f6588fb44d38f86a0c9bf20d": {
+          "active": false,
+          "firstSeen": 1797129300,
+          "firstActive": true,
+          "usd": 4.4511142,
+          "rawFees": {
+            "0x07b3d902783c3c12b077508c3b5c00113d1291d0": "222333959324294173437",
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "2311200"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x07b3d902783c3c12b077508c3b5c00113d1291d0": 222.33396,
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 2.3112
+          },
+          "incentives": {}
+        },
+        "8453:0x232d0c6acdfe5c8c834bb51b70d579bef2541a54": {
+          "active": false,
+          "firstSeen": 1796610722,
+          "firstActive": true,
+          "usd": 314.56023,
+          "rawFees": {
+            "0x182fa643e5f29d5eca75e7b9cf9336a3fe4620b2": "230733955553555558025",
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "150066241"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x182fa643e5f29d5eca75e7b9cf9336a3fe4620b2": 230.73396,
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 150.06624
+          },
+          "incentives": {}
+        },
+        "8453:0x512138372510fd89240fa78d3834f01614204b63": {
+          "active": false,
+          "firstSeen": 1794710171,
+          "firstActive": true,
+          "usd": 1032.4848,
+          "rawFees": {
+            "0x4200000000000000000000000000000000000006": "319697871951747559",
+            "0x9d0e8f5b25384c7310cb8c6ae32c8fbeb645d083": "1492537908757578748428"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x4200000000000000000000000000000000000006": 0.31969787,
+            "0x9d0e8f5b25384c7310cb8c6ae32c8fbeb645d083": 1492.5379
+          },
+          "incentives": {}
+        },
+        "8453:0xdef20c7f935b5baab283302eb248d023575c1862": {
+          "active": false,
+          "firstSeen": 1793649547,
+          "firstActive": false,
+          "usd": 4608.7649,
+          "rawFees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "2398311684",
+            "0xb200000000000000000000397293cb8cda9a10c5": "296226571"
+          },
+          "rawIncentives": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "80391519461665819522"
+          },
+          "fees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 2398.3117,
+            "0xb200000000000000000000397293cb8cda9a10c5": 2.9622657
+          },
+          "incentives": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 80.391519
+          }
+        },
+        "8453:0xe7977774210874fc95e2975b799906cc3bbfa399": {
+          "active": false,
+          "firstSeen": 1793759683,
+          "firstActive": true,
+          "usd": 3918.0701,
+          "rawFees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "1979575542",
+            "0xb200000000000000000000c2e324d24d7eecd1fb": "570609223"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 1979.5755,
+            "0xb200000000000000000000c2e324d24d7eecd1fb": 5.7060922
+          },
+          "incentives": {}
+        },
+        "8453:0xa1671ce478048118a515c59aacb625ca51e9e832": {
+          "active": false,
+          "firstSeen": 1795919711,
+          "firstActive": true,
+          "usd": 195.15302,
+          "rawFees": {
+            "0x696f9436b67233384889472cd7cd58a6fb5df4f1": "1834120832902209401954",
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "90780710"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x696f9436b67233384889472cd7cd58a6fb5df4f1": 1834.1208,
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 90.78071
+          },
+          "incentives": {}
+        },
+        "8453:0x4e054a8542d5b772ab1bda187f14208274c9867a": {
+          "active": false,
+          "firstSeen": 1796610722,
+          "firstActive": true,
+          "usd": 551.77661,
+          "rawFees": {
+            "0x4200000000000000000000000000000000000006": "174117177515847019",
+            "0xb20000000000000000000078ee7ce2fe4908108c": "197619279"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x4200000000000000000000000000000000000006": 0.17411718,
+            "0xb20000000000000000000078ee7ce2fe4908108c": 1.9761928
+          },
+          "incentives": {}
+        },
+        "8453:0x230ec639ae09b4cdea38b5665910e3b10f1b8eb8": {
+          "active": false,
+          "firstSeen": 1793759683,
+          "firstActive": true,
+          "usd": 432.65345,
+          "rawFees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "221403999",
+            "0xb20000000000000000000078ee7ce2fe4908108c": "149622140"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 221.404,
+            "0xb20000000000000000000078ee7ce2fe4908108c": 1.4962214
+          },
+          "incentives": {}
+        },
+        "8453:0xb3b8d636d59b71eab86cd36ab4c94c1c2dfbce70": {
+          "active": false,
+          "firstSeen": 1793649547,
+          "firstActive": true,
+          "usd": 64.680313,
+          "rawFees": {
+            "0x4200000000000000000000000000000000000006": "21880459841758972",
+            "0x6985884c4392d348587b19cb9eaaf157f13271cd": "33907121046503127496"
+          },
+          "rawIncentives": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "17274214881172324180",
+            "0x4200000000000000000000000000000000000006": "5068550068293"
+          },
+          "fees": {
+            "0x4200000000000000000000000000000000000006": 0.02188046,
+            "0x6985884c4392d348587b19cb9eaaf157f13271cd": 33.907121
+          },
+          "incentives": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 17.274215,
+            "0x4200000000000000000000000000000000000006": 5.0685501e-06
+          }
+        },
+        "8453:0x58c012ec3dd4d44af2415a111efff69f879fe0f6": {
+          "active": false,
+          "firstSeen": 1794364459,
+          "firstActive": true,
+          "usd": 208.03081,
+          "rawFees": {
+            "0x526728dbc96689597f85ae4cd716d4f7fccbae9d": "35927774488547552753",
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "23811000"
+          },
+          "rawIncentives": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "154042714"
+          },
+          "fees": {
+            "0x526728dbc96689597f85ae4cd716d4f7fccbae9d": 35.927774,
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 23.811
+          },
+          "incentives": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 154.04271
+          }
+        },
+        "8453:0x4b04159458e5db5f5ff18fc05c9d16da583da2f5": {
+          "active": false,
+          "firstSeen": 1796351418,
+          "firstActive": true,
+          "usd": 43.841485,
+          "rawFees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "22899701",
+            "0xb20000000000000000000058b8c947e44011dfe6": "33942378"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 22.899701,
+            "0xb20000000000000000000058b8c947e44011dfe6": 0.33942378
+          },
+          "incentives": {}
+        },
+        "8453:0x25750d650f3ff6876ba80f9eae47618a3db95113": {
+          "active": false,
+          "firstSeen": 1794537284,
+          "firstActive": true,
+          "usd": 228.52991,
+          "rawFees": {
+            "0x4200000000000000000000000000000000000006": "55569057309122809",
+            "0x63706e401c06ac8513145b7687a14804d17f814b": "1429194010853783974"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x4200000000000000000000000000000000000006": 0.055569057,
+            "0x63706e401c06ac8513145b7687a14804d17f814b": 1.429194
+          },
+          "incentives": {}
+        },
+        "8453:0x165781eeaeff7658076f0b73a0c44a4d111b3534": {
+          "active": false,
+          "firstSeen": 1794364459,
+          "firstActive": true,
+          "usd": 323.26244,
+          "rawFees": {
+            "0x4200000000000000000000000000000000000006": "28529037280599379",
+            "0x7ba6f01772924a82d9626c126347a28299e98c98": "33658602755058996"
+          },
+          "rawIncentives": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "232672279"
+          },
+          "fees": {
+            "0x4200000000000000000000000000000000000006": 0.028529037,
+            "0x7ba6f01772924a82d9626c126347a28299e98c98": 0.033658603
+          },
+          "incentives": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 232.67228
+          }
+        },
+        "8453:0x8b5670678192519c9847d235011c82a34aee495d": {
+          "active": false,
+          "firstSeen": 1793649547,
+          "firstActive": false,
+          "usd": 653.61548,
+          "rawFees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "290084411",
+            "0xb200000000000000000000fd2f87532b90095211": "40487420"
+          },
+          "rawIncentives": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "98345581254834711137"
+          },
+          "fees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 290.08441,
+            "0xb200000000000000000000fd2f87532b90095211": 0.4048742
+          },
+          "incentives": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 98.345581
+          }
+        },
+        "8453:0x89d6eef2f1403a4bc045dc9f994e30f518ecbfe4": {
+          "active": false,
+          "firstSeen": 1794710171,
+          "firstActive": true,
+          "usd": 257.51622,
+          "rawFees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "122535448",
+            "0xb2000000000000000000002d0ba3164cc74f58b7": "47508622"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 122.53545,
+            "0xb2000000000000000000002d0ba3164cc74f58b7": 0.47508622
+          },
+          "incentives": {}
+        },
+        "8453:0xa958059616fae8cc0778662b3f033afa582d7576": {
+          "active": false,
+          "firstSeen": 1793649547,
+          "firstActive": false,
+          "usd": 1565.8809,
+          "rawFees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "933952031",
+            "0xb2000000000000000000004884b426556b92883d": "1020869628"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 933.95203,
+            "0xb2000000000000000000004884b426556b92883d": 10.208696
+          },
+          "incentives": {}
+        },
+        "8453:0x0201fb8297b493c084d201721d816fd414bbfcfa": {
+          "active": false,
+          "firstSeen": 1795141931,
+          "firstActive": true,
+          "usd": 1014.6422,
+          "rawFees": {
+            "0x4200000000000000000000000000000000000006": "274097424124342911",
+            "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf": "20672080191330999763"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x4200000000000000000000000000000000000006": 0.27409742,
+            "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf": 20.67208
+          },
+          "incentives": {}
+        },
+        "8453:0x74a30b3357121a822adb91a539f4b11b5fb7cb3f": {
+          "active": false,
+          "firstSeen": 1793649547,
+          "firstActive": false,
+          "usd": 2364.4117,
+          "rawFees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "1336475161",
+            "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": "2188247"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 1336.4752,
+            "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": 0.02188247
+          },
+          "incentives": {}
+        },
+        "8453:0x45eca41693d06c50784b9564457b7741f2914bd3": {
+          "active": false,
+          "firstSeen": 1794364459,
+          "firstActive": true,
+          "usd": 1304.5404,
+          "rawFees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "595300815",
+            "0xb2000000000000000000008bc8786b856e61707c": "99340242"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 595.30081,
+            "0xb2000000000000000000008bc8786b856e61707c": 0.99340242
+          },
+          "incentives": {}
+        },
+        "8453:0x81c1c1c657bebca536c4858661bb0a55de80d768": {
+          "active": false,
+          "firstSeen": 1794364459,
+          "firstActive": true,
+          "usd": 1190.2254,
+          "rawFees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "515425018",
+            "0xb2000000000000000000007d16372840df4dabbe": "329499439"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 515.42502,
+            "0xb2000000000000000000007d16372840df4dabbe": 3.2949944
+          },
+          "incentives": {}
+        },
+        "8453:0xf174d6de66b1b5d5343b95a46b206a043b131283": {
+          "active": false,
+          "firstSeen": 1794364459,
+          "firstActive": true,
+          "usd": 2195.0953,
+          "rawFees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "1132399363",
+            "0xb200000000000000000000ab99cfa739e253872b": "233724177"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 1132.3994,
+            "0xb200000000000000000000ab99cfa739e253872b": 2.3372418
+          },
+          "incentives": {}
+        },
+        "8453:0x79fc4cbd860e3528f092bd7d9261e0cd141a4803": {
+          "active": false,
+          "firstSeen": 1793932435,
+          "firstActive": true,
+          "usd": 280.21729,
+          "rawFees": {
+            "0xb2000000000000000000004884b426556b92883d": "204187197",
+            "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": "327299"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0xb2000000000000000000004884b426556b92883d": 2.041872,
+            "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": 0.00327299
+          },
+          "incentives": {}
+        },
+        "8453:0x2e82b394aaa198aef7f689c1b183c66b9a6dddb4": {
+          "active": false,
+          "firstSeen": 1796005972,
+          "firstActive": true,
+          "usd": 47.778015,
+          "rawFees": {
+            "0x15d0e0c55a3e7ee67152ad7e89acf164253ff68d": "352635001054859360",
+            "0x4200000000000000000000000000000000000006": "15463856990434854"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x15d0e0c55a3e7ee67152ad7e89acf164253ff68d": 0.352635,
+            "0x4200000000000000000000000000000000000006": 0.015463857
+          },
+          "incentives": {}
+        },
+        "8453:0x2e45bbaeebd8e00bbb838bc885e5332cd8829d4f": {
+          "active": false,
+          "firstSeen": 1793759683,
+          "firstActive": true,
+          "usd": 770.44365,
+          "rawFees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "416149375",
+            "0xb200000000000000000000d9192b6b456483c2e8": "133009024"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 416.14938,
+            "0xb200000000000000000000d9192b6b456483c2e8": 1.3300902
+          },
+          "incentives": {}
+        },
+        "8453:0xa06fd10bb776e511c46243c03baa3427f5bf656f": {
+          "active": false,
+          "firstSeen": 1793649547,
+          "firstActive": false,
+          "usd": 1113.4934,
+          "rawFees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "546581022",
+            "0xb200000000000000000000451d033a5000cb479e": "8450475322920149358"
+          },
+          "rawIncentives": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "7845971064391198217"
+          },
+          "fees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 546.58102,
+            "0xb200000000000000000000451d033a5000cb479e": 8.4504753
+          },
+          "incentives": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 7.8459711
+          }
+        },
+        "8453:0x0ccf7cb21169934f4686cb895518aa179bfcea53": {
+          "active": false,
+          "firstSeen": 1793759683,
+          "firstActive": true,
+          "usd": 359.2587,
+          "rawFees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "163311235",
+            "0xb2000000000000000000007b9fcbd005511acbd5": "125905498"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 163.31124,
+            "0xb2000000000000000000007b9fcbd005511acbd5": 1.259055
+          },
+          "incentives": {}
+        },
+        "8453:0x015000ecbbde71a684ce8b7454b44e8b478e5c5b": {
+          "active": false,
+          "firstSeen": 1795660556,
+          "firstActive": true,
+          "usd": 87.191749,
+          "rawFees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "2491295",
+            "0x9f4c76f421f47b3c234f841f477897f1d895177d": "47216980235680115335"
+          },
+          "rawIncentives": {
+            "0x9f4c76f421f47b3c234f841f477897f1d895177d": "5088317193673369998541",
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "124267"
+          },
+          "fees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 2.491295,
+            "0x9f4c76f421f47b3c234f841f477897f1d895177d": 47.21698
+          },
+          "incentives": {
+            "0x9f4c76f421f47b3c234f841f477897f1d895177d": 5088.3172,
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 0.124267
+          }
+        },
+        "8453:0xe8a338f95acf0015a01c3b0fc484c6333477d956": {
+          "active": false,
+          "firstSeen": 1794710171,
+          "firstActive": true,
+          "usd": 334.87289,
+          "rawFees": {
+            "0x4200000000000000000000000000000000000006": "100874602344257579",
+            "0xb2000000000000000000004c27f6523082f41d01": "41357321679417261770693"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x4200000000000000000000000000000000000006": 0.1008746,
+            "0xb2000000000000000000004c27f6523082f41d01": 41357.322
+          },
+          "incentives": {}
+        },
+        "8453:0xc9fba11efd440c8e99b8cf9f24b99559e12bd178": {
+          "active": false,
+          "firstSeen": 1795487719,
+          "firstActive": true,
+          "usd": 58.496295,
+          "rawFees": {
+            "0x60a3e35cc302bfa44cb288bc5a4f316fdb1adb42": "28044093",
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "28581172"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x60a3e35cc302bfa44cb288bc5a4f316fdb1adb42": 28.044093,
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 28.581172
+          },
+          "incentives": {}
+        },
+        "8453:0xb16dfcc911ec996273bf8aea481ae0ac202fbdea": {
+          "active": false,
+          "firstSeen": 1795487719,
+          "firstActive": true,
+          "usd": 73.526389,
+          "rawFees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "34413211",
+            "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf": "1381550826144616296"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 34.413211,
+            "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf": 1.3815508
+          },
+          "incentives": {}
+        },
+        "8453:0xabb3fb6659e05847631896cb87a6d1b8bc0c6d8c": {
+          "active": false,
+          "firstSeen": 1793649547,
+          "firstActive": false,
+          "usd": 536.45001,
+          "rawFees": {
+            "0x4200000000000000000000000000000000000006": "183768663106372981",
+            "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": "528744"
+          },
+          "rawIncentives": {
+            "0x4200000000000000000000000000000000000006": "119993074871105"
+          },
+          "fees": {
+            "0x4200000000000000000000000000000000000006": 0.18376866,
+            "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": 0.00528744
+          },
+          "incentives": {
+            "0x4200000000000000000000000000000000000006": 0.00011999307
+          }
+        },
+        "8453:0x77e3e1b150d4509aade60b73c48f77cab00272b1": {
+          "active": false,
+          "firstSeen": 1794191632,
+          "firstActive": true,
+          "usd": 1501.8968,
+          "rawFees": {
+            "0x44b63af715d5ef02cc3646a6ce96875e11d69e85": "533105237769006742702299",
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "517513557"
+          },
+          "rawIncentives": {
+            "0x44b63af715d5ef02cc3646a6ce96875e11d69e85": "900811095810151724831760",
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "199602",
+            "0xa88594d404727625a9437c3f886c7643872296ae": "36345852181"
+          },
+          "fees": {
+            "0x44b63af715d5ef02cc3646a6ce96875e11d69e85": 533105.24,
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 517.51356
+          },
+          "incentives": {
+            "0x44b63af715d5ef02cc3646a6ce96875e11d69e85": 900811.1,
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 0.199602,
+            "0xa88594d404727625a9437c3f886c7643872296ae": 3.6345852e-08
+          }
+        },
+        "8453:0xaa3b00f22de3c2a4a2485a9bdcfe56c185b49b88": {
+          "active": false,
+          "firstSeen": 1793649547,
+          "firstActive": false,
+          "usd": 1514.5304,
+          "rawFees": {
+            "0x0c1c1c109fe34733fca54b82d7b46b75cfb71f6e": "29266911439705295968081",
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "962282325"
+          },
+          "rawIncentives": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "20854169314380999365"
+          },
+          "fees": {
+            "0x0c1c1c109fe34733fca54b82d7b46b75cfb71f6e": 29266.911,
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 962.28233
+          },
+          "incentives": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 20.854169
+          }
+        },
+        "8453:0xc59db322a2d505d955935b4d83d94bac0a935a0f": {
+          "active": false,
+          "firstSeen": 1794537284,
+          "firstActive": true,
+          "usd": 245.54455,
+          "rawFees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "136441977",
+            "0xb200000000000000000000cfbdf64a8706a94a01": "73917269080605988139603"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 136.44198,
+            "0xb200000000000000000000cfbdf64a8706a94a01": 73917.269
+          },
+          "incentives": {}
+        },
+        "8453:0xc4b5393d65a94b35442512e6b94670267a59acc5": {
+          "active": false,
+          "firstSeen": 1794191632,
+          "firstActive": true,
+          "usd": 461.6703,
+          "rawFees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "223069129",
+            "0xb2000000000000000000000d8ce462e99ee7a47b": "46563132"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 223.06913,
+            "0xb2000000000000000000000d8ce462e99ee7a47b": 0.46563132
+          },
+          "incentives": {}
+        },
+        "8453:0x347f2eedd83dc6b14116f0260403d67a21f47c30": {
+          "active": false,
+          "firstSeen": 1793649547,
+          "firstActive": false,
+          "usd": 448.5169,
+          "rawFees": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "515097488306452766359",
+            "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": "317871"
+          },
+          "rawIncentives": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "242254878082637251812",
+            "0xb2000000000000000000007b9fcbd005511acbd5": "4763612"
+          },
+          "fees": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 515.09749,
+            "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": 0.00317871
+          },
+          "incentives": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 242.25488,
+            "0xb2000000000000000000007b9fcbd005511acbd5": 0.04763612
+          }
+        },
+        "8453:0x9376bbef9bcb2558c4d9fc2eadaa3cf7356a6941": {
+          "active": false,
+          "firstSeen": 1793649547,
+          "firstActive": false,
+          "usd": 408.46983,
+          "rawFees": {
+            "0x0b3e328455c4059eeb9e3f84b5543f74e24e7e1b": "441770053683665517029",
+            "0x4200000000000000000000000000000000000006": "118501657132168552"
+          },
+          "rawIncentives": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "194609672040172121047",
+            "0x4200000000000000000000000000000000000006": "6796831552583041"
+          },
+          "fees": {
+            "0x0b3e328455c4059eeb9e3f84b5543f74e24e7e1b": 441.77005,
+            "0x4200000000000000000000000000000000000006": 0.11850166
+          },
+          "incentives": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 194.60967,
+            "0x4200000000000000000000000000000000000006": 0.0067968316
+          }
+        },
+        "8453:0x9d32ce3252b817ba708e959562c1a43ffe70c893": {
+          "active": false,
+          "firstSeen": 1793759683,
+          "firstActive": true,
+          "usd": 204.76312,
+          "rawFees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "97303018",
+            "0xb2000000000000000000001e800a7f5189430cd0": "27212369"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 97.303018,
+            "0xb2000000000000000000001e800a7f5189430cd0": 0.27212369
+          },
+          "incentives": {}
+        },
+        "8453:0x7c9ed6df00a0732f62b9f388bb68ab5bfbcd7cd6": {
+          "active": false,
+          "firstSeen": 1794191632,
+          "firstActive": true,
+          "usd": 153.9037,
+          "rawFees": {
+            "0x4200000000000000000000000000000000000006": "50088027150234066",
+            "0xb3b32f9f8827d4634fe7d973fa1034ec9fddb3b3": "205632312814767922625815"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x4200000000000000000000000000000000000006": 0.050088027,
+            "0xb3b32f9f8827d4634fe7d973fa1034ec9fddb3b3": 205632.31
+          },
+          "incentives": {}
+        },
+        "8453:0x5aa337b53c6b866d255542f834ae80109ce292b4": {
+          "active": false,
+          "firstSeen": 1793932435,
+          "firstActive": true,
+          "usd": 334.68504,
+          "rawFees": {
+            "0x5b2193fdc451c1f847be09ca9d13a4bf60f8c86b": "4724223837913607514662",
+            "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": "347797"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x5b2193fdc451c1f847be09ca9d13a4bf60f8c86b": 4724.2238,
+            "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": 0.00347797
+          },
+          "incentives": {}
+        },
+        "8453:0x6a5aa92f7db7a7f010fe73a747d121db8498e857": {
+          "active": false,
+          "firstSeen": 1793649547,
+          "firstActive": false,
+          "usd": 607.12702,
+          "rawFees": {
+            "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": "573318",
+            "0xed6e000def95780fb89734c07ee2ce9f6dcaf110": "5188067653533549352327"
+          },
+          "rawIncentives": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "24732124230033070788"
+          },
+          "fees": {
+            "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": 0.00573318,
+            "0xed6e000def95780fb89734c07ee2ce9f6dcaf110": 5188.0677
+          },
+          "incentives": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 24.732124
+          }
+        },
+        "8453:0x8971783f2b9ece611663b7e33e5b2ea96d73b9f3": {
+          "active": false,
+          "firstSeen": 1793649547,
+          "firstActive": true,
+          "usd": 65.572251,
+          "rawFees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "42906765",
+            "0xb095274743941e953c746f9c228da9c18bb6ec29": "1430701576267263748715"
+          },
+          "rawIncentives": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "13517739625488534040"
+          },
+          "fees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 42.906765,
+            "0xb095274743941e953c746f9c228da9c18bb6ec29": 1430.7016
+          },
+          "incentives": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 13.51774
+          }
+        },
+        "8453:0x1e417f2af612d2e9a951ede32ca4b05a287b50de": {
+          "active": false,
+          "firstSeen": 1793649547,
+          "firstActive": false,
+          "usd": 1682.7426,
+          "rawFees": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "1756575612932664744877",
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "1006272893"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 1756.5756,
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 1006.2729
+          },
+          "incentives": {}
+        },
+        "8453:0xd882383f6b22294fcfb87ed3872d136b97c57a8f": {
+          "active": false,
+          "firstSeen": 1794191632,
+          "firstActive": true,
+          "usd": 216.53371,
+          "rawFees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "146053202",
+            "0xb80194e3868511b8f43e1d5d6e255cd9e7c3e7dd": "340527459210275511424"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 146.0532,
+            "0xb80194e3868511b8f43e1d5d6e255cd9e7c3e7dd": 340.52746
+          },
+          "incentives": {}
+        },
+        "8453:0x7d5d8e2c3072ea92a5e650db5f2454822b450a6f": {
+          "active": false,
+          "firstSeen": 1794191632,
+          "firstActive": true,
+          "usd": 77.216585,
+          "rawFees": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "110867962460965673236",
+            "0xc1cba3fcea344f92d9239c08c0568f6f2f0ee452": "17684041165614541"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 110.86796,
+            "0xc1cba3fcea344f92d9239c08c0568f6f2f0ee452": 0.017684041
+          },
+          "incentives": {}
+        },
+        "8453:0x25d0daf0efc41400e385b69cd5376c3dd609a5b8": {
+          "active": false,
+          "firstSeen": 1794191632,
+          "firstActive": true,
+          "usd": 34.927056,
+          "rawFees": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "52892864780783619331",
+            "0x4200000000000000000000000000000000000006": "9291107893228872"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 52.892865,
+            "0x4200000000000000000000000000000000000006": 0.0092911079
+          },
+          "incentives": {}
+        },
+        "8453:0xe0fa8cec2386ec254926dfacaf5d57481369ee8c": {
+          "active": false,
+          "firstSeen": 1793932435,
+          "firstActive": true,
+          "usd": 46.127646,
+          "rawFees": {
+            "0x22af33fe49fd1fa80c7149773dde5890d3c76f3b": "142246873077413548448499",
+            "0x4200000000000000000000000000000000000006": "13999704033191080"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x22af33fe49fd1fa80c7149773dde5890d3c76f3b": 142246.87,
+            "0x4200000000000000000000000000000000000006": 0.013999704
+          },
+          "incentives": {}
+        },
+        "8453:0x46a9dca72d78366571be583aa69c1dc16e6889fb": {
+          "active": false,
+          "firstSeen": 1793649547,
+          "firstActive": false,
+          "usd": 1244.9365,
+          "rawFees": {
+            "0x4200000000000000000000000000000000000006": "309341430134797370",
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "661009303"
+          },
+          "rawIncentives": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "258237249897851747700",
+            "0xf3df0a31ec5ea438150987805e841f960b9471b6": "2954083111248994188",
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "44611"
+          },
+          "fees": {
+            "0x4200000000000000000000000000000000000006": 0.30934143,
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 661.0093
+          },
+          "incentives": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 258.23725,
+            "0xf3df0a31ec5ea438150987805e841f960b9471b6": 2.9540831,
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 0.044611
+          }
+        },
+        "8453:0x14018f5afaeca44bb49d5036267d836723b57c91": {
+          "active": false,
+          "firstSeen": 1793649547,
+          "firstActive": false,
+          "usd": 596.96275,
+          "rawFees": {
+            "0x4200000000000000000000000000000000000006": "132475268443210257",
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "296308747"
+          },
+          "rawIncentives": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "242008244718039008820"
+          },
+          "fees": {
+            "0x4200000000000000000000000000000000000006": 0.13247527,
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 296.30875
+          },
+          "incentives": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 242.00824
+          }
+        },
+        "8453:0x4262b2d1415345b98e656a56c2f12cdbb1118539": {
+          "active": false,
+          "firstSeen": 1793649547,
+          "firstActive": false,
+          "usd": 326.05791,
+          "rawFees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "118589413",
+            "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": "207519"
+          },
+          "rawIncentives": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "285513068558160390813"
+          },
+          "fees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 118.58941,
+            "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": 0.00207519
+          },
+          "incentives": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 285.51307
+          }
+        },
+        "8453:0x4a3b6a77b545584d870d4a6de446aac4610c60d5": {
+          "active": false,
+          "firstSeen": 1793649547,
+          "firstActive": false,
+          "usd": 333.50092,
+          "rawFees": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "458566745452843929449",
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "74232015"
+          },
+          "rawIncentives": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "214518095098273914362"
+          },
+          "fees": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 458.56675,
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 74.232015
+          },
+          "incentives": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 214.5181
+          }
+        },
+        "8453:0x5b14d6d194e49330647eb4717010ade1b1b3f8b5": {
+          "active": false,
+          "firstSeen": 1793649547,
+          "firstActive": false,
+          "usd": 297.50925,
+          "rawFees": {
+            "0x4200000000000000000000000000000000000006": "52952278647553853",
+            "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": "219137"
+          },
+          "rawIncentives": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "289730383342819258654",
+            "0xbaa5cc21fd487b8fcc2f632f3f4e8d37262a0842": "7680262959"
+          },
+          "fees": {
+            "0x4200000000000000000000000000000000000006": 0.052952279,
+            "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": 0.00219137
+          },
+          "incentives": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 289.73038,
+            "0xbaa5cc21fd487b8fcc2f632f3f4e8d37262a0842": 7.680263e-09
+          }
+        },
+        "8453:0xb1b27a2fa4e67a6d0ee1aa9de97c8b1ddf54fdd4": {
+          "active": false,
+          "firstSeen": 1793649547,
+          "firstActive": false,
+          "usd": 308.7372,
+          "rawFees": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "323886448852087524674",
+            "0x4200000000000000000000000000000000000006": "59022165026807126"
+          },
+          "rawIncentives": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "237605758176385702242"
+          },
+          "fees": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 323.88645,
+            "0x4200000000000000000000000000000000000006": 0.059022165
+          },
+          "incentives": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 237.60576
+          }
+        },
+        "8453:0xd424ba8ca9d4e278753de76651a0095451e65cd1": {
+          "active": false,
+          "firstSeen": 1793649547,
+          "firstActive": false,
+          "usd": 298.42771,
+          "rawFees": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "179390824503774054608",
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "98337084"
+          },
+          "rawIncentives": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "318395774909982388921",
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "8355560"
+          },
+          "fees": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 179.39082,
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 98.337084
+          },
+          "incentives": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 318.39577,
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 8.35556
+          }
+        },
+        "8453:0xfc8922e268cccbe8160e5c1ad546af9705cf0a61": {
+          "active": false,
+          "firstSeen": 1793649547,
+          "firstActive": false,
+          "usd": 204.65581,
+          "rawFees": {
+            "0x4200000000000000000000000000000000000006": "42382526273448582",
+            "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf": "3368871060899222005"
+          },
+          "rawIncentives": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "111322867062617853699"
+          },
+          "fees": {
+            "0x4200000000000000000000000000000000000006": 0.042382526,
+            "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf": 3.3688711
+          },
+          "incentives": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 111.32287
+          }
+        },
+        "8453:0x9ce9f01445d390c9d828a600a924f7860e2c80b2": {
+          "active": false,
+          "firstSeen": 1793649547,
+          "firstActive": false,
+          "usd": 22.346858,
+          "rawFees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "12890711",
+            "0xb2000000000000000000004c27f6523082f41d01": "1328970907571680782394"
+          },
+          "rawIncentives": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "9798941867225413304"
+          },
+          "fees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 12.890711,
+            "0xb2000000000000000000004c27f6523082f41d01": 1328.9709
+          },
+          "incentives": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 9.7989419
+          }
+        },
+        "8453:0x02256e78b5116f24fe16aeea83b827c1c79b5596": {
+          "active": false,
+          "firstSeen": 1793649547,
+          "firstActive": false,
+          "usd": 14.935796,
+          "rawFees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "6986207",
+            "0xb200000000000000000000187f7071d6e321a7d2": "4403356"
+          },
+          "rawIncentives": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "5579586619566624859"
+          },
+          "fees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 6.986207,
+            "0xb200000000000000000000187f7071d6e321a7d2": 0.04403356
+          },
+          "incentives": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 5.5795866
+          }
+        },
+        "8453:0xaa63309011db42ab09331f1c86298d6194c4e551": {
+          "active": false,
+          "firstSeen": 1793649547,
+          "firstActive": false,
+          "usd": 30.47529,
+          "rawFees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "22114946",
+            "0xfb31f85a8367210b2e4ed2360d2da9dc2d2ccc95": "783593834907645527725"
+          },
+          "rawIncentives": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": "7978979032006138020"
+          },
+          "fees": {
+            "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": 22.114946,
+            "0xfb31f85a8367210b2e4ed2360d2da9dc2d2ccc95": 783.59383
+          },
+          "incentives": {
+            "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee": 7.978979
+          }
+        },
+        "1:0x22ffd83351d523f81f92193ae408a4cdb7d9a7a4": {
+          "active": true,
+          "firstSeen": 1797129251,
+          "firstActive": true,
+          "usd": 1.376358,
+          "rawFees": {
+            "0x40d16fc0246ad3160ccc09b8d0d3a2cd28ae6c2f": "642975090531638723",
+            "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48": "734087"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x40d16fc0246ad3160ccc09b8d0d3a2cd28ae6c2f": 0.64297509,
+            "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48": 0.734087
+          },
+          "incentives": {}
+        },
+        "1:0xf14d22132ddb6a08497628e4382c92525b26b1fe": {
+          "active": false,
+          "firstSeen": 1797129251,
+          "firstActive": true,
+          "usd": 121.21487,
+          "rawFees": {
+            "0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9": "607883192225556393",
+            "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": "38967578510190335"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9": 0.60788319,
+            "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": 0.038967579
+          },
+          "incentives": {}
+        },
+        "1:0xeebdc9a01bfd04bfbc8cddeba91071f93b96b9df": {
+          "active": false,
+          "firstSeen": 1797301859,
+          "firstActive": true,
+          "usd": 246.62745,
+          "rawFees": {
+            "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599": "250849",
+            "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": "82215625031476312"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599": 0.00250849,
+            "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": 0.082215625
+          },
+          "incentives": {}
+        },
+        "1:0x6a874b7b548dab4928aa49b7e6f5e913e7fcd783": {
+          "active": false,
+          "firstSeen": 1797129251,
+          "firstActive": true,
+          "usd": 165.30369,
+          "rawFees": {
+            "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48": "65315653",
+            "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": "212826"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48": 65.315653,
+            "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": 0.00212826
+          },
+          "incentives": {}
+        },
+        "1:0x025efcf5484e6cd43c53e070c6672b86b1d8d618": {
+          "active": false,
+          "firstSeen": 1797129251,
+          "firstActive": true,
+          "usd": 28.940591,
+          "rawFees": {
+            "0x6982508145454ce325ddbe47a25d4ec3d2311933": "3606991761075032237200697",
+            "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": "8895256533148513"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x6982508145454ce325ddbe47a25d4ec3d2311933": 3606991.8,
+            "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": 0.0088952565
+          },
+          "incentives": {}
+        },
+        "1:0x93f9cafd90e0ab1e74f3d8c4a47b058d5d793410": {
+          "active": false,
+          "firstSeen": 1795487675,
+          "firstActive": true,
+          "usd": 339.61752,
+          "rawFees": {
+            "0x6982508145454ce325ddbe47a25d4ec3d2311933": "42485636335672233669845782",
+            "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": "103966969578671674"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x6982508145454ce325ddbe47a25d4ec3d2311933": 42485636.0,
+            "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": 0.10396697
+          },
+          "incentives": {}
+        },
+        "1:0x839fffbc1935b6add150d08403970d240ed13a86": {
+          "active": false,
+          "firstSeen": 1795141883,
+          "firstActive": true,
+          "usd": 109.22954,
+          "rawFees": {
+            "0x6440f144b7e50d6a8439336510312d2f54beb01d": "34758704535688420279",
+            "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48": "73936742"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x6440f144b7e50d6a8439336510312d2f54beb01d": 34.758705,
+            "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48": 73.936742
+          },
+          "incentives": {}
+        },
+        "1:0xbc694fc46324791d75762e44d5d8cdcc00e2f053": {
+          "active": false,
+          "firstSeen": 1793649503,
+          "firstActive": true,
+          "usd": 516.46405,
+          "rawFees": {
+            "0x4c9edd5852cd905f086c759e8383e09bff1e68b3": "134046555891061289530",
+            "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48": "115640131"
+          },
+          "rawIncentives": {
+            "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": "103677556793099073",
+            "0xdac17f958d2ee523a2206206994597c13d831ec7": "104556852"
+          },
+          "fees": {
+            "0x4c9edd5852cd905f086c759e8383e09bff1e68b3": 134.04656,
+            "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48": 115.64013
+          },
+          "incentives": {
+            "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": 0.10367756,
+            "0xdac17f958d2ee523a2206206994597c13d831ec7": 104.55685
+          }
+        },
+        "1:0x9ce6331e5d7a42db5876a9e5b1205e07502fce06": {
+          "active": false,
+          "firstSeen": 1793649503,
+          "firstActive": true,
+          "usd": 340.80184,
+          "rawFees": {
+            "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48": "90393895",
+            "0xe343167631d89b6ffc58b88d6b7fb0228795491d": "86722120"
+          },
+          "rawIncentives": {
+            "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": "70167762122120388",
+            "0xdac17f958d2ee523a2206206994597c13d831ec7": "53858715"
+          },
+          "fees": {
+            "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48": 90.393895,
+            "0xe343167631d89b6ffc58b88d6b7fb0228795491d": 86.72212
+          },
+          "incentives": {
+            "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": 0.070167762,
+            "0xdac17f958d2ee523a2206206994597c13d831ec7": 53.858715
+          }
+        },
+        "1:0x3142ce317ea21b4e4121a8bbf04f51230da5c649": {
+          "active": false,
+          "firstSeen": 1793649503,
+          "firstActive": true,
+          "usd": 310.67731,
+          "rawFees": {
+            "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48": "52573052",
+            "0xdac17f958d2ee523a2206206994597c13d831ec7": "51434580"
+          },
+          "rawIncentives": {
+            "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": "88587810080694131",
+            "0xe343167631d89b6ffc58b88d6b7fb0228795491d": "84336",
+            "0xdac17f958d2ee523a2206206994597c13d831ec7": "67966482"
+          },
+          "fees": {
+            "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48": 52.573052,
+            "0xdac17f958d2ee523a2206206994597c13d831ec7": 51.43458
+          },
+          "incentives": {
+            "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": 0.08858781,
+            "0xe343167631d89b6ffc58b88d6b7fb0228795491d": 0.084336,
+            "0xdac17f958d2ee523a2206206994597c13d831ec7": 67.966482
+          }
+        },
+        "1:0x9de929252c9017fe8a4cd5986475a658ad87ce33": {
+          "active": false,
+          "firstSeen": 1793649503,
+          "firstActive": true,
+          "usd": 1278.0564,
+          "rawFees": {
+            "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48": "747032699",
+            "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": "339139442683917156"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48": 747.0327,
+            "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": 0.33913944
+          },
+          "incentives": {}
+        },
+        "1:0x430d74920f5bf2a6a2a27af16ab66dfe77bffa2a": {
+          "active": false,
+          "firstSeen": 1793649503,
+          "firstActive": true,
+          "usd": 3526.5197,
+          "rawFees": {
+            "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": "905029700554740564",
+            "0xdac17f958d2ee523a2206206994597c13d831ec7": "1891097055"
+          },
+          "rawIncentives": {
+            "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": "140358734165396917"
+          },
+          "fees": {
+            "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": 0.9050297,
+            "0xdac17f958d2ee523a2206206994597c13d831ec7": 1891.0971
+          },
+          "incentives": {
+            "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": 0.14035873
+          }
+        },
+        "4663:0xefea65aafd249446b9a70978c34334d572fc678b": {
+          "active": true,
+          "firstSeen": 1797129297,
+          "firstActive": true,
+          "usd": 115.67997,
+          "rawFees": {
+            "0x05a3d1cd21d0c88145e82600e62e7e496e0f222b": "15607061312041394248",
+            "0x5fc5360d0400a0fd4f2af552add042d716f1d168": "58011880"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x05a3d1cd21d0c88145e82600e62e7e496e0f222b": 15.607061,
+            "0x5fc5360d0400a0fd4f2af552add042d716f1d168": 58.01188
+          },
+          "incentives": {}
+        },
+        "4663:0xfb488142281d7aff2e61ef58c22f7bd6cf2edd64": {
+          "active": true,
+          "firstSeen": 1797301894,
+          "firstActive": true,
+          "usd": 47.169202,
+          "rawFees": {
+            "0x5e81213613b6b86eab4c6c50d718d34359459786": "126144555612834747",
+            "0x5fc5360d0400a0fd4f2af552add042d716f1d168": "20617665"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x5e81213613b6b86eab4c6c50d718d34359459786": 0.12614456,
+            "0x5fc5360d0400a0fd4f2af552add042d716f1d168": 20.617665
+          },
+          "incentives": {}
+        },
+        "4663:0x5874f5b8728776993de4c90c61473d76eeab90db": {
+          "active": false,
+          "firstSeen": 1793649549,
+          "firstActive": false,
+          "usd": 609.94464,
+          "rawFees": {
+            "0x5fc5360d0400a0fd4f2af552add042d716f1d168": "289548057",
+            "0xd0601ce157db5bdc3162bbac2a2c8af5320d9eec": "2250648657961035285"
+          },
+          "rawIncentives": {
+            "0x5fc5360d0400a0fd4f2af552add042d716f1d168": "1322125"
+          },
+          "fees": {
+            "0x5fc5360d0400a0fd4f2af552add042d716f1d168": 289.54806,
+            "0xd0601ce157db5bdc3162bbac2a2c8af5320d9eec": 2.2506487
+          },
+          "incentives": {
+            "0x5fc5360d0400a0fd4f2af552add042d716f1d168": 1.322125
+          }
+        },
+        "4663:0x6647f0897e26c41715699c65be8ff1d670c07757": {
+          "active": false,
+          "firstSeen": 1797129297,
+          "firstActive": true,
+          "usd": 60.308476,
+          "rawFees": {
+            "0x2e8c31162b855a2ffa90f6f8634643ad6f111e18": "953589084986334192243",
+            "0x39dbed3a2bd333467115de45665cc57f813c4571": "154789064708181553582"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x2e8c31162b855a2ffa90f6f8634643ad6f111e18": 953.58908,
+            "0x39dbed3a2bd333467115de45665cc57f813c4571": 154.78906
+          },
+          "incentives": {}
+        },
+        "4663:0x750a4e760873c863daf22890b8db55f4c71f1114": {
+          "active": false,
+          "firstSeen": 1793649549,
+          "firstActive": false,
+          "usd": 1219.6516,
+          "rawFees": {
+            "0x39dbed3a2bd333467115de45665cc57f813c4571": "3446275882041162708790",
+            "0x5fc5360d0400a0fd4f2af552add042d716f1d168": "679587576"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x39dbed3a2bd333467115de45665cc57f813c4571": 3446.2759,
+            "0x5fc5360d0400a0fd4f2af552add042d716f1d168": 679.58758
+          },
+          "incentives": {}
+        },
+        "4663:0xe033f4bd3d7ccf537a2f954ecdc8eb1218e3b7a6": {
+          "active": false,
+          "firstSeen": 1793649549,
+          "firstActive": false,
+          "usd": 3174.0479,
+          "rawFees": {
+            "0x0bd7d308f8e1639fab988df18a8011f41eacad73": "955598691105915373",
+            "0x5fc5360d0400a0fd4f2af552add042d716f1d168": "1583655530"
+          },
+          "rawIncentives": {
+            "0x0bd7d308f8e1639fab988df18a8011f41eacad73": "60840852022022643"
+          },
+          "fees": {
+            "0x0bd7d308f8e1639fab988df18a8011f41eacad73": 0.95559869,
+            "0x5fc5360d0400a0fd4f2af552add042d716f1d168": 1583.6555
+          },
+          "incentives": {
+            "0x0bd7d308f8e1639fab988df18a8011f41eacad73": 0.060840852
+          }
+        },
+        "4663:0x8f9c022a1e2ce1ab8ae0cbf69e95b2207e33632f": {
+          "active": false,
+          "firstSeen": 1794537282,
+          "firstActive": true,
+          "usd": 37.410024,
+          "rawFees": {
+            "0x4a0e65a3eccec6dbe60ae065f2e7bb85fae35eea": "118489260327895793",
+            "0x5fc5360d0400a0fd4f2af552add042d716f1d168": "19093954"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x4a0e65a3eccec6dbe60ae065f2e7bb85fae35eea": 0.11848926,
+            "0x5fc5360d0400a0fd4f2af552add042d716f1d168": 19.093954
+          },
+          "incentives": {}
+        },
+        "4663:0xe5b468c4e13b45ec10a1d22ace7e2c0fc0671da0": {
+          "active": false,
+          "firstSeen": 1794364456,
+          "firstActive": true,
+          "usd": 142.38335,
+          "rawFees": {
+            "0x0bd7d308f8e1639fab988df18a8011f41eacad73": "41485060758679229",
+            "0x117cc2133c37b721f49de2a7a74833232b3b4c0c": "105867368933485324"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x0bd7d308f8e1639fab988df18a8011f41eacad73": 0.041485061,
+            "0x117cc2133c37b721f49de2a7a74833232b3b4c0c": 0.10586737
+          },
+          "incentives": {}
+        },
+        "4663:0x77723be829731f95e5ec31304fad1a238c84b660": {
+          "active": false,
+          "firstSeen": 1794364456,
+          "firstActive": true,
+          "usd": 121.83612,
+          "rawFees": {
+            "0x117cc2133c37b721f49de2a7a74833232b3b4c0c": "81463716271439760",
+            "0x5fc5360d0400a0fd4f2af552add042d716f1d168": "62221599"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x117cc2133c37b721f49de2a7a74833232b3b4c0c": 0.081463716,
+            "0x5fc5360d0400a0fd4f2af552add042d716f1d168": 62.221599
+          },
+          "incentives": {}
+        },
+        "4663:0x045ccb9d8a98cb748b39253005be2d6d5b955c14": {
+          "active": false,
+          "firstSeen": 1793649549,
+          "firstActive": false,
+          "usd": 75.439539,
+          "rawFees": {
+            "0x020bfc650a365f8bb26819deaabf3e21291018b4": "764670301669022953416",
+            "0x0bd7d308f8e1639fab988df18a8011f41eacad73": "22905093279931881"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x020bfc650a365f8bb26819deaabf3e21291018b4": 764.6703,
+            "0x0bd7d308f8e1639fab988df18a8011f41eacad73": 0.022905093
+          },
+          "incentives": {}
+        },
+        "4663:0x35c1794e7b7e776f6e5db97d091e286a0ea25337": {
+          "active": false,
+          "firstSeen": 1794364456,
+          "firstActive": true,
+          "usd": 33.801236,
+          "rawFees": {
+            "0x5fc5360d0400a0fd4f2af552add042d716f1d168": "20878854",
+            "0xec262a75e413fafd0df80480274532c79d42da09": "211894430573038872"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x5fc5360d0400a0fd4f2af552add042d716f1d168": 20.878854,
+            "0xec262a75e413fafd0df80480274532c79d42da09": 0.21189443
+          },
+          "incentives": {}
+        },
+        "4663:0x220d17d3260f130a4f91a1ba2d21f8f75f624942": {
+          "active": false,
+          "firstSeen": 1793649549,
+          "firstActive": false,
+          "usd": 240.18564,
+          "rawFees": {
+            "0x2e8c31162b855a2ffa90f6f8634643ad6f111e18": "2301877134052096814170",
+            "0x5fc5360d0400a0fd4f2af552add042d716f1d168": "153160447"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x2e8c31162b855a2ffa90f6f8634643ad6f111e18": 2301.8771,
+            "0x5fc5360d0400a0fd4f2af552add042d716f1d168": 153.16045
+          },
+          "incentives": {}
+        },
+        "4663:0xd1900b7cdb51671dba4b8b0a876cde1fb2c6a97d": {
+          "active": false,
+          "firstSeen": 1793649549,
+          "firstActive": false,
+          "usd": 24.315354,
+          "rawFees": {
+            "0x5fc5360d0400a0fd4f2af552add042d716f1d168": "15644254",
+            "0xaa07a0e9209e16ac99708c3ec70159c6ef3128a3": "729425577232871278349"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x5fc5360d0400a0fd4f2af552add042d716f1d168": 15.644254,
+            "0xaa07a0e9209e16ac99708c3ec70159c6ef3128a3": 729.42558
+          },
+          "incentives": {}
+        },
+        "42161:0x2d4effa04473cf9b2d94b874565576516f5b0b85": {
+          "active": false,
+          "firstSeen": 1797561187,
+          "firstActive": false,
+          "usd": 188.3729,
+          "rawFees": {
+            "0x004b506865409877c9fa29bfb1eba929984b9bbc": "52168628",
+            "0x912ce59144191c1204e64559fe8253a0e49e6548": "330262863467458464313"
+          },
+          "rawIncentives": {
+            "0x82af49447d8a07e3bd95bd0d56f35241523fbab1": "63559133844900757"
+          },
+          "fees": {
+            "0x004b506865409877c9fa29bfb1eba929984b9bbc": 52.168628,
+            "0x912ce59144191c1204e64559fe8253a0e49e6548": 330.26286
+          },
+          "incentives": {
+            "0x82af49447d8a07e3bd95bd0d56f35241523fbab1": 0.063559134
+          }
+        },
+        "42161:0x2e956a98e993d8814f9088862be36cc8fc9e86bc": {
+          "active": false,
+          "firstSeen": 1797561187,
+          "firstActive": false,
+          "usd": 116.54721,
+          "rawFees": {
+            "0x004b506865409877c9fa29bfb1eba929984b9bbc": "16757410",
+            "0xaf88d065e77c8cc2239327c5edb3a432268e5831": "17050869"
+          },
+          "rawIncentives": {
+            "0x82af49447d8a07e3bd95bd0d56f35241523fbab1": "52811781301850576",
+            "0xaf88d065e77c8cc2239327c5edb3a432268e5831": "164650"
+          },
+          "fees": {
+            "0x004b506865409877c9fa29bfb1eba929984b9bbc": 16.75741,
+            "0xaf88d065e77c8cc2239327c5edb3a432268e5831": 17.050869
+          },
+          "incentives": {
+            "0x82af49447d8a07e3bd95bd0d56f35241523fbab1": 0.052811781,
+            "0xaf88d065e77c8cc2239327c5edb3a432268e5831": 0.16465
+          }
+        },
+        "42161:0x45d150cdac47edee7e4b7aebd5113cdee71bf75d": {
+          "active": false,
+          "firstSeen": 1797561187,
+          "firstActive": false,
+          "usd": 778.4213,
+          "rawFees": {
+            "0x004b506865409877c9fa29bfb1eba929984b9bbc": "316279577",
+            "0x82af49447d8a07e3bd95bd0d56f35241523fbab1": "177591716746905314"
+          },
+          "rawIncentives": {
+            "0x82af49447d8a07e3bd95bd0d56f35241523fbab1": "117967153093456849"
+          },
+          "fees": {
+            "0x004b506865409877c9fa29bfb1eba929984b9bbc": 316.27958,
+            "0x82af49447d8a07e3bd95bd0d56f35241523fbab1": 0.17759172
+          },
+          "incentives": {
+            "0x82af49447d8a07e3bd95bd0d56f35241523fbab1": 0.11796715
+          }
+        },
+        "42161:0xb78e6cfc4c09304a21886701f32067e1630c30f0": {
+          "active": false,
+          "firstSeen": 1797561187,
+          "firstActive": false,
+          "usd": 90.390864,
+          "rawFees": {
+            "0xaf88d065e77c8cc2239327c5edb3a432268e5831": "8176453",
+            "0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9": "8442904"
+          },
+          "rawIncentives": {
+            "0x82af49447d8a07e3bd95bd0d56f35241523fbab1": "47185858247450405"
+          },
+          "fees": {
+            "0xaf88d065e77c8cc2239327c5edb3a432268e5831": 8.176453,
+            "0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9": 8.442904
+          },
+          "incentives": {
+            "0x82af49447d8a07e3bd95bd0d56f35241523fbab1": 0.047185858
+          }
+        },
+        "42161:0xfc2799094ff8d06793ce9c5de474dc0b0dbee6c3": {
+          "active": false,
+          "firstSeen": 1797561187,
+          "firstActive": false,
+          "usd": 205.31375,
+          "rawFees": {
+            "0x004b506865409877c9fa29bfb1eba929984b9bbc": "75421340",
+            "0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f": "127205"
+          },
+          "rawIncentives": {
+            "0x82af49447d8a07e3bd95bd0d56f35241523fbab1": "44794010611831766"
+          },
+          "fees": {
+            "0x004b506865409877c9fa29bfb1eba929984b9bbc": 75.42134,
+            "0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f": 0.00127205
+          },
+          "incentives": {
+            "0x82af49447d8a07e3bd95bd0d56f35241523fbab1": 0.044794011
+          }
+        },
+        "42161:0x1ef39bd68e472d932af1f3c79526f00ced5d8b91": {
+          "active": false,
+          "firstSeen": 1797561187,
+          "firstActive": false,
+          "usd": 66.221722,
+          "rawFees": {
+            "0x004b506865409877c9fa29bfb1eba929984b9bbc": "7228291",
+            "0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9": "7193848"
+          },
+          "rawIncentives": {
+            "0x82af49447d8a07e3bd95bd0d56f35241523fbab1": "33132177505297210"
+          },
+          "fees": {
+            "0x004b506865409877c9fa29bfb1eba929984b9bbc": 7.228291,
+            "0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9": 7.193848
+          },
+          "incentives": {
+            "0x82af49447d8a07e3bd95bd0d56f35241523fbab1": 0.033132178
+          }
+        },
+        "10:0xffcaf33b0a334d57016d5ccc10191d945f824b6e": {
+          "active": true,
+          "firstSeen": 1797561183,
+          "firstActive": true,
+          "usd": 140.57351,
+          "rawFees": {
+            "0x0b2c639c533813f4aa9d7837caf62653d097ff85": "68630332",
+            "0x68f180fcce6836688e9084f035309e29bf0a2095": "153149"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x0b2c639c533813f4aa9d7837caf62653d097ff85": 68.630332,
+            "0x68f180fcce6836688e9084f035309e29bf0a2095": 0.00153149
+          },
+          "incentives": {}
+        },
+        "10:0x12e5947836a84125e4869cbb462d1b9a4627d249": {
+          "active": false,
+          "firstSeen": 1797561183,
+          "firstActive": false,
+          "usd": 42.330839,
+          "rawFees": {
+            "0x4200000000000000000000000000000000000006": "12316787336113408",
+            "0x94b008aa00579c1307b0ef2c499ad98a8ce58e58": "23106995"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x4200000000000000000000000000000000000006": 0.012316787,
+            "0x94b008aa00579c1307b0ef2c499ad98a8ce58e58": 23.106995
+          },
+          "incentives": {}
+        },
+        "10:0x9be126ecbf42abd2444c3bfbad1ac6ed78b37c05": {
+          "active": false,
+          "firstSeen": 1797561183,
+          "firstActive": false,
+          "usd": 745.842,
+          "rawFees": {
+            "0x4200000000000000000000000000000000000006": "239802735153958540",
+            "0x68f180fcce6836688e9084f035309e29bf0a2095": "790035"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x4200000000000000000000000000000000000006": 0.23980274,
+            "0x68f180fcce6836688e9084f035309e29bf0a2095": 0.00790035
+          },
+          "incentives": {}
+        },
+        "10:0x81c215c79a510bad38a71c106b2d25366c64f6cf": {
+          "active": false,
+          "firstSeen": 1797561183,
+          "firstActive": false,
+          "usd": 42.621656,
+          "rawFees": {
+            "0x0b2c639c533813f4aa9d7837caf62653d097ff85": "20586419",
+            "0x1f32b1c2345538c0c6f582fcb022739c4a194ebb": "11294070932966645"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x0b2c639c533813f4aa9d7837caf62653d097ff85": 20.586419,
+            "0x1f32b1c2345538c0c6f582fcb022739c4a194ebb": 0.011294071
+          },
+          "incentives": {}
+        },
+        "10:0x8f6a9ea8304fe2c16a6a11f31aba71f2c526cfd9": {
+          "active": false,
+          "firstSeen": 1797561183,
+          "firstActive": false,
+          "usd": 971.06404,
+          "rawFees": {
+            "0x0b2c639c533813f4aa9d7837caf62653d097ff85": "475251421",
+            "0x4200000000000000000000000000000000000006": "317414617593892180"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x0b2c639c533813f4aa9d7837caf62653d097ff85": 475.25142,
+            "0x4200000000000000000000000000000000000006": 0.31741462
+          },
+          "incentives": {}
+        },
+        "10:0xff7ba47015c308e793a5521fba385c103ba3ad7e": {
+          "active": false,
+          "firstSeen": 1797561183,
+          "firstActive": false,
+          "usd": 255.25221,
+          "rawFees": {
+            "0x0b2c639c533813f4aa9d7837caf62653d097ff85": "12447627",
+            "0x9dabae7274d28a45f0b65bf8ed201a5731492ca0": "15958149885025766263"
+          },
+          "rawIncentives": {
+            "0x0b2c639c533813f4aa9d7837caf62653d097ff85": "229431681"
+          },
+          "fees": {
+            "0x0b2c639c533813f4aa9d7837caf62653d097ff85": 12.447627,
+            "0x9dabae7274d28a45f0b65bf8ed201a5731492ca0": 15.95815
+          },
+          "incentives": {
+            "0x0b2c639c533813f4aa9d7837caf62653d097ff85": 229.43168
+          }
+        },
+        "10:0x988511ea49a3cc7e0d6ef36f500b0f72f6a30df7": {
+          "active": false,
+          "firstSeen": 1797561183,
+          "firstActive": false,
+          "usd": 107.46135,
+          "rawFees": {
+            "0x3e29d3a9316dab217754d13b28646b76607c5f04": "354822450446136",
+            "0x4200000000000000000000000000000000000006": "361055583932873"
+          },
+          "rawIncentives": {
+            "0x3e29d3a9316dab217754d13b28646b76607c5f04": "69166133693027373"
+          },
+          "fees": {
+            "0x3e29d3a9316dab217754d13b28646b76607c5f04": 0.00035482245,
+            "0x4200000000000000000000000000000000000006": 0.00036105558
+          },
+          "incentives": {
+            "0x3e29d3a9316dab217754d13b28646b76607c5f04": 0.069166134
+          }
+        },
+        "10:0xfbbf157d2cd3e4aae26ad43f90bc70feee608148": {
+          "active": false,
+          "firstSeen": 1797561183,
+          "firstActive": false,
+          "usd": 527.73124,
+          "rawFees": {
+            "0x4200000000000000000000000000000000000006": "170368862321420573",
+            "0x4200000000000000000000000000000000000042": "3967450463404871399730"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x4200000000000000000000000000000000000006": 0.17036886,
+            "0x4200000000000000000000000000000000000042": 3967.4505
+          },
+          "incentives": {}
+        },
+        "10:0x77eaf4905d8afca133529ed95a933fc37755fe21": {
+          "active": false,
+          "firstSeen": 1797561183,
+          "firstActive": false,
+          "usd": 158.15099,
+          "rawFees": {
+            "0x1610e3c85dd44af31ed7f33a63642012dca0c5a5": "10080294956759875",
+            "0x4200000000000000000000000000000000000006": "8375723204620472"
+          },
+          "rawIncentives": {
+            "0x0b2c639c533813f4aa9d7837caf62653d097ff85": "131328472"
+          },
+          "fees": {
+            "0x1610e3c85dd44af31ed7f33a63642012dca0c5a5": 0.010080295,
+            "0x4200000000000000000000000000000000000006": 0.0083757232
+          },
+          "incentives": {
+            "0x0b2c639c533813f4aa9d7837caf62653d097ff85": 131.32847
+          }
+        },
+        "57073:0x32132364cf59419fb50683d58b3a0d8456a0bb58": {
+          "active": false,
+          "firstSeen": 1797561183,
+          "firstActive": false,
+          "usd": 891.69251,
+          "rawFees": {
+            "0x0200c29006150606b650577bbe7b6248f58470c1": "426701309",
+            "0x4200000000000000000000000000000000000006": "297877417173230047"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x0200c29006150606b650577bbe7b6248f58470c1": 426.70131,
+            "0x4200000000000000000000000000000000000006": 0.29787742
+          },
+          "incentives": {}
+        },
+        "57073:0xb26b4c3d774294770c7a5d137bc27f72a95b5de6": {
+          "active": false,
+          "firstSeen": 1797561183,
+          "firstActive": false,
+          "usd": 916.16374,
+          "rawFees": {
+            "0x0200c29006150606b650577bbe7b6248f58470c1": "479758328",
+            "0x73e0c0d45e048d25fc26fa3159b0aa04bfa4db98": "930045"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0x0200c29006150606b650577bbe7b6248f58470c1": 479.75833,
+            "0x73e0c0d45e048d25fc26fa3159b0aa04bfa4db98": 0.00930045
+          },
+          "incentives": {}
+        },
+        "99901:0x6df1615c8c210f664934b6c0a590394cd3c89c77": {
+          "active": false,
+          "firstSeen": 1797561179,
+          "firstActive": false,
+          "usd": 311.46906,
+          "rawFees": {
+            "0xba876237b0f021a6c6d852d6c26e107997cc5e81": "2007326362056867412",
+            "0xe45a355d9e9cad2ad85f2d03e3ee3102a036acf0": "858917837965485439203"
+          },
+          "rawIncentives": {},
+          "fees": {
+            "0xba876237b0f021a6c6d852d6c26e107997cc5e81": 2.0073264,
+            "0xe45a355d9e9cad2ad85f2d03e3ee3102a036acf0": 858.91784
+          },
+          "incentives": {}
+        }
+      },
+      "unread": [],
+      "complete": true,
+      "lastAllocated": {
+        "8453": 1797640656,
+        "1": 1797389867,
+        "4663": 1797220504,
+        "42161": 1796000831,
+        "10": 1797389859,
+        "57073": 1797049902,
+        "99901": 1797389859
+      }
     }
   ],
   "gauges": [
@@ -22388,6 +22972,34 @@
     {
       "chainId": 8453,
       "gauge": "0xfa66e7f39cd27f2c16ad25080e57e30ba2abf043"
+    },
+    {
+      "chainId": 8453,
+      "gauge": "0xf79bc641fa325ece8499d962b3c412295e711eec"
+    },
+    {
+      "chainId": 8453,
+      "gauge": "0xcba7452690663d6789c0115fe889c9da85bf8c56"
+    },
+    {
+      "chainId": 8453,
+      "gauge": "0x6dca50a328ac12bf9a475f81c9d351ccf77f61d2"
+    },
+    {
+      "chainId": 8453,
+      "gauge": "0x694fdc6b6bfdf5186e04516f699d643dc4c5c9b4"
+    },
+    {
+      "chainId": 8453,
+      "gauge": "0x5da48318c20e1fe4c0998ba138670f9b64e2f8b1"
+    },
+    {
+      "chainId": 8453,
+      "gauge": "0x1d12ef783d557393a2780cb39a9d288ade8c13b6"
+    },
+    {
+      "chainId": 8453,
+      "gauge": "0x4a870ac2a047909c1ab791f8d7176d33bc2d60eb"
     },
     {
       "chainId": 8453,
@@ -22411,19 +23023,11 @@
     },
     {
       "chainId": 8453,
-      "gauge": "0x1d12ef783d557393a2780cb39a9d288ade8c13b6"
-    },
-    {
-      "chainId": 8453,
       "gauge": "0xfcb69fa140fb835169bc6c74ee9363f752edcb7a"
     },
     {
       "chainId": 8453,
       "gauge": "0xe028ab34c8c534f6efa073d9d470bf1bee0c74ab"
-    },
-    {
-      "chainId": 8453,
-      "gauge": "0x6dca50a328ac12bf9a475f81c9d351ccf77f61d2"
     },
     {
       "chainId": 8453,
@@ -22455,10 +23059,6 @@
     },
     {
       "chainId": 8453,
-      "gauge": "0x5da48318c20e1fe4c0998ba138670f9b64e2f8b1"
-    },
-    {
-      "chainId": 8453,
       "gauge": "0x232d0c6acdfe5c8c834bb51b70d579bef2541a54"
     },
     {
@@ -22468,10 +23068,6 @@
     {
       "chainId": 8453,
       "gauge": "0xdef20c7f935b5baab283302eb248d023575c1862"
-    },
-    {
-      "chainId": 8453,
-      "gauge": "0xf79bc641fa325ece8499d962b3c412295e711eec"
     },
     {
       "chainId": 8453,
@@ -22488,10 +23084,6 @@
     {
       "chainId": 8453,
       "gauge": "0x230ec639ae09b4cdea38b5665910e3b10f1b8eb8"
-    },
-    {
-      "chainId": 8453,
-      "gauge": "0x694fdc6b6bfdf5186e04516f699d643dc4c5c9b4"
     },
     {
       "chainId": 8453,
@@ -22512,10 +23104,6 @@
     {
       "chainId": 8453,
       "gauge": "0x165781eeaeff7658076f0b73a0c44a4d111b3534"
-    },
-    {
-      "chainId": 8453,
-      "gauge": "0x4a870ac2a047909c1ab791f8d7176d33bc2d60eb"
     },
     {
       "chainId": 8453,
@@ -22636,10 +23224,6 @@
     {
       "chainId": 8453,
       "gauge": "0x1e417f2af612d2e9a951ede32ca4b05a287b50de"
-    },
-    {
-      "chainId": 8453,
-      "gauge": "0xcba7452690663d6789c0115fe889c9da85bf8c56"
     },
     {
       "chainId": 8453,
@@ -22874,5 +23458,5 @@
       "gauge": "0x6df1615c8c210f664934b6c0a590394cd3c89c77"
     }
   ],
-  "generation": "6371730792e18cc6889c94b344afee5a73b549db3aa79ac984656da2af1faccf"
+  "generation": "dc4a03ef719868160edcf90aca6e87354ddc9dd32e6c731cc9bf46d6e16eba3a"
 }
