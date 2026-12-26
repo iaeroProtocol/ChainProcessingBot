@@ -308,7 +308,7 @@ class ChainReader:
         return lo
 
     def logs(self, addresses: Optional[List[str]], topics: list, from_block: int, to_block: Optional[int] = None,
-             step: int = 10_000, min_step: int = 500, max_step: int = 1_000_000) -> Optional[list]:
+             step: int = 10_000, min_step: int = 500, max_step: int = 10_000) -> Optional[list]:
         """All logs in [from_block, to_block (default: the pinned block)] from `addresses` (None: any contract), or
         None if the RPC refuses a range of min_step blocks (the caller then counts the claims as unknown). The range
         per call halves on errors (public/L2 RPCs cap it, e.g. 10k blocks on Ink) and doubles after successes up to

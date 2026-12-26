@@ -172,6 +172,28 @@ class SevenChainConfigAndRpcTest(unittest.TestCase):
         self.assertEqual(seen_spans.count(20_000), 1)
         self.assertEqual(seen_spans, [10_000, 20_000, 10_000, 10_000, 10_000, 10_000])
 
+    def test_default_log_readers_never_exceed_10000_inclusive_blocks(self):
+        """Default ChainReader.logs and ChainScanner._get_logs_chunked cap every chunk at <= 10,000 inclusive blocks."""
+        from chain_scanner import ChainScanner
+
+        seen_reader = []
+        w3 = mock.Mock()
+        w3.eth.block_number = 35_002
+        w3.eth.get_block.return_value = {"timestamp": 1_800_000_000}
+        w3.eth.get_logs.side_effect = lambda flt: (seen_reader.append(flt["toBlock"] - flt["fromBlock"] + 1), [])[1]
+        w3.to_checksum_address.side_effect = lambda a: a
+        reader = pe.ChainReader(w3, 8453, block=35_000)
+        self.assertEqual(reader.logs(None, [], from_block=1, to_block=35_000), [])
+        self.assertEqual(seen_reader, [10_000, 10_000, 10_000, 5_000])
+
+        seen_scanner = []
+        scanner = object.__new__(ChainScanner)
+        scanner.w3 = mock.Mock()
+        scanner.w3.to_checksum_address.side_effect = lambda a: a
+        scanner.w3.eth.get_logs.side_effect = lambda flt: (seen_scanner.append(flt["toBlock"] - flt["fromBlock"] + 1), [])[1]
+        self.assertEqual(list(scanner._get_logs_chunked("0x" + "11" * 20, [], 1, 25_000)), [])
+        self.assertEqual(seen_scanner, [10_000, 10_000, 5_000])
+
 
 class ChainExpansionWarmupTest(unittest.TestCase):
     def _seven_chain_world(self):

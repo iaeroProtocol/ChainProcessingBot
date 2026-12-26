@@ -193,15 +193,16 @@ class ChainScanner:
         return int(self.w3.eth.get_block(int(block))["timestamp"])
 
     
-    def _get_logs_chunked(self, address: str, topics: list, from_block: int, to_block: int, step: int = 50_000):
+    def _get_logs_chunked(self, address: str, topics: list, from_block: int, to_block: int, step: int = 10_000):
         """
-        Yield logs in chunks to avoid provider limits.
+        Yield logs in inclusive block chunks <= step to stay within provider eth_getLogs limits.
         """
         address = self.w3.to_checksum_address(address)
         fb = max(0, int(from_block))
         tb = int(to_block)
+        step = max(1, int(step))
         while fb <= tb:
-            end = min(tb, fb + step)
+            end = min(tb, fb + step - 1)
             try:
                 logs = self.w3.eth.get_logs({
                     "address": address,
@@ -214,8 +215,8 @@ class ChainScanner:
             except Exception as e:
                 logger.warning(f"get_logs chunk {fb}-{end} failed: {e}")
                 # back off to smaller step
-                if step > 5_000:
-                    step //= 2
+                if step > 1_000:
+                    step = max(1_000, step // 2)
                     continue
                 else:
                     # The caller must never checkpoint past an unread range.
